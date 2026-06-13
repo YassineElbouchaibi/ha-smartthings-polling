@@ -1,0 +1,1160 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "A fi\u00f3k m\u00e1r konfigur\u00e1lva van",
+            "authorize_url_timeout": "Id\u0151t\u00fall\u00e9p\u00e9s a hiteles\u00edt\u00e9si URL l\u00e9trehoz\u00e1sakor.",
+            "cloud_not_enabled": "K\u00e9rj\u00fck, ellen\u0151rizze, hogy a Home Assistant {default_config} enged\u00e9lyezve van-e a configuration.yaml f\u00e1jlban",
+            "missing_configuration": "A komponens nincs konfigur\u00e1lva. K\u00e9rem, k\u00f6vesse a dokument\u00e1ci\u00f3t.",
+            "missing_scopes": "Sikertelen hiteles\u00edt\u00e9s. K\u00e9rj\u00fck, ellen\u0151rizze, hogy minden sz\u00fcks\u00e9ges enged\u00e9lyt megadott-e.",
+            "no_url_available": "Nincs el\u00e9rhet\u0151 URL. A hib\u00e1val kapcsolatos inform\u00e1ci\u00f3k\u00e9rt n\u00e9zze meg a [s\u00fag\u00f3]({docs_url}) le\u00edr\u00e1s\u00e1t.",
+            "oauth_error": "\u00c9rv\u00e9nytelen token adatok \u00e9rkeztek.",
+            "oauth_failed": "Hiba a hozz\u00e1f\u00e9r\u00e9si token megszerz\u00e9se k\u00f6zben.",
+            "oauth_implementation_unavailable": "Jelenleg nem \u00e1ll rendelkez\u00e9sre OAuth2-implement\u00e1ci\u00f3.",
+            "oauth_timeout": "Id\u0151t\u00fall\u00e9p\u00e9s az OAuth token felold\u00e1sakor.",
+            "oauth_unauthorized": "OAuth enged\u00e9lyez\u00e9si hiba a hozz\u00e1f\u00e9r\u00e9si token megszerz\u00e9se sor\u00e1n.",
+            "reauth_account_mismatch": "A hiteles\u00edtett fi\u00f3k nem egyezik a visszaazonos\u00edtand\u00f3 fi\u00f3kkal. K\u00e9rj\u00fck, jelentkezzen be a megfelel\u0151 fi\u00f3kkal, \u00e9s v\u00e1lassza ki a helyes helysz\u00ednt.",
+            "reauth_location_mismatch": "A hiteles\u00edtett helysz\u00edn nem egyezik a visszaazonos\u00edtand\u00f3 helysz\u00ednnel. K\u00e9rj\u00fck, jelentkezzen be a megfelel\u0151 fi\u00f3kkal, \u00e9s v\u00e1lassza ki a helyes helysz\u00ednt.",
+            "reauth_successful": "Az \u00fajrahiteles\u00edt\u00e9s sikeres volt"
+        },
+        "error": {
+            "already_configured": "A fi\u00f3k m\u00e1r konfigur\u00e1lva van"
+        },
+        "initiate_flow": {
+            "user": "Fi\u00f3k hozz\u00e1ad\u00e1sa"
+        },
+        "step": {
+            "oauth_discovery": {
+                "description": "A Home Assistant SmartThings eszk\u00f6zt tal\u00e1lt a h\u00e1l\u00f3zat\u00e1n. Nyomja meg a **Mehet** gombot a SmartThings be\u00e1ll\u00edt\u00e1s\u00e1nak folytat\u00e1s\u00e1hoz."
+            },
+            "pick_implementation": {
+                "data": {
+                    "implementation": "Alkalmaz\u00e1s hiteles\u00edt\u0151 adatai"
+                },
+                "data_description": {
+                    "implementation": "A hiteles\u00edt\u00e9shez haszn\u00e1land\u00f3 hiteles\u00edt\u0151 adatok"
+                },
+                "title": "V\u00e1lasszon egy hiteles\u00edt\u00e9si m\u00f3dszert"
+            },
+            "reauth_confirm": {
+                "description": "A SmartThings integr\u00e1ci\u00f3 \u00fajrahiteles\u00edt\u00e9st ig\u00e9nyel a fi\u00f3kj\u00e1hoz.",
+                "title": "A(z) {name} hiteles\u00edt\u00e9se lej\u00e1rt"
+            }
+        }
+    },
+    "entity": {
+        "binary_sensor": {
+            "acceleration": {
+                "name": "Gyorsul\u00e1s"
+            },
+            "child_lock": {
+                "name": "Gyermekz\u00e1r"
+            },
+            "cooktop_operating_state": {
+                "name": "M\u0171k\u00f6d\u00e9si \u00e1llapot"
+            },
+            "cool_select_plus_door": {
+                "name": "CoolSelect+ ajt\u00f3"
+            },
+            "cooler_door": {
+                "name": "H\u0171t\u0151ajt\u00f3"
+            },
+            "door": {
+                "name": "Ajt\u00f3"
+            },
+            "dryer_wrinkle_prevent_active": {
+                "name": "Gy\u0171r\u0151d\u00e9sg\u00e1tl\u00f3 akt\u00edv"
+            },
+            "filter_status": {
+                "name": "Sz\u0171r\u0151 \u00e1llapota"
+            },
+            "freezer_door": {
+                "name": "Fagyaszt\u00f3ajt\u00f3"
+            },
+            "keep_fresh_mode_active": {
+                "name": "Frissentart\u00f3 m\u00f3d akt\u00edv"
+            },
+            "microfiber_filter_blockage": {
+                "name": "Sz\u0171r\u0151 elt\u00f6m\u0151d\u00e9s"
+            },
+            "oven_cavity_status": {
+                "name": "M\u00e1sodik s\u00fct\u0151t\u00e9r \u00e1llapota"
+            },
+            "remote_control": {
+                "name": "T\u00e1vir\u00e1ny\u00edt\u00f3"
+            },
+            "robot_cleaner_dust_bag": {
+                "name": "Porzs\u00e1k tele"
+            },
+            "stick_cleaner_dust_bag": {
+                "name": "Porzs\u00e1k tele"
+            },
+            "stick_cleaner_status": {
+                "name": "P\u00e1lc\u00e1s porsz\u00edv\u00f3 az \u00e1llom\u00e1son"
+            },
+            "sub_remote_control": {
+                "name": "Fels\u0151 mos\u00f3g\u00e9p t\u00e1vvez\u00e9rl\u0151"
+            },
+            "valve": {
+                "name": "Szelep"
+            }
+        },
+        "button": {
+            "cancel": {
+                "name": "Megszak\u00edt\u00e1s"
+            },
+            "cancel_and_drain": {
+                "name": "Megszak\u00edt\u00e1s \u00e9s \u00fcr\u00edt\u00e9s"
+            },
+            "pause": {
+                "name": "Sz\u00fcneteltet\u00e9s"
+            },
+            "reset_hepa_filter": {
+                "name": "HEPA sz\u0171r\u0151 vissza\u00e1ll\u00edt\u00e1sa"
+            },
+            "reset_hood_filter": {
+                "name": "Sz\u0171r\u0151 vissza\u00e1ll\u00edt\u00e1sa"
+            },
+            "reset_water_filter": {
+                "name": "V\u00edzsz\u0171r\u0151 vissza\u00e1ll\u00edt\u00e1sa"
+            },
+            "resume": {
+                "name": "Folytat\u00e1s"
+            },
+            "start": {
+                "name": "Ind\u00edt\u00e1s"
+            },
+            "stop": {
+                "name": "Le\u00e1ll\u00edt\u00e1s"
+            }
+        },
+        "climate": {
+            "air_conditioner": {
+                "state_attributes": {
+                    "fan_mode": {
+                        "state": {
+                            "turbo": "Turb\u00f3"
+                        }
+                    },
+                    "preset_mode": {
+                        "state": {
+                            "long_wind": "Hossz\u00fa l\u00e9g\u00e1ramlat",
+                            "motion_direct": "K\u00f6zvetlen mozg\u00e1s",
+                            "motion_indirect": "K\u00f6zvetett mozg\u00e1s",
+                            "quiet": "Csendes",
+                            "smart": "Okos takar\u00e9kos",
+                            "wind_free": "L\u00e9g\u00e1ramlat n\u00e9lk\u00fcli",
+                            "wind_free_sleep": "L\u00e9g\u00e1ramlat n\u00e9lk\u00fcli alv\u00e1s"
+                        }
+                    }
+                }
+            }
+        },
+        "event": {
+            "button": {
+                "state": {
+                    "double": "Dupla",
+                    "down": "Le",
+                    "down_2x": "Le 2x",
+                    "down_3x": "Le 3x",
+                    "down_4x": "Le 4x",
+                    "down_5x": "Le 5x",
+                    "down_6x": "Le 6x",
+                    "down_hold": "Le tartva",
+                    "held": "Tartva",
+                    "pushed": "Megnyomva",
+                    "pushed_2x": "Megnyomva 2x",
+                    "pushed_3x": "Megnyomva 3x",
+                    "pushed_4x": "Megnyomva 4x",
+                    "pushed_5x": "Megnyomva 5x",
+                    "pushed_6x": "Megnyomva 6x",
+                    "swipe_down": "Lefel\u00e9 suhint\u00e1s",
+                    "swipe_left": "Balra suhint\u00e1s",
+                    "swipe_right": "Jobbra suhint\u00e1s",
+                    "swipe_up": "Felfel\u00e9 suhint\u00e1s",
+                    "up": "Fel",
+                    "up_2x": "Fel 2x",
+                    "up_3x": "Fel 3x",
+                    "up_4x": "Fel 4x",
+                    "up_5x": "Fel 5x",
+                    "up_6x": "Fel 6x",
+                    "up_hold": "Fel tartva"
+                }
+            }
+        },
+        "fan": {
+            "hood": {
+                "state_attributes": {
+                    "preset_mode": {
+                        "state": {
+                            "smart": "Intelligens"
+                        }
+                    }
+                }
+            }
+        },
+        "light": {
+            "light": {
+                "name": "Vil\u00e1g\u00edt\u00e1s"
+            }
+        },
+        "media_player": {
+            "media_player": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "am": "AM",
+                            "analog1": "Anal\u00f3g 1",
+                            "analog2": "Anal\u00f3g 2",
+                            "analog3": "Anal\u00f3g 3",
+                            "aux": "AUX",
+                            "bluetooth": "Bluetooth",
+                            "cd": "CD",
+                            "coaxial": "Koaxi\u00e1lis",
+                            "digital": "Digit\u00e1lis",
+                            "digital_input": "Digit\u00e1lis bemenet",
+                            "digital_tv": "Digit\u00e1lis TV",
+                            "fm": "FM",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "hdmi4": "HDMI 4",
+                            "hdmi5": "HDMI 5",
+                            "hdmi6": "HDMI 6",
+                            "melon": "Melon",
+                            "network": "H\u00e1l\u00f3zat",
+                            "optical": "Optikai",
+                            "phono": "Phono",
+                            "usb": "USB",
+                            "wifi": "Wi-Fi",
+                            "youtube": "YouTube"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "cool_select_plus_temperature": {
+                "name": "CoolSelect+ h\u0151m\u00e9rs\u00e9klet"
+            },
+            "cooler_temperature": {
+                "name": "H\u0171t\u0151 h\u0151m\u00e9rs\u00e9klet"
+            },
+            "freezer_temperature": {
+                "name": "Fagyaszt\u00f3 h\u0151m\u00e9rs\u00e9klet"
+            },
+            "hood_fan_speed": {
+                "name": "Ventil\u00e1tor sebess\u00e9g"
+            },
+            "target_temperature": {
+                "name": "C\u00e9lh\u0151m\u00e9rs\u00e9klet"
+            },
+            "washer_rinse_cycles": {
+                "name": "\u00d6bl\u00edt\u00e9si ciklusok",
+                "unit_of_measurement": "ciklus"
+            }
+        },
+        "select": {
+            "detergent_amount": {
+                "name": "Mos\u00f3szer adagol\u00e1si mennyis\u00e9g",
+                "state": {
+                    "custom": "Egy\u00e9ni",
+                    "extra": "Extra",
+                    "less": "Kevesebb",
+                    "none": "Ki",
+                    "standard": "Norm\u00e1l"
+                }
+            },
+            "dust_filter_alarm": {
+                "name": "Por sz\u0171r\u0151 riaszt\u00e1si k\u00fcsz\u00f6b",
+                "unit_of_measurement": "\u00f3ra"
+            },
+            "flexible_detergent_amount": {
+                "name": "Rugalmas rekesz adagol\u00e1si mennyis\u00e9ge",
+                "state": {
+                    "custom": "Egy\u00e9ni",
+                    "extra": "Extra",
+                    "less": "Kevesebb",
+                    "none": "Ki",
+                    "standard": "Norm\u00e1l"
+                }
+            },
+            "lamp": {
+                "name": "L\u00e1mpa",
+                "state": {
+                    "extra_high": "Nagyon er\u0151s",
+                    "high": "Magas",
+                    "low": "Alacsony",
+                    "mid": "K\u00f6zepes",
+                    "off": "Ki",
+                    "on": "Be"
+                }
+            },
+            "operating_state": {
+                "state": {
+                    "pause": "Sz\u00fcnetel",
+                    "run": "\u00dczemel",
+                    "stop": "Le\u00e1ll\u00edtva"
+                }
+            },
+            "robot_cleaner_cleaning_type": {
+                "name": "Takar\u00edt\u00e1s t\u00edpusa",
+                "state": {
+                    "mop": "Felmos\u00e1s",
+                    "mop_after_vacuum": "Felmos\u00e1s porsz\u00edv\u00f3z\u00e1s ut\u00e1n",
+                    "vacuum": "Porsz\u00edv\u00f3z\u00e1s",
+                    "vacuum_and_mop_together": "Porsz\u00edv\u00f3z\u00e1s \u00e9s felmos\u00e1s egy\u00fctt"
+                }
+            },
+            "robot_cleaner_driving_mode": {
+                "name": "Vezet\u00e9si m\u00f3d",
+                "state": {
+                    "area_then_walls": "Ter\u00fclet, majd falak",
+                    "quick_clean_zigzag_pattern": "Gyors takar\u00edt\u00e1s cikcakk mint\u00e1val",
+                    "walls_first": "Falak el\u0151sz\u00f6r"
+                }
+            },
+            "robot_cleaner_sound_mode": {
+                "name": "Hangm\u00f3d",
+                "state": {
+                    "mute": "N\u00e9m\u00edt\u00e1s",
+                    "tone": "Hangjelz\u00e9s",
+                    "voice": "Besz\u00e9d"
+                }
+            },
+            "robot_cleaner_water_spray_level": {
+                "name": "V\u00edzszint",
+                "state": {
+                    "high": "Magas",
+                    "low": "Alacsony",
+                    "medium": "K\u00f6zepes",
+                    "moderate_high": "K\u00f6zepesen magas",
+                    "moderate_low": "K\u00f6zepesen alacsony"
+                }
+            },
+            "selected_zone": {
+                "name": "Kiv\u00e1lasztott z\u00f3na",
+                "state": {
+                    "all": "Mind",
+                    "lower": "Als\u00f3",
+                    "none": "Nincs",
+                    "upper": "Fels\u0151"
+                }
+            },
+            "soil_level": {
+                "name": "Szennyezetts\u00e9gi szint",
+                "state": {
+                    "down": "Le",
+                    "extra_heavy": "Extra er\u0151s",
+                    "extra_light": "Extra enyhe",
+                    "heavy": "Er\u0151s",
+                    "light": "Enyhe",
+                    "none": "Nincs megadva",
+                    "normal": "Norm\u00e1l",
+                    "up": "Fel"
+                }
+            },
+            "sound_detection_sensitivity": {
+                "name": "Hang\u00e9rz\u00e9kel\u00e9s \u00e9rz\u00e9kenys\u00e9ge",
+                "state": {
+                    "high": "Magas",
+                    "low": "Alacsony",
+                    "medium": "K\u00f6zepes"
+                }
+            },
+            "spin_level": {
+                "name": "Centrifug\u00e1l\u00e1si szint",
+                "state": {
+                    "1000": "1000",
+                    "1200": "1200",
+                    "1400": "1400",
+                    "1600": "1600",
+                    "200": "200",
+                    "400": "400",
+                    "600": "600",
+                    "800": "800",
+                    "delicate": "K\u00edm\u00e9l\u0151",
+                    "extra_high": "Extra magas",
+                    "extra_low": "Extra alacsony",
+                    "high": "Magas",
+                    "low": "Alacsony",
+                    "medium": "K\u00f6zepes",
+                    "no_spin": "Nincs centrifug\u00e1l\u00e1s",
+                    "none": "Nincs megadva",
+                    "rinse_hold": "\u00d6bl\u00edt\u00e9si sz\u00fcnet"
+                }
+            },
+            "water_temperature": {
+                "name": "V\u00edzh\u0151m\u00e9rs\u00e9klet",
+                "state": {
+                    "20": "20",
+                    "30": "30",
+                    "40": "40",
+                    "50": "50",
+                    "60": "60",
+                    "65": "65",
+                    "70": "70",
+                    "75": "75",
+                    "80": "80",
+                    "90": "90",
+                    "95": "95",
+                    "cold": "Hideg",
+                    "cool": "H\u0171v\u00f6s",
+                    "eco_warm": "Eco meleg",
+                    "extra_hot": "Extra forr\u00f3",
+                    "extra_low": "Extra alacsony",
+                    "high": "Magas",
+                    "hot": "Forr\u00f3",
+                    "low": "Alacsony",
+                    "medium": "K\u00f6zepes",
+                    "medium_low": "K\u00f6zepesen alacsony",
+                    "none": "Nincs",
+                    "semi_hot": "F\u00e9lforr\u00f3",
+                    "tap_cold": "Csapv\u00edz hideg",
+                    "warm": "Meleg"
+                }
+            },
+            "zone_booster": {
+                "name": "Z\u00f3na er\u0151s\u00edt\u0151",
+                "state": {
+                    "all": "Mind",
+                    "left": "Bal",
+                    "none": "Nincs",
+                    "right": "Jobb"
+                }
+            }
+        },
+        "sensor": {
+            "air_conditioner_mode": {
+                "name": "L\u00e9gkondicion\u00e1l\u00f3 \u00fczemm\u00f3d"
+            },
+            "air_quality": {
+                "name": "Leveg\u0151min\u0151s\u00e9g"
+            },
+            "alarm": {
+                "name": "Riaszt\u00f3",
+                "state": {
+                    "both": "Villan\u00f3 \u00e9s szir\u00e9na",
+                    "off": "Ki",
+                    "siren": "Szir\u00e9na",
+                    "strobe": "Villan\u00f3"
+                }
+            },
+            "audio_volume": {
+                "name": "Hanger\u0151"
+            },
+            "body_mass_index": {
+                "name": "Testt\u00f6meg-index"
+            },
+            "body_weight": {
+                "name": "Testt\u00f6meg"
+            },
+            "brightness_intensity": {
+                "name": "F\u00e9nyer\u0151ss\u00e9g"
+            },
+            "carbon_monoxide_detector": {
+                "name": "Sz\u00e9n-monoxid \u00e9rz\u00e9kel\u0151",
+                "state": {
+                    "clear": "Tiszta",
+                    "detected": "\u00c9szlelt",
+                    "tested": "Tesztelt"
+                }
+            },
+            "completion_time": {
+                "name": "Befejez\u00e9si id\u0151"
+            },
+            "cooktop_operating_state": {
+                "name": "M\u0171k\u00f6d\u00e9si \u00e1llapot",
+                "state": {
+                    "finished": "Befejezve",
+                    "paused": "Sz\u00fcnetel",
+                    "ready": "K\u00e9szen \u00e1ll",
+                    "run": "\u00dczemel"
+                }
+            },
+            "cooler_temperature": {
+                "name": "H\u0171t\u0151 h\u0151m\u00e9rs\u00e9klet"
+            },
+            "dishwasher_job_state": {
+                "name": "Munkafolyamat \u00e1llapota",
+                "state": {
+                    "air_wash": "Leveg\u0151s mos\u00e1s",
+                    "cooling": "H\u0171t\u00e9s",
+                    "drying": "Sz\u00e1r\u00edt\u00e1s",
+                    "finish": "Befejez\u00e9s",
+                    "pre_drain": "El\u0151 leereszt\u00e9s",
+                    "pre_wash": "El\u0151mos\u00e1s",
+                    "rinse": "\u00d6bl\u00edt\u00e9s",
+                    "spin": "Centrifug\u00e1l\u00e1s",
+                    "wash": "Mos\u00e1s",
+                    "wrinkle_prevent": "Gy\u0171r\u0151d\u00e9sg\u00e1tl\u00e1s"
+                }
+            },
+            "dishwasher_machine_state": {
+                "name": "G\u00e9p \u00e1llapota",
+                "state": {
+                    "pause": "Sz\u00fcnetel",
+                    "run": "\u00dczemel",
+                    "stop": "Le\u00e1ll\u00edtva"
+                }
+            },
+            "diverter_valve_position": {
+                "name": "Szelep poz\u00edci\u00f3",
+                "state": {
+                    "room": "Szoba",
+                    "tank": "Tart\u00e1ly"
+                }
+            },
+            "dryer_job_state": {
+                "name": "Munkafolyamat \u00e1llapota",
+                "state": {
+                    "ai_drying": "AI sz\u00e1r\u00edt\u00e1s",
+                    "continuous_dehumidifying": "Folyamatos p\u00e1r\u00e1tlan\u00edt\u00e1s",
+                    "cooling": "H\u0171t\u00e9s",
+                    "dehumidifying": "P\u00e1r\u00e1tlan\u00edt\u00f3",
+                    "delay_wash": "K\u00e9sleltetett mos\u00e1s",
+                    "drying": "Sz\u00e1r\u00edt\u00e1s",
+                    "finished": "Befejezve",
+                    "freeze_protection": "Fagyv\u00e9delem",
+                    "internal_care": "Bels\u0151 \u00e1pol\u00e1s",
+                    "none": "Nincs",
+                    "refreshing": "Friss\u00edt\u00e9s",
+                    "sanitizing": "Fert\u0151tlen\u00edt\u00e9s",
+                    "thawing_frozen_inside": "Bels\u0151 j\u00e9gtelen\u00edt\u00e9s",
+                    "weight_sensing": "S\u00faly\u00e9rz\u00e9kel\u00e9s",
+                    "wrinkle_prevent": "Gy\u0171r\u0151d\u00e9sg\u00e1tl\u00e1s"
+                }
+            },
+            "dryer_machine_state": {
+                "name": "G\u00e9p \u00e1llapota",
+                "state": {
+                    "pause": "Sz\u00fcnetel",
+                    "run": "\u00dczemel",
+                    "stop": "Le\u00e1ll\u00edtva"
+                }
+            },
+            "dryer_mode": {
+                "name": "Sz\u00e1r\u00edt\u00f3 \u00fczemm\u00f3d"
+            },
+            "energy_difference": {
+                "name": "Energiak\u00fcl\u00f6nbs\u00e9g"
+            },
+            "energy_saved": {
+                "name": "Megtakar\u00edtott energia"
+            },
+            "equivalent_carbon_dioxide": {
+                "name": "Egyen\u00e9rt\u00e9k\u0171 sz\u00e9n-dioxid"
+            },
+            "formaldehyde": {
+                "name": "Formaldehid"
+            },
+            "freezer_temperature": {
+                "name": "Fagyaszt\u00f3 h\u0151m\u00e9rs\u00e9klet"
+            },
+            "gas_meter": {
+                "name": "G\u00e1zm\u00e9r\u0151"
+            },
+            "gas_meter_calorific": {
+                "name": "G\u00e1zm\u00e9r\u0151 f\u0171t\u0151\u00e9rt\u00e9k"
+            },
+            "gas_meter_time": {
+                "name": "G\u00e1zm\u00e9r\u0151 id\u0151"
+            },
+            "heating_mode": {
+                "name": "{burner_id}. f\u0151z\u0151z\u00f3na f\u0171t\u00e9si m\u00f3dja",
+                "state": {
+                    "boost": "Gyorsfelf\u0171t\u00e9s",
+                    "defrost": "Kiolvaszt\u00e1s",
+                    "keep_warm": "Melegen tart\u00e1s",
+                    "manual": "K\u00e9zi",
+                    "melt": "Olvaszt\u00e1s",
+                    "off": "Ki",
+                    "quick_preheat": "Gyors el\u0151meleg\u00edt\u00e9s",
+                    "simmer": "P\u00e1rol\u00e1s"
+                }
+            },
+            "hood_filter_usage": {
+                "name": "Sz\u0171r\u0151 haszn\u00e1lat"
+            },
+            "infrared_level": {
+                "name": "Infrav\u00f6r\u00f6s szint"
+            },
+            "lighting_mode": {
+                "name": "Tev\u00e9kenys\u00e9g vil\u00e1g\u00edt\u00e1si m\u00f3d"
+            },
+            "link_quality": {
+                "name": "Kapcsolat min\u0151s\u00e9ge"
+            },
+            "manual_level": {
+                "name": "{burner_id}. f\u0151z\u0151z\u00f3na szintje"
+            },
+            "media_input_source": {
+                "name": "M\u00e9dia bemeneti forr\u00e1s",
+                "state": {
+                    "am": "AM",
+                    "analog1": "Anal\u00f3g 1",
+                    "analog2": "Anal\u00f3g 2",
+                    "analog3": "Anal\u00f3g 3",
+                    "aux": "AUX",
+                    "bluetooth": "Bluetooth",
+                    "cd": "CD",
+                    "coaxial": "Koaxi\u00e1lis",
+                    "digital": "Digit\u00e1lis",
+                    "digitaltv": "Digit\u00e1lis TV",
+                    "fm": "FM",
+                    "hdmi": "HDMI",
+                    "hdmi1": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "hdmi4": "HDMI 4",
+                    "hdmi5": "HDMI 5",
+                    "hdmi6": "HDMI 6",
+                    "melon": "Melon",
+                    "network": "H\u00e1l\u00f3zat",
+                    "optical": "Optikai",
+                    "phono": "Phono",
+                    "usb": "USB",
+                    "wifi": "Wi-Fi",
+                    "youtube": "YouTube"
+                }
+            },
+            "media_playback_repeat": {
+                "name": "M\u00e9dia lej\u00e1tsz\u00e1s ism\u00e9tl\u00e9s"
+            },
+            "media_playback_shuffle": {
+                "name": "M\u00e9dia lej\u00e1tsz\u00e1s kever\u00e9s"
+            },
+            "media_playback_status": {
+                "name": "M\u00e9dia lej\u00e1tsz\u00e1s \u00e1llapota"
+            },
+            "microfiber_filter_job_state": {
+                "name": "Munkafolyamat \u00e1llapota",
+                "state": {
+                    "bypassing": "Megker\u00fcl\u00e9s",
+                    "filtering": "Sz\u0171r\u00e9s",
+                    "none": "Nincs",
+                    "sensing": "S\u00faly\u00e9rz\u00e9kel\u00e9s",
+                    "stopping": "Le\u00e1ll\u00edt\u00e1s",
+                    "waiting": "V\u00e1rakoz\u00e1s"
+                }
+            },
+            "microfiber_filter_operating_state": {
+                "name": "M\u0171k\u00f6d\u00e9si \u00e1llapot",
+                "state": {
+                    "paused": "Sz\u00fcnetel",
+                    "ready": "K\u00e9szen \u00e1ll",
+                    "running": "\u00dczemel"
+                }
+            },
+            "odor_sensor": {
+                "name": "Szagszenzor"
+            },
+            "oven_completion_time_cavity_01": {
+                "name": "M\u00e1sodik s\u00fct\u0151t\u00e9r befejez\u00e9si ideje"
+            },
+            "oven_job_state": {
+                "name": "Munkafolyamat \u00e1llapota",
+                "state": {
+                    "cleaning": "Tiszt\u00edt\u00e1s",
+                    "cooking": "F\u0151z\u00e9s",
+                    "cooling": "H\u0171t\u00e9s",
+                    "defrosting": "Kiolvaszt\u00e1s",
+                    "draining": "V\u00edz leereszt\u00e9s",
+                    "fast_preheat": "Gyors el\u0151meleg\u00edt\u00e9s",
+                    "finished": "Befejezve",
+                    "preheat": "El\u0151meleg\u00edt\u00e9s",
+                    "ready": "K\u00e9szen \u00e1ll",
+                    "rinsing": "\u00d6bl\u00edt\u00e9s",
+                    "scheduled_end": "\u00dctemezett befejez\u00e9s",
+                    "scheduled_start": "\u00dctemezett ind\u00edt\u00e1s",
+                    "searing": "Pir\u00edt\u00e1s",
+                    "sensing": "\u00c9rz\u00e9kel\u00e9s",
+                    "stone_heating": "K\u0151meleg\u00edt\u00e9s",
+                    "time_hold_preheat": "Id\u0151tartam el\u0151meleg\u00edt\u00e9s tart\u00e1s",
+                    "warming": "Felmeleged\u00e9s"
+                }
+            },
+            "oven_job_state_cavity_01": {
+                "name": "M\u00e1sodik s\u00fct\u0151t\u00e9r feladat \u00e1llapota",
+                "state": {
+                    "cleaning": "Tiszt\u00edt\u00e1s",
+                    "cooking": "F\u0151z\u00e9s",
+                    "cooling": "H\u0171t\u00e9s",
+                    "defrosting": "Kiolvaszt\u00e1s",
+                    "draining": "V\u00edz leereszt\u00e9s",
+                    "fast_preheat": "Gyors el\u0151meleg\u00edt\u00e9s",
+                    "finished": "Befejezve",
+                    "preheat": "El\u0151meleg\u00edt\u00e9s",
+                    "ready": "K\u00e9szen \u00e1ll",
+                    "rinsing": "\u00d6bl\u00edt\u00e9s",
+                    "scheduled_end": "\u00dctemezett befejez\u00e9s",
+                    "scheduled_start": "\u00dctemezett ind\u00edt\u00e1s",
+                    "searing": "Pir\u00edt\u00e1s",
+                    "sensing": "\u00c9rz\u00e9kel\u00e9s",
+                    "stone_heating": "K\u0151meleg\u00edt\u00e9s",
+                    "time_hold_preheat": "Id\u0151tartam el\u0151meleg\u00edt\u00e9s tart\u00e1s",
+                    "warming": "Felmeleged\u00e9s"
+                }
+            },
+            "oven_machine_state": {
+                "name": "G\u00e9p \u00e1llapota",
+                "state": {
+                    "paused": "Sz\u00fcnetel",
+                    "ready": "K\u00e9szen \u00e1ll",
+                    "running": "\u00dczemel"
+                }
+            },
+            "oven_machine_state_cavity_01": {
+                "name": "M\u00e1sodik s\u00fct\u0151t\u00e9r g\u00e9p \u00e1llapota",
+                "state": {
+                    "paused": "Sz\u00fcnetel",
+                    "ready": "K\u00e9szen \u00e1ll",
+                    "running": "\u00dczemel"
+                }
+            },
+            "oven_mode": {
+                "name": "S\u00fct\u0151 m\u00f3d",
+                "state": {
+                    "bake": "S\u00fct\u00e9s",
+                    "bottom_heat": "Als\u00f3 f\u0171t\u00e9s",
+                    "broil": "Grillez\u00e9s",
+                    "convection_bake": "L\u00e9gkever\u00e9ses s\u00fct\u00e9s",
+                    "convection_broil": "L\u00e9gkever\u00e9ses grillez\u00e9s",
+                    "convection_roast": "L\u00e9gkever\u00e9ses pir\u00edt\u00e1s",
+                    "conventional": "Hagyom\u00e1nyos",
+                    "defrosting": "Kiolvaszt\u00e1s",
+                    "dehydrate": "Aszal\u00e1s",
+                    "descale": "V\u00edzk\u0151mentes\u00edt\u00e9s",
+                    "grill": "Grill",
+                    "heating": "F\u0171t\u00e9s",
+                    "microwave": "Mikrohull\u00e1m\u00fa s\u00fct\u0151",
+                    "microwave_plus_convection": "Mikrohull\u00e1m\u00fa s\u00fct\u0151 \u00e9s l\u00e9gkever\u00e9s",
+                    "microwave_plus_grill": "Mikrohull\u00e1m\u00fa s\u00fct\u0151 \u00e9s grill",
+                    "microwave_plus_hot_blast": "Mikrohull\u00e1m\u00fa s\u00fct\u0151 \u00e9s forr\u00f3 l\u00e9gbef\u00fav\u00e1s",
+                    "microwave_plus_hot_blast_2": "Mikrohull\u00e1m\u00fa s\u00fct\u0151 \u00e9s forr\u00f3 l\u00e9gbef\u00fav\u00e1s 2",
+                    "others": "Egy\u00e9b",
+                    "proof": "Keleszt\u00e9s",
+                    "rinse": "\u00d6bl\u00edt\u00e9s",
+                    "slim_middle": "Keskeny k\u00f6z\u00e9ps\u0151",
+                    "slim_strong": "Keskeny er\u0151s",
+                    "slow_cook": "Lass\u00fa f\u0151z\u00e9s",
+                    "steam_bake": "G\u0151zs\u00fct\u00e9s",
+                    "steam_bottom_heat_plus_convection": "G\u0151z + als\u00f3 f\u0171t\u00e9s + l\u00e9gkever\u00e9s",
+                    "steam_cook": "G\u0151zf\u0151z\u00e9s",
+                    "steam_roast": "G\u0151zben s\u00fct\u00e9s",
+                    "strong_steam": "Er\u0151s g\u0151z",
+                    "warming": "Felmeleged\u00e9s"
+                }
+            },
+            "oven_mode_cavity_01": {
+                "name": "M\u00e1sodik s\u00fct\u0151t\u00e9r s\u00fct\u0151 m\u00f3dja",
+                "state": {
+                    "bake": "S\u00fct\u00e9s",
+                    "bottom_heat": "Als\u00f3 f\u0171t\u00e9s",
+                    "broil": "Grillez\u00e9s",
+                    "convection_bake": "L\u00e9gkever\u00e9ses s\u00fct\u00e9s",
+                    "convection_broil": "L\u00e9gkever\u00e9ses grillez\u00e9s",
+                    "convection_roast": "L\u00e9gkever\u00e9ses pir\u00edt\u00e1s",
+                    "conventional": "Hagyom\u00e1nyos",
+                    "defrosting": "Kiolvaszt\u00e1s",
+                    "dehydrate": "Aszal\u00e1s",
+                    "descale": "V\u00edzk\u0151mentes\u00edt\u00e9s",
+                    "grill": "Grill",
+                    "heating": "F\u0171t\u00e9s",
+                    "microwave": "Mikrohull\u00e1m\u00fa s\u00fct\u0151",
+                    "microwave_plus_convection": "Mikrohull\u00e1m\u00fa s\u00fct\u0151 \u00e9s l\u00e9gkever\u00e9s",
+                    "microwave_plus_grill": "Mikrohull\u00e1m\u00fa s\u00fct\u0151 \u00e9s grill",
+                    "microwave_plus_hot_blast": "Mikrohull\u00e1m\u00fa s\u00fct\u0151 \u00e9s forr\u00f3 l\u00e9gbef\u00fav\u00e1s",
+                    "microwave_plus_hot_blast_2": "Mikrohull\u00e1m\u00fa s\u00fct\u0151 \u00e9s forr\u00f3 l\u00e9gbef\u00fav\u00e1s 2",
+                    "others": "Egy\u00e9b",
+                    "proof": "Keleszt\u00e9s",
+                    "rinse": "\u00d6bl\u00edt\u00e9s",
+                    "slim_middle": "Keskeny k\u00f6z\u00e9ps\u0151",
+                    "slim_strong": "Keskeny er\u0151s",
+                    "slow_cook": "Lass\u00fa f\u0151z\u00e9s",
+                    "steam_bake": "G\u0151zs\u00fct\u00e9s",
+                    "steam_bottom_heat_plus_convection": "G\u0151z + als\u00f3 f\u0171t\u00e9s + l\u00e9gkever\u00e9s",
+                    "steam_cook": "G\u0151zf\u0151z\u00e9s",
+                    "steam_roast": "G\u0151zben s\u00fct\u00e9s",
+                    "strong_steam": "Er\u0151s g\u0151z",
+                    "warming": "Felmeleged\u00e9s"
+                }
+            },
+            "oven_setpoint": {
+                "name": "Be\u00e1ll\u00edtott \u00e9rt\u00e9k"
+            },
+            "oven_setpoint_cavity_01": {
+                "name": "M\u00e1sodik s\u00fct\u0151t\u00e9r c\u00e9l\u00e9rt\u00e9ke"
+            },
+            "oven_temperature_cavity_01": {
+                "name": "M\u00e1sodik s\u00fct\u0151t\u00e9r h\u0151m\u00e9rs\u00e9klete"
+            },
+            "pm10_health_concern": {
+                "name": "PM10 eg\u00e9szs\u00e9g\u00fcgyi kock\u00e1zat",
+                "state": {
+                    "good": "J\u00f3",
+                    "hazardous": "Vesz\u00e9lyes",
+                    "moderate": "M\u00e9rs\u00e9kelt",
+                    "slightly_unhealthy": "Enyh\u00e9n eg\u00e9szs\u00e9gtelen",
+                    "unhealthy": "Eg\u00e9szs\u00e9gtelen",
+                    "very_unhealthy": "Nagyon eg\u00e9szs\u00e9gtelen"
+                }
+            },
+            "pm1_health_concern": {
+                "name": "PM1 eg\u00e9szs\u00e9g\u00fcgyi kock\u00e1zat",
+                "state": {
+                    "good": "J\u00f3",
+                    "hazardous": "Vesz\u00e9lyes",
+                    "moderate": "M\u00e9rs\u00e9kelt",
+                    "slightly_unhealthy": "Enyh\u00e9n eg\u00e9szs\u00e9gtelen",
+                    "unhealthy": "Eg\u00e9szs\u00e9gtelen",
+                    "very_unhealthy": "Nagyon eg\u00e9szs\u00e9gtelen"
+                }
+            },
+            "pm25_health_concern": {
+                "name": "PM2.5 eg\u00e9szs\u00e9g\u00fcgyi kock\u00e1zat",
+                "state": {
+                    "good": "J\u00f3",
+                    "hazardous": "Vesz\u00e9lyes",
+                    "moderate": "M\u00e9rs\u00e9kelt",
+                    "slightly_unhealthy": "Enyh\u00e9n eg\u00e9szs\u00e9gtelen",
+                    "unhealthy": "Eg\u00e9szs\u00e9gtelen",
+                    "very_unhealthy": "Nagyon eg\u00e9szs\u00e9gtelen"
+                }
+            },
+            "power_energy": {
+                "name": "Teljes\u00edtm\u00e9ny"
+            },
+            "power_source": {
+                "name": "\u00c1ramforr\u00e1s"
+            },
+            "refrigeration_setpoint": {
+                "name": "Be\u00e1ll\u00edtott \u00e9rt\u00e9k"
+            },
+            "robot_cleaner_cleaning_mode": {
+                "name": "Tiszt\u00edt\u00e1si m\u00f3d",
+                "state": {
+                    "auto": "Automatikus",
+                    "manual": "K\u00e9zi",
+                    "map": "T\u00e9rk\u00e9p",
+                    "part": "R\u00e9szleges",
+                    "repeat": "Ism\u00e9tl\u00e9s",
+                    "stop": "Le\u00e1ll\u00edt\u00e1s"
+                }
+            },
+            "robot_cleaner_movement": {
+                "name": "Mozg\u00e1s",
+                "state": {
+                    "after": "Ut\u00e1n",
+                    "alarm": "Riaszt\u00e1s",
+                    "charging": "T\u00f6lt\u00e9s",
+                    "cleaning": "Takar\u00edt\u00e1s",
+                    "homing": "Hazat\u00e9r\u00e9s",
+                    "idle": "T\u00e9tlen",
+                    "off": "Ki",
+                    "pause": "Sz\u00fcnetel",
+                    "point": "Pontszer\u0171",
+                    "reserve": "Tartal\u00e9k",
+                    "washing_mop": "Felmos\u00f3 p\u00e1rna mos\u00e1sa"
+                }
+            },
+            "robot_cleaner_turbo_mode": {
+                "name": "Turb\u00f3 m\u00f3d",
+                "state": {
+                    "extra_silence": "Extra csendes",
+                    "off": "Ki",
+                    "on": "Be",
+                    "silence": "Csendes"
+                }
+            },
+            "smoke_detector": {
+                "name": "F\u00fcst\u00e9rz\u00e9kel\u0151",
+                "state": {
+                    "clear": "Tiszta",
+                    "detected": "\u00c9szlelt",
+                    "tested": "Tesztelt"
+                }
+            },
+            "stick_cleaner_dust_bag_usage": {
+                "name": "Porzs\u00e1k ciklusok",
+                "unit_of_measurement": "ciklus"
+            },
+            "stick_cleaner_dustbin_last_emptied": {
+                "name": "Utolj\u00e1ra ki\u00fcr\u00edtve"
+            },
+            "stick_cleaner_operating_state": {
+                "state": {
+                    "emptying_dustbin": "Portart\u00e1ly ki\u00fcr\u00edt\u00e9se",
+                    "ready": "K\u00e9szen \u00e1ll",
+                    "using_vacuum": "Porsz\u00edv\u00f3 haszn\u00e1lat",
+                    "uv_cleaning": "UV tiszt\u00edt\u00e1s",
+                    "uv_paused": "UV sz\u00fcneteltetve"
+                }
+            },
+            "thermostat_cooling_setpoint": {
+                "name": "H\u0171t\u00e9si be\u00e1ll\u00edtott \u00e9rt\u00e9k"
+            },
+            "thermostat_fan_mode": {
+                "name": "Ventil\u00e1tor m\u00f3d"
+            },
+            "thermostat_heating_setpoint": {
+                "name": "F\u0171t\u00e9si be\u00e1ll\u00edtott \u00e9rt\u00e9k"
+            },
+            "thermostat_mode": {
+                "name": "M\u00f3d"
+            },
+            "thermostat_operating_state": {
+                "name": "M\u0171k\u00f6d\u00e9si \u00e1llapot"
+            },
+            "thermostat_setpoint": {
+                "name": "Be\u00e1ll\u00edtott \u00e9rt\u00e9k"
+            },
+            "tv_channel": {
+                "name": "TV csatorna"
+            },
+            "tv_channel_name": {
+                "name": "TV csatorna neve"
+            },
+            "uv_index": {
+                "name": "UV-index"
+            },
+            "washer_job_state": {
+                "name": "Munkafolyamat \u00e1llapota",
+                "state": {
+                    "ai_rinse": "AI \u00f6bl\u00edt\u00e9s",
+                    "ai_spin": "AI centrifug\u00e1l\u00e1s",
+                    "ai_wash": "AI mos\u00e1s",
+                    "air_wash": "Leveg\u0151s mos\u00e1s",
+                    "cooling": "H\u0171t\u00e9s",
+                    "delay_wash": "K\u00e9sleltetett mos\u00e1s",
+                    "drying": "Sz\u00e1r\u00edt\u00e1s",
+                    "finish": "Befejez\u00e9s",
+                    "freeze_protection": "Fagyv\u00e9delem",
+                    "none": "Nincs",
+                    "pre_wash": "El\u0151mos\u00e1s",
+                    "rinse": "\u00d6bl\u00edt\u00e9s",
+                    "spin": "Centrifug\u00e1l\u00e1s",
+                    "wash": "Mos\u00e1s",
+                    "weight_sensing": "S\u00faly\u00e9rz\u00e9kel\u00e9s",
+                    "wrinkle_prevent": "Gy\u0171r\u0151d\u00e9sg\u00e1tl\u00e1s"
+                }
+            },
+            "washer_machine_state": {
+                "name": "G\u00e9p \u00e1llapota",
+                "state": {
+                    "pause": "Sz\u00fcnetel",
+                    "run": "\u00dczemel",
+                    "stop": "Le\u00e1ll\u00edtva"
+                }
+            },
+            "washer_mode": {
+                "name": "Mos\u00f3g\u00e9p m\u00f3d"
+            },
+            "washer_sub_completion_time": {
+                "name": "Fels\u0151 mos\u00f3g\u00e9p befejez\u00e9si id\u0151"
+            },
+            "washer_sub_job_state": {
+                "name": "Fels\u0151 mos\u00f3g\u00e9p feladat \u00e1llapot",
+                "state": {
+                    "ai_rinse": "AI \u00f6bl\u00edt\u00e9s",
+                    "ai_spin": "AI centrifug\u00e1l\u00e1s",
+                    "ai_wash": "AI mos\u00e1s",
+                    "air_wash": "Leveg\u0151s mos\u00e1s",
+                    "cooling": "H\u0171t\u00e9s",
+                    "delay_wash": "K\u00e9sleltetett mos\u00e1s",
+                    "drying": "Sz\u00e1r\u00edt\u00e1s",
+                    "finish": "Befejez\u00e9s",
+                    "freeze_protection": "Fagyv\u00e9delem",
+                    "none": "Nincs",
+                    "pre_wash": "El\u0151mos\u00e1s",
+                    "rinse": "\u00d6bl\u00edt\u00e9s",
+                    "spin": "Centrifug\u00e1l\u00e1s",
+                    "wash": "Mos\u00e1s",
+                    "weight_sensing": "S\u00faly\u00e9rz\u00e9kel\u00e9s",
+                    "wrinkle_prevent": "Gy\u0171r\u0151d\u00e9sg\u00e1tl\u00e1s"
+                }
+            },
+            "washer_sub_machine_state": {
+                "name": "Fels\u0151 mos\u00f3g\u00e9p g\u00e9p \u00e1llapot",
+                "state": {
+                    "pause": "Sz\u00fcnetel",
+                    "run": "\u00dczemel",
+                    "stop": "Le\u00e1ll\u00edtva"
+                }
+            },
+            "water_consumption": {
+                "name": "V\u00edzfogyaszt\u00e1s"
+            },
+            "water_filter_usage": {
+                "name": "V\u00edzsz\u0171r\u0151 haszn\u00e1lat"
+            },
+            "x_coordinate": {
+                "name": "X koordin\u00e1ta"
+            },
+            "y_coordinate": {
+                "name": "Y koordin\u00e1ta"
+            },
+            "z_coordinate": {
+                "name": "Z koordin\u00e1ta"
+            }
+        },
+        "switch": {
+            "add_rinse": {
+                "name": "\u00d6bl\u00edt\u00e9s hozz\u00e1ad\u00e1sa"
+            },
+            "auto_cycle_link": {
+                "name": "Automatikus Cycle Link"
+            },
+            "bubble_soak": {
+                "name": "Bubble Soak (Habos \u00e1ztat\u00e1s)"
+            },
+            "bypass_mode": {
+                "name": "Megker\u00fcl\u0151 m\u00f3d"
+            },
+            "display_lighting": {
+                "name": "Kijelz\u0151 vil\u00e1g\u00edt\u00e1s"
+            },
+            "do_not_disturb": {
+                "name": "Ne zavarjanak"
+            },
+            "dry_plus": {
+                "name": "Sz\u00e1r\u00edt\u00e1s plusz"
+            },
+            "empty_dustbin": {
+                "name": "Portart\u00e1ly ki\u00fcr\u00edt\u00e9se"
+            },
+            "heated_dry": {
+                "name": "F\u0171t\u00f6tt sz\u00e1r\u00edt\u00e1s"
+            },
+            "high_temp_wash": {
+                "name": "Magas h\u0151m\u00e9rs\u00e9klet\u0171 mos\u00e1s"
+            },
+            "hot_air_dry": {
+                "name": "Forr\u00f3 leveg\u0151s sz\u00e1r\u00edt\u00e1s"
+            },
+            "ice_maker": {
+                "name": "Kockaj\u00e9g"
+            },
+            "ice_maker_2": {
+                "name": "J\u00e9gdarabk\u00e1k"
+            },
+            "keep_fresh_mode": {
+                "name": "Frissentart\u00f3 m\u00f3d"
+            },
+            "multi_tab": {
+                "name": "T\u00f6bbfunkci\u00f3s tabletta"
+            },
+            "power_cool": {
+                "name": "Gyorsh\u0171t\u00e9s"
+            },
+            "power_freeze": {
+                "name": "Gyorsfagyaszt\u00e1s"
+            },
+            "purify": {
+                "name": "Tiszt\u00edt\u00e1s"
+            },
+            "rinse_plus": {
+                "name": "Extra \u00f6bl\u00edt\u00e9s"
+            },
+            "sabbath_mode": {
+                "name": "Sabbath m\u00f3d"
+            },
+            "sanitize": {
+                "name": "Fert\u0151tlen\u00edt\u00e9s"
+            },
+            "sanitizing_wash": {
+                "name": "Fert\u0151tlen\u00edt\u0151 mos\u00e1s"
+            },
+            "sound_detection": {
+                "name": "Hang\u00e9rz\u00e9kel\u00e9s"
+            },
+            "sound_effect": {
+                "name": "Hangeffektus"
+            },
+            "speed_booster": {
+                "name": "Gyors\u00edt\u00e1s"
+            },
+            "steam_soak": {
+                "name": "G\u0151z\u00f6s \u00e1ztat\u00e1s"
+            },
+            "storm_wash": {
+                "name": "Intenz\u00edv mos\u00e1s"
+            },
+            "wrinkle_prevent": {
+                "name": "Gy\u0171r\u0151d\u00e9sg\u00e1tl\u00f3"
+            }
+        },
+        "time": {
+            "do_not_disturb_end_time": {
+                "name": "Ne zavarjanak befejez\u00e9si id\u0151"
+            },
+            "do_not_disturb_start_time": {
+                "name": "Ne zavarjanak kezd\u00e9si id\u0151"
+            }
+        },
+        "vacuum": {
+            "vacuum": {
+                "state_attributes": {
+                    "fan_speed": {
+                        "state": {
+                            "maximum": "Maximum",
+                            "normal": "Norm\u00e1l",
+                            "quiet": "Csendes",
+                            "smart": "Okos"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "exceptions": {
+        "oauth2_implementation_unavailable": {
+            "message": "Az OAuth2-implement\u00e1ci\u00f3 nem \u00e9rhet\u0151 el, \u00fajrapr\u00f3b\u00e1lkoz\u00e1s"
+        },
+        "remote_control_status": {
+            "message": "Csak akkor m\u00f3dos\u00edthat\u00f3, ha a t\u00e1vvez\u00e9rl\u00e9s enged\u00e9lyezve van"
+        }
+    },
+    "issues": {
+        "deprecated_dhw": {
+            "description": "A(z) {entity_name} (`{entity_id}`) szenzor elavult, mivel egy \u00faj v\u00edzmeleg\u00edt\u0151 entit\u00e1s v\u00e1ltotta fel.\n\nFriss\u00edtse az ir\u00e1ny\u00edt\u00f3pultokat \u00e9s a sablonokat \u00fagy, hogy azok az \u00faj v\u00edzmeleg\u00edt\u0151 entit\u00e1st haszn\u00e1lj\u00e1k \u00e9s tiltsa le a szenzort a probl\u00e9ma megold\u00e1s\u00e1hoz.",
+            "title": "V\u00edzmeleg\u00edt\u0151 szenzorok elavultak"
+        },
+        "deprecated_dhw_scripts": {
+            "description": "A(z) {entity_name} (`{entity_id}`) szenzor elavult, mivel egy \u00faj v\u00edzmeleg\u00edt\u0151 entit\u00e1s v\u00e1ltotta fel.\n\nA szenzor az al\u00e1bbi automatizmusokban vagy szkriptekben van haszn\u00e1latban:\n{items}\n\nFriss\u00edtse a fenti automatizmusokat vagy szkripteket \u00fagy, hogy azok az \u00faj v\u00edzmeleg\u00edt\u0151 entit\u00e1st haszn\u00e1lj\u00e1k \u00e9s tiltsa le a szenzort a probl\u00e9ma megold\u00e1s\u00e1hoz.",
+            "title": "V\u00edzmeleg\u00edt\u0151 szenzorok elavultak"
+        },
+        "deprecated_media_player": {
+            "description": "A(z) {entity_name} (`{entity_id}`) szenzor elavult, mivel egy \u00faj m\u00e9dialej\u00e1tsz\u00f3 entit\u00e1s v\u00e1ltotta fel.\n\nFriss\u00edtse az ir\u00e1ny\u00edt\u00f3pultokat \u00e9s a sablonokat \u00fagy, hogy azok az \u00faj m\u00e9dialej\u00e1tsz\u00f3 entit\u00e1st haszn\u00e1lj\u00e1k \u00e9s tiltsa le a szenzort a probl\u00e9ma megold\u00e1s\u00e1hoz.",
+            "title": "A m\u00e9dialej\u00e1tsz\u00f3 szenzorok elavultak"
+        },
+        "deprecated_media_player_scripts": {
+            "description": "A(z) {entity_name} (`{entity_id}`) szenzort az \u00faj m\u00e9dialej\u00e1tsz\u00f3 entit\u00e1s v\u00e1ltotta fel, ez\u00e9rt elavult.\n\nA szenzor az al\u00e1bbi automatizmusokban vagy szkriptekben van haszn\u00e1latban:\n{items}\n\nFriss\u00edtse a fenti automatizmusokat vagy szkripteket \u00fagy, hogy azok az \u00faj m\u00e9dialej\u00e1tsz\u00f3 entit\u00e1st haszn\u00e1lj\u00e1k \u00e9s tiltsa le a szenzort a probl\u00e9ma megold\u00e1s\u00e1hoz.",
+            "title": "Elavult \u00e9rz\u00e9kel\u0151 \u00e9szlelve egyes automatizmusokban vagy szkriptekben"
+        },
+        "deprecated_switch_appliance": {
+            "description": "A(z) `{entity_id}` kapcsol\u00f3 elavult, mivel a m\u0171veletek nem m\u0171k\u00f6dtek megfelel\u0151en, ez\u00e9rt egy bin\u00e1ris \u00e9rz\u00e9kel\u0151 v\u00e1ltotta fel.\n\nK\u00e9rj\u00fck, friss\u00edtse ennek megfelel\u0151en az ir\u00e1ny\u00edt\u00f3pultokat \u00e9s a sablonokat, valamint tiltsa le a kor\u00e1bbi entit\u00e1st a probl\u00e9ma megold\u00e1s\u00e1hoz.",
+            "title": "H\u00e1ztart\u00e1si eszk\u00f6z kapcsol\u00f3ja elavult"
+        },
+        "deprecated_switch_appliance_scripts": {
+            "description": "A(z) `{entity_id}` kapcsol\u00f3 elavult, mivel a hozz\u00e1 tartoz\u00f3 m\u0171veletek nem m\u0171k\u00f6dtek, ez\u00e9rt egy bin\u00e1ris \u00e9rz\u00e9kel\u0151 v\u00e1ltotta fel.\n\nA kapcsol\u00f3 az al\u00e1bbi automatizmusokban vagy szkriptekben van haszn\u00e1latban:\n{items}\n\nHaszn\u00e1lja az \u00faj bin\u00e1ris \u00e9rz\u00e9kel\u0151t a fenti automatizmusokban vagy szkriptekben \u00e9s tiltsa le a kapcsol\u00f3t a probl\u00e9ma megold\u00e1s\u00e1hoz.",
+            "title": "H\u00e1ztart\u00e1si eszk\u00f6z kapcsol\u00f3ja elavult"
+        },
+        "deprecated_switch_dhw": {
+            "description": "A(z) `{entity_id}` kapcsol\u00f3 elavult, \u00e9s egy v\u00edzmeleg\u00edt\u0151 entit\u00e1s ker\u00fclt bevezet\u00e9sre a helyettes\u00edt\u00e9s\u00e9re.\n\nFriss\u00edtse ennek megfelel\u0151en az ir\u00e1ny\u00edt\u00f3pultokat \u00e9s a sablonokat, valamint tiltsa le a kapcsol\u00f3t a probl\u00e9ma megold\u00e1s\u00e1hoz.",
+            "title": "A h\u0151szivatty\u00fa kapcsol\u00f3 elavult"
+        },
+        "deprecated_switch_dhw_scripts": {
+            "description": "A(z) `{entity_id}` kapcsol\u00f3 elavult, \u00e9s egy v\u00edzmeleg\u00edt\u0151 entit\u00e1s ker\u00fclt bevezet\u00e9sre a helyettes\u00edt\u00e9s\u00e9re.\n\nA kapcsol\u00f3 az al\u00e1bbi automatizmusokban vagy szkriptekben van haszn\u00e1latban:\n{items}\n\nHaszn\u00e1lja az \u00faj v\u00edzmeleg\u00edt\u0151 entit\u00e1st a fenti automatizmusokban vagy szkriptekben \u00e9s tiltsa le a kapcsol\u00f3t a probl\u00e9ma megold\u00e1s\u00e1hoz.",
+            "title": "A h\u0151szivatty\u00fa kapcsol\u00f3 elavult"
+        },
+        "deprecated_switch_media_player": {
+            "description": "A(z) `{entity_id}` kapcsol\u00f3 elavult, \u00e9s egy m\u00e9dialej\u00e1tsz\u00f3 entit\u00e1s ker\u00fclt bevezet\u00e9sre a helyettes\u00edt\u00e9s\u00e9re.\n\nFriss\u00edtse ennek megfelel\u0151en az ir\u00e1ny\u00edt\u00f3pultokat \u00e9s a sablonokat, valamint tiltsa le a kapcsol\u00f3t a probl\u00e9ma megold\u00e1s\u00e1hoz.",
+            "title": "H\u00e1ztart\u00e1si eszk\u00f6z kapcsol\u00f3ja elavult"
+        },
+        "deprecated_switch_media_player_scripts": {
+            "description": "A(z) `{entity_id}` kapcsol\u00f3 elavult, \u00e9s egy m\u00e9dialej\u00e1tsz\u00f3 entit\u00e1s ker\u00fclt bevezet\u00e9sre a helyettes\u00edt\u00e9s\u00e9re.\n\nA kapcsol\u00f3 az al\u00e1bbi automatizmusokban vagy szkriptekben van haszn\u00e1latban:\n{items}\n\nHaszn\u00e1lja az \u00faj m\u00e9dialej\u00e1tsz\u00f3 entit\u00e1st a fenti automatizmusokban vagy szkriptekben, \u00e9s tiltsa le a kapcsol\u00f3t a probl\u00e9ma megold\u00e1s\u00e1hoz.",
+            "title": "H\u00e1ztart\u00e1si eszk\u00f6z kapcsol\u00f3ja elavult"
+        }
+    }
+}

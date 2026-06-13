@@ -1,0 +1,242 @@
+{
+    "entity": {
+        "binary_sensor": {
+            "child_lock": {
+                "name": "Blokada przed dzie\u0107mi"
+            },
+            "dryer_wrinkle_prevent_active": {
+                "name": "Zapobieganie zmarszczkom aktywne"
+            },
+            "oven_cavity_status": {
+                "name": "Stan drugiej komory"
+            },
+            "remote_control": {
+                "name": "Zdalna sterowanie"
+            },
+            "robot_cleaner_dust_bag": {
+                "name": "Worek na kurz pe\u0142ny"
+            },
+            "sub_remote_control": {
+                "name": "Zdalne sterowanie g\u00f3rnej zmywarki"
+            }
+        },
+        "climate": {
+            "air_conditioner": {
+                "state_attributes": {
+                    "fan_mode": {
+                        "state": {
+                            "turbo": "Turbo"
+                        }
+                    },
+                    "preset_mode": {
+                        "state": {
+                            "long_wind": "D\u0142ugi wiatr",
+                            "motion_direct": "Ruch bezpo\u015bredni",
+                            "motion_indirect": "Ruch po\u015bredni",
+                            "quiet": "Cichy",
+                            "smart": "Inteligentne oszcz\u0119dzanie",
+                            "wind_free": "Bez wiatru",
+                            "wind_free_sleep": "Bez wiatru sen"
+                        }
+                    }
+                }
+            }
+        },
+        "light": {
+            "light": {
+                "name": "\u015awiat\u0142o"
+            }
+        },
+        "number": {
+            "hood_fan_speed": {
+                "name": "Pr\u0119dko\u015b\u0107 wentylatora"
+            }
+        },
+        "select": {
+            "lamp": {
+                "state": {
+                    "off": "wy\u0142\u0105czono",
+                    "on": "w\u0142\u0105czono"
+                }
+            },
+            "robot_cleaner_cleaning_type": {
+                "name": "Tryb sprz\u0105tania",
+                "state": {
+                    "mop": "Mop",
+                    "mop_after_vacuum": "Mopowanie po odkurzaniu",
+                    "vacuum": "Odkurzanie",
+                    "vacuum_and_mop_together": "R\u00f3wnoczesne odkurzanie i mopowanie"
+                }
+            },
+            "robot_cleaner_driving_mode": {
+                "name": "Tryb jazdy",
+                "state": {
+                    "area_then_walls": "Powierzchnie, a nast\u0119pnie \u015bciany",
+                    "walls_first": "Najpierw \u015bciany"
+                }
+            },
+            "robot_cleaner_water_spray_level": {
+                "name": "Poziom wody",
+                "state": {
+                    "high": "wysoki",
+                    "low": "niski",
+                    "medium": "\u015bredni"
+                }
+            },
+            "selected_zone": {
+                "name": "Wybrana strefa"
+            },
+            "sound_detection_sensitivity": {
+                "state": {
+                    "high": "wysoki",
+                    "low": "niski",
+                    "medium": "\u015bredni"
+                }
+            }
+        },
+        "sensor": {
+            "completion_time": {
+                "name": "Czas zako\u0144czenia"
+            },
+            "dishwasher_job_state": {
+                "name": "Stan pracy",
+                "state": {
+                    "wrinkle_prevent": "Zapobieganie zmarszczkom"
+                }
+            },
+            "dishwasher_machine_state": {
+                "name": "Stan urz\u0105dzenia",
+                "state": {
+                    "run": "Pracuje"
+                }
+            },
+            "dryer_job_state": {
+                "state": {
+                    "sanitizing": "Dezynfekcja",
+                    "wrinkle_prevent": "Zapobieganie zmarszczkom"
+                }
+            },
+            "heating_mode": {
+                "state": {
+                    "defrost": "Odszranianie",
+                    "manual": "r\u0119czny"
+                }
+            },
+            "oven_completion_time_cavity_01": {
+                "name": "Czas zako\u0144czenia drugiej komory"
+            },
+            "oven_job_state": {
+                "state": {
+                    "cleaning": "Czyszczenie",
+                    "defrosting": "Rozmra\u017canie",
+                    "scheduled_end": "Planowany koniec",
+                    "scheduled_start": "Planowany start"
+                }
+            },
+            "oven_job_state_cavity_01": {
+                "name": "Stan pracy drugiej komory",
+                "state": {
+                    "cleaning": "Czyszczenie",
+                    "defrosting": "Rozmra\u017canie",
+                    "scheduled_end": "Planowany koniec",
+                    "scheduled_start": "Planowany start"
+                }
+            },
+            "oven_machine_state": {
+                "state": {
+                    "running": "Pracuje"
+                }
+            },
+            "oven_machine_state_cavity_01": {
+                "state": {
+                    "paused": "wstrzymano",
+                    "running": "Pracuje"
+                }
+            },
+            "oven_mode": {
+                "state": {
+                    "bake": "Pieczenie",
+                    "defrosting": "Rozmra\u017canie",
+                    "descale": "Odkamienianie",
+                    "steam_bake": "Pieczenie na parze",
+                    "steam_cook": "Gotowanie na parze",
+                    "warming": "Podgrzewanie"
+                }
+            },
+            "oven_mode_cavity_01": {
+                "state": {
+                    "bake": "Pieczenie",
+                    "defrosting": "Rozmra\u017canie",
+                    "descale": "Odkamienianie",
+                    "steam_bake": "Pieczenie na parze",
+                    "steam_cook": "Gotowanie na parze",
+                    "warming": "Podgrzewanie"
+                }
+            },
+            "oven_temperature_cavity_01": {
+                "name": "Temperatura drugiej komory"
+            },
+            "robot_cleaner_cleaning_mode": {
+                "name": "Tryp sprz\u0105tania",
+                "state": {
+                    "auto": "auto",
+                    "manual": "r\u0119czny",
+                    "map": "mapa",
+                    "repeat": "powt\u00f3rz",
+                    "stop": "zatrzymaj"
+                }
+            },
+            "robot_cleaner_movement": {
+                "state": {
+                    "cleaning": "sprz\u0105tanie",
+                    "idle": "brak aktywno\u015bci"
+                }
+            },
+            "washer_job_state": {
+                "state": {
+                    "wrinkle_prevent": "Zapobieganie zmarszczkom"
+                }
+            },
+            "washer_sub_completion_time": {
+                "name": "Czas zako\u0144czenia g\u00f3rnej zmywarki"
+            },
+            "washer_sub_job_state": {
+                "name": "Stan pracy g\u00f3rnej zmywarki",
+                "state": {
+                    "wrinkle_prevent": "Zapobieganie zmarszczkom"
+                }
+            },
+            "water_consumption": {
+                "name": "Zu\u017cycie wody"
+            }
+        },
+        "switch": {
+            "sanitize": {
+                "name": "Dezynfekcja"
+            },
+            "sanitizing_wash": {
+                "name": "Mycie dezynfekuj\u0105ce"
+            },
+            "speed_booster": {
+                "name": "Przyspieszenie pr\u0119dko\u015bci"
+            },
+            "wrinkle_prevent": {
+                "name": "Zapobieganie zmarszczkom"
+            }
+        },
+        "vacuum": {
+            "vacuum": {
+                "state_attributes": {
+                    "fan_speed": {
+                        "state": {
+                            "maximum": "Maksimum",
+                            "normal": "Normalny",
+                            "quiet": "Cicho",
+                            "smart": "Inteligentnie"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

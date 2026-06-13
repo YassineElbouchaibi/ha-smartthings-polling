@@ -1,0 +1,1169 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Conta j\u00e1 configurada",
+            "authorize_url_timeout": "Tempo limite ao gerar um URL de autoriza\u00e7\u00e3o.",
+            "cloud_not_enabled": "Por favor, certifique-se de que executa o Home Assistant com `{default_config}` ativado no seu configuration.yaml.",
+            "missing_configuration": "O componente n\u00e3o est\u00e1 configurado. Por favor, siga a documenta\u00e7\u00e3o.",
+            "missing_scopes": "A autentica\u00e7\u00e3o falhou. Certifique-se de que concedeu todas as permiss\u00f5es necess\u00e1rias.",
+            "no_url_available": "Nenhum URL est\u00e1 dispon\u00edvel. Para obter informa\u00e7\u00f5es sobre esse erro, [consulte a sec\u00e7\u00e3o de ajuda]({docs_url})",
+            "oauth_error": "Recebido token de autentica\u00e7\u00e3o inv\u00e1lido.",
+            "oauth_failed": "Erro ao obter o token de acesso.",
+            "oauth_implementation_unavailable": "N\u00e3o existem implementa\u00e7\u00f5es OAuth2 dispon\u00edveis de momento.",
+            "oauth_timeout": "Excedido o tempo limite ao resolver o OAuth token.",
+            "oauth_unauthorized": "Erro de autoriza\u00e7\u00e3o OAuth ao obter o token de acesso.",
+            "reauth_account_mismatch": "A conta autenticada n\u00e3o corresponde \u00e0 conta a ser reautenticada. Inicie sess\u00e3o com a conta correta e escolha a localiza\u00e7\u00e3o correta.",
+            "reauth_location_mismatch": "A localiza\u00e7\u00e3o autenticada n\u00e3o corresponde \u00e0 localiza\u00e7\u00e3o a ser reautenticada. Inicie sess\u00e3o com a conta correta e escolha a localiza\u00e7\u00e3o correta.",
+            "reauth_successful": "Reautentica\u00e7\u00e3o bem sucedida"
+        },
+        "error": {
+            "already_configured": "Conta j\u00e1 configurada"
+        },
+        "initiate_flow": {
+            "user": "Adicionar conta"
+        },
+        "step": {
+            "oauth_discovery": {
+                "description": "O Home Assistant encontrou um dispositivo SmartThings na sua rede. Prima **Enviar** para continuar a configurar o SmartThings."
+            },
+            "pick_implementation": {
+                "data": {
+                    "implementation": "Credenciais aplicacionais"
+                },
+                "data_description": {
+                    "implementation": "As credenciais que pretende utilizar para autenticar."
+                },
+                "title": "Escolha o m\u00e9todo de autentica\u00e7\u00e3o"
+            },
+            "reauth_confirm": {
+                "description": "A integra\u00e7\u00e3o do SmartThings precisa de autenticar novamente a sua conta",
+                "title": "A autentica\u00e7\u00e3o expirou para {name}"
+            }
+        }
+    },
+    "entity": {
+        "binary_sensor": {
+            "acceleration": {
+                "name": "Acelera\u00e7\u00e3o"
+            },
+            "child_lock": {
+                "name": "Bloqueio infantil"
+            },
+            "cooktop_operating_state": {
+                "name": "Estado de funcionamento"
+            },
+            "cool_select_plus_door": {
+                "name": "Porta CoolSelect+"
+            },
+            "cooler_door": {
+                "name": "Porta do frigor\u00edfico"
+            },
+            "door": {
+                "name": "Porta"
+            },
+            "dryer_wrinkle_prevent_active": {
+                "name": "Preven\u00e7\u00e3o de vincos ativa"
+            },
+            "filter_status": {
+                "name": "Estado do filtro"
+            },
+            "freezer_door": {
+                "name": "Porta do congelador"
+            },
+            "keep_fresh_mode_active": {
+                "name": "Modo manter fresco ativo"
+            },
+            "microfiber_filter_blockage": {
+                "name": "Bloqueio do filtro"
+            },
+            "oven_cavity_status": {
+                "name": "Estado da segunda cavidade"
+            },
+            "remote_control": {
+                "name": "Controlo remoto"
+            },
+            "robot_cleaner_dust_bag": {
+                "name": "Saco de p\u00f3 cheio"
+            },
+            "stick_cleaner_dust_bag": {
+                "name": "Saco de p\u00f3 cheio"
+            },
+            "stick_cleaner_status": {
+                "name": "Limpador de varas na esta\u00e7\u00e3o"
+            },
+            "sub_remote_control": {
+                "name": "Controlo remoto do topo da m\u00e1quina"
+            },
+            "valve": {
+                "name": "V\u00e1lvula"
+            }
+        },
+        "button": {
+            "cancel": {
+                "name": "Cancelar"
+            },
+            "cancel_and_drain": {
+                "name": "Cancelar e drenar"
+            },
+            "pause": {
+                "name": "Pausar"
+            },
+            "reset_hepa_filter": {
+                "name": "Repor o filtro HEPA"
+            },
+            "reset_hood_filter": {
+                "name": "Reiniciar filtro"
+            },
+            "reset_water_filter": {
+                "name": "Reiniciar o filtro de \u00e1gua"
+            },
+            "resume": {
+                "name": "Retomar"
+            },
+            "start": {
+                "name": "Iniciar"
+            },
+            "stop": {
+                "name": "Parar"
+            }
+        },
+        "climate": {
+            "air_conditioner": {
+                "state_attributes": {
+                    "fan_mode": {
+                        "state": {
+                            "turbo": "Turbo"
+                        }
+                    },
+                    "preset_mode": {
+                        "state": {
+                            "long_wind": "Vento longo",
+                            "motion_direct": "Movimento direto",
+                            "motion_indirect": "Movimento indireto",
+                            "quiet": "Silencioso",
+                            "smart": "Poupan\u00e7a inteligente",
+                            "wind_free": "WindFree",
+                            "wind_free_sleep": "Sono WindFree"
+                        }
+                    }
+                }
+            }
+        },
+        "event": {
+            "button": {
+                "state": {
+                    "double": "Duplo",
+                    "down": "Para baixo",
+                    "down_2x": "Para baixo 2x",
+                    "down_3x": "Para baixo 3x",
+                    "down_4x": "Para baixo 4x",
+                    "down_5x": "Para baixo 5x",
+                    "down_6x": "Para baixo 6x",
+                    "down_hold": "Para baixo manter",
+                    "held": "Mantido",
+                    "pushed": "Premido",
+                    "pushed_2x": "Premido 2x",
+                    "pushed_3x": "Premido 3x",
+                    "pushed_4x": "Premido 4x",
+                    "pushed_5x": "Premido 5x",
+                    "pushed_6x": "Premido 6x",
+                    "swipe_down": "Deslizar para baixo",
+                    "swipe_left": "Deslizar para a esquerda",
+                    "swipe_right": "Deslizar para a direita",
+                    "swipe_up": "Deslizar para cima",
+                    "up": "Para cima",
+                    "up_2x": "Para cima 2x",
+                    "up_3x": "Para cima 3x",
+                    "up_4x": "Para cima 4x",
+                    "up_5x": "Para cima 5x",
+                    "up_6x": "Para cima 6x",
+                    "up_hold": "Para cima manter"
+                }
+            }
+        },
+        "fan": {
+            "hood": {
+                "state_attributes": {
+                    "preset_mode": {
+                        "state": {
+                            "smart": "Inteligente"
+                        }
+                    }
+                }
+            }
+        },
+        "light": {
+            "light": {
+                "name": "Luz"
+            }
+        },
+        "media_player": {
+            "media_player": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "am": "",
+                            "analog1": "Anal\u00f3gico 1",
+                            "analog2": "Anal\u00f3gico 2",
+                            "analog3": "Anal\u00f3gico 3",
+                            "aux": "",
+                            "bluetooth": "Bluetooth",
+                            "cd": "",
+                            "coaxial": "Coaxial",
+                            "digital": "Digital",
+                            "digital_input": "Entrada digital",
+                            "digital_tv": "TV digital",
+                            "fm": "",
+                            "hdmi": "",
+                            "hdmi1": "",
+                            "hdmi2": "",
+                            "hdmi3": "",
+                            "hdmi4": "",
+                            "hdmi5": "",
+                            "hdmi6": "",
+                            "melon": "Mel\u00e3o",
+                            "network": "Rede",
+                            "optical": "\u00d3tico",
+                            "phono": "Fono",
+                            "usb": "",
+                            "wifi": "",
+                            "youtube": ""
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "cool_select_plus_temperature": {
+                "name": "Temperatura CoolSelect+"
+            },
+            "cooler_temperature": {
+                "name": "Temperatura do frigor\u00edfico"
+            },
+            "freezer_temperature": {
+                "name": "Temperatura do congelador"
+            },
+            "hood_fan_speed": {
+                "name": "Velocidade da ventoinha"
+            },
+            "target_temperature": {
+                "name": "Temperatura alvo"
+            },
+            "washer_rinse_cycles": {
+                "name": "Ciclos de enxaguamento",
+                "unit_of_measurement": "ciclos"
+            }
+        },
+        "select": {
+            "detergent_amount": {
+                "name": "Quantidade de detergente a distribuir",
+                "state": {
+                    "custom": "Personalizado",
+                    "extra": "Extra",
+                    "less": "Menos",
+                    "none": "Desligado",
+                    "standard": "Padr\u00e3o"
+                }
+            },
+            "dust_filter_alarm": {
+                "name": "Limiar de alarme do filtro de poeiras",
+                "unit_of_measurement": "horas"
+            },
+            "flexible_detergent_amount": {
+                "name": "Compartimento flex\u00edvel para a quantidade a dispensar",
+                "state": {
+                    "custom": "Personalizado",
+                    "extra": "Extra",
+                    "less": "Menos",
+                    "none": "Desligado",
+                    "standard": "Padr\u00e3o"
+                }
+            },
+            "lamp": {
+                "name": "L\u00e2mpada",
+                "state": {
+                    "extra_high": "Extra alto",
+                    "high": "Alto",
+                    "low": "Baixo",
+                    "mid": "M\u00e9dio",
+                    "off": "Desligado",
+                    "on": "Ligado"
+                }
+            },
+            "operating_state": {
+                "state": {
+                    "pause": "Em pausa",
+                    "run": "Em funcionamento",
+                    "stop": "Parado"
+                }
+            },
+            "robot_cleaner_cleaning_type": {
+                "name": "Tipo de limpeza",
+                "state": {
+                    "mop": "Mopa",
+                    "mop_after_vacuum": "Esfregar depois de aspirar",
+                    "vacuum": "Aspirar",
+                    "vacuum_and_mop_together": "Aspirar e passar a mopa em conjunto"
+                }
+            },
+            "robot_cleaner_driving_mode": {
+                "name": "Modo de condu\u00e7\u00e3o",
+                "state": {
+                    "area_then_walls": "\u00c1rea e depois paredes",
+                    "quick_clean_zigzag_pattern": "Limpeza r\u00e1pida num padr\u00e3o em ziguezague",
+                    "walls_first": "Primeiro as paredes"
+                }
+            },
+            "robot_cleaner_sound_mode": {
+                "name": "Modo de som",
+                "state": {
+                    "mute": "Silenciar",
+                    "tone": "Tom",
+                    "voice": "Voz"
+                }
+            },
+            "robot_cleaner_water_spray_level": {
+                "name": "N\u00edvel da \u00e1gua",
+                "state": {
+                    "high": "Alto",
+                    "low": "Baixo",
+                    "medium": "M\u00e9dio",
+                    "moderate_high": "Moderado elevado",
+                    "moderate_low": "Moderado baixo"
+                }
+            },
+            "selected_zone": {
+                "name": "Zona selecionada",
+                "state": {
+                    "all": "Todos",
+                    "lower": "Inferior",
+                    "none": "Nenhum",
+                    "upper": "Superior"
+                }
+            },
+            "soil_level": {
+                "name": "N\u00edvel do solo",
+                "state": {
+                    "down": "Para baixo",
+                    "extra_heavy": "Extra pesado",
+                    "extra_light": "Extra leve",
+                    "heavy": "Pesado",
+                    "light": "Luz",
+                    "none": "Nenhum",
+                    "normal": "Normal",
+                    "up": "Para cima"
+                }
+            },
+            "sound_detection_sensitivity": {
+                "name": "Sensibilidade de dete\u00e7\u00e3o de som",
+                "state": {
+                    "high": "Alto",
+                    "low": "Baixo",
+                    "medium": "M\u00e9dio"
+                }
+            },
+            "spin_level": {
+                "name": "N\u00edvel de rota\u00e7\u00e3o",
+                "state": {
+                    "1000": "",
+                    "1200": "",
+                    "1400": "",
+                    "1600": "",
+                    "200": "",
+                    "400": "",
+                    "600": "",
+                    "800": "",
+                    "delicate": "Delicado",
+                    "extra_high": "Extra alto",
+                    "extra_low": "Extra baixo",
+                    "high": "Alto",
+                    "low": "Baixo",
+                    "medium": "M\u00e9dio",
+                    "no_spin": "Sem rota\u00e7\u00e3o",
+                    "none": "Nenhum",
+                    "rinse_hold": "Reten\u00e7\u00e3o do enxaguamento"
+                }
+            },
+            "water_temperature": {
+                "name": "Temperatura da \u00e1gua",
+                "state": {
+                    "20": "20",
+                    "30": "30",
+                    "40": "40",
+                    "50": "50",
+                    "60": "60",
+                    "65": "65",
+                    "70": "70",
+                    "75": "75",
+                    "80": "80",
+                    "90": "90",
+                    "95": "95",
+                    "cold": "Frio",
+                    "cool": "Fresco",
+                    "eco_warm": "Morno Eco",
+                    "extra_hot": "Extra quente",
+                    "extra_low": "Extra baixo",
+                    "high": "Alto",
+                    "hot": "Quente",
+                    "low": "Baixo",
+                    "medium": "M\u00e9dio",
+                    "medium_low": "M\u00e9dio Baixo",
+                    "none": "Nenhum",
+                    "semi_hot": "Meio Quente",
+                    "tap_cold": "Torneira fria",
+                    "warm": "Quente"
+                }
+            },
+            "zone_booster": {
+                "name": "Refor\u00e7o de zona",
+                "state": {
+                    "all": "Todos",
+                    "left": "Esquerda",
+                    "none": "Nenhum",
+                    "right": "Direita"
+                }
+            }
+        },
+        "sensor": {
+            "air_conditioner_mode": {
+                "name": "Modo de ar condicionado"
+            },
+            "air_quality": {
+                "name": "Qualidade do ar"
+            },
+            "alarm": {
+                "name": "Alarme",
+                "state": {
+                    "both": "Estrobosc\u00f3pio e sirene",
+                    "off": "Desligado",
+                    "siren": "Sirene",
+                    "strobe": "Estrobosc\u00f3pio"
+                }
+            },
+            "audio_volume": {
+                "name": "Volume"
+            },
+            "body_mass_index": {
+                "name": "\u00cdndice de massa corporal"
+            },
+            "body_weight": {
+                "name": "Peso corporal"
+            },
+            "brightness_intensity": {
+                "name": "Intensidade do brilho"
+            },
+            "carbon_monoxide_detector": {
+                "name": "Detetor de mon\u00f3xido de carbono",
+                "state": {
+                    "clear": "Limpo",
+                    "detected": "Detetado",
+                    "tested": "Testado"
+                }
+            },
+            "completion_time": {
+                "name": "Tempo de conclus\u00e3o"
+            },
+            "cooktop_operating_state": {
+                "name": "Estado de funcionamento",
+                "state": {
+                    "finished": "Terminado",
+                    "paused": "Em pausa",
+                    "ready": "Pronto",
+                    "run": "Em funcionamento"
+                }
+            },
+            "cooler_temperature": {
+                "name": "Temperatura do frigor\u00edfico"
+            },
+            "dishwasher_job_state": {
+                "name": "Estado do trabalho",
+                "state": {
+                    "air_wash": "Lavagem a ar",
+                    "cooling": "A arrefecer",
+                    "drying": "A secar",
+                    "finish": "Acabamento",
+                    "pre_drain": "Pr\u00e9-drenagem",
+                    "pre_wash": "Pr\u00e9-lavagem",
+                    "rinse": "Enxaguar",
+                    "spin": "Centrifuga\u00e7\u00e3o",
+                    "wash": "Lavagem",
+                    "wrinkle_prevent": "Preven\u00e7\u00e3o de rugas"
+                }
+            },
+            "dishwasher_machine_state": {
+                "name": "Estado da m\u00e1quina",
+                "state": {
+                    "pause": "Em pausa",
+                    "run": "Em funcionamento",
+                    "stop": "Parado"
+                }
+            },
+            "diverter_valve_position": {
+                "name": "Posi\u00e7\u00e3o da v\u00e1lvula",
+                "state": {
+                    "room": "Divis\u00e3o",
+                    "tank": "Tanque"
+                }
+            },
+            "dryer_job_state": {
+                "name": "Estado do trabalho",
+                "state": {
+                    "ai_drying": "Secagem por IA",
+                    "continuous_dehumidifying": "Desumidifica\u00e7\u00e3o cont\u00ednua",
+                    "cooling": "A arrefecer",
+                    "dehumidifying": "A desumidificar",
+                    "delay_wash": "Lavagem retardada",
+                    "drying": "A secar",
+                    "finished": "Terminado",
+                    "freeze_protection": "Prote\u00e7\u00e3o contra congelamento",
+                    "internal_care": "Cuidados internos",
+                    "none": "Nenhum",
+                    "refreshing": "A refrescar",
+                    "sanitizing": "A higienizar",
+                    "thawing_frozen_inside": "A descongelar o interior congelado",
+                    "weight_sensing": "Dete\u00e7\u00e3o de peso",
+                    "wrinkle_prevent": "Preven\u00e7\u00e3o de rugas"
+                }
+            },
+            "dryer_machine_state": {
+                "name": "Estado da m\u00e1quina",
+                "state": {
+                    "pause": "Em pausa",
+                    "run": "Em funcionamento",
+                    "stop": "Parado"
+                }
+            },
+            "dryer_mode": {
+                "name": "Modo de secagem"
+            },
+            "energy_difference": {
+                "name": "Diferen\u00e7a de energia"
+            },
+            "energy_saved": {
+                "name": "Poupan\u00e7a de energia"
+            },
+            "equivalent_carbon_dioxide": {
+                "name": "Di\u00f3xido de carbono equivalente"
+            },
+            "formaldehyde": {
+                "name": "Formalde\u00eddo"
+            },
+            "freezer_temperature": {
+                "name": "Temperatura do congelador"
+            },
+            "gas_meter": {
+                "name": "Contador de g\u00e1s"
+            },
+            "gas_meter_calorific": {
+                "name": "Calor\u00edfico do contador de g\u00e1s"
+            },
+            "gas_meter_time": {
+                "name": "Hora do contador de g\u00e1s"
+            },
+            "heating_mode": {
+                "name": "Queimador {burner_id} modo de aquecimento",
+                "state": {
+                    "boost": "Turbo",
+                    "defrost": "Descongelar",
+                    "keep_warm": "Manter quente",
+                    "manual": "Manual",
+                    "melt": "Derreter",
+                    "off": "Desligado",
+                    "quick_preheat": "Pr\u00e9-aquecimento r\u00e1pido",
+                    "simmer": "Ferver em lume brando"
+                }
+            },
+            "hood_filter_usage": {
+                "name": "Utiliza\u00e7\u00e3o do filtro"
+            },
+            "infrared_level": {
+                "name": "N\u00edvel de infravermelhos"
+            },
+            "lighting_mode": {
+                "name": "Modo de ilumina\u00e7\u00e3o de atividade"
+            },
+            "link_quality": {
+                "name": "Qualidade da liga\u00e7\u00e3o"
+            },
+            "manual_level": {
+                "name": "Queimador {burner_id} n\u00edvel"
+            },
+            "media_input_source": {
+                "name": "Fonte de entrada multim\u00e9dia",
+                "state": {
+                    "am": "AM",
+                    "analog1": "Anal\u00f3gico 1",
+                    "analog2": "Anal\u00f3gico 2",
+                    "analog3": "Anal\u00f3gico 3",
+                    "aux": "AUX",
+                    "bluetooth": "Bluetooth",
+                    "cd": "CD",
+                    "coaxial": "Coaxial",
+                    "digital": "Digital",
+                    "digitaltv": "TV digital",
+                    "fm": "FM",
+                    "hdmi": "HDMI",
+                    "hdmi1": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "hdmi4": "HDMI 4",
+                    "hdmi5": "HDMI 5",
+                    "hdmi6": "HDMI 6",
+                    "melon": "Mel\u00e3o",
+                    "network": "Rede",
+                    "optical": "\u00d3tico",
+                    "phono": "Fono",
+                    "usb": "USB",
+                    "wifi": "Wi-Fi",
+                    "youtube": "YouTube"
+                }
+            },
+            "media_playback_repeat": {
+                "name": "Repeti\u00e7\u00e3o da reprodu\u00e7\u00e3o multim\u00e9dia"
+            },
+            "media_playback_shuffle": {
+                "name": "Reprodu\u00e7\u00e3o aleat\u00f3ria de multim\u00e9dia"
+            },
+            "media_playback_status": {
+                "name": "Estado da reprodu\u00e7\u00e3o multim\u00e9dia"
+            },
+            "microfiber_filter_job_state": {
+                "name": "Estado do trabalho",
+                "state": {
+                    "bypassing": "Contornar",
+                    "filtering": "Filtragem",
+                    "none": "Nenhum",
+                    "sensing": "Dete\u00e7\u00e3o de peso",
+                    "stopping": "A parar",
+                    "waiting": "Em espera"
+                }
+            },
+            "microfiber_filter_operating_state": {
+                "name": "Estado de funcionamento",
+                "state": {
+                    "paused": "Em pausa",
+                    "ready": "Pronto",
+                    "running": "Em funcionamento"
+                }
+            },
+            "odor_sensor": {
+                "name": "Sensor de odores"
+            },
+            "oven_completion_time_cavity_01": {
+                "name": "Tempo de conclus\u00e3o da segunda cavidade"
+            },
+            "oven_job_state": {
+                "name": "Estado do trabalho",
+                "state": {
+                    "cleaning": "A limpar",
+                    "cooking": "A cozinhar",
+                    "cooling": "A arrefecer",
+                    "defrosting": "A descongelar",
+                    "draining": "A drenar",
+                    "fast_preheat": "Pr\u00e9-aquecimento r\u00e1pido",
+                    "finished": "Terminado",
+                    "preheat": "Pr\u00e9-aquecer",
+                    "ready": "Pronto",
+                    "rinsing": "A enxaguar",
+                    "scheduled_end": "Fim programado",
+                    "scheduled_start": "In\u00edcio programado",
+                    "searing": "A selar",
+                    "sensing": "A detetar",
+                    "stone_heating": "Aquecimento de pedra",
+                    "time_hold_preheat": "Tempo de espera pr\u00e9-aquecimento",
+                    "warming": "A aquecer"
+                }
+            },
+            "oven_job_state_cavity_01": {
+                "name": "Estado do segundo trabalho de cavidade",
+                "state": {
+                    "cleaning": "A limpar",
+                    "cooking": "A cozinhar",
+                    "cooling": "A arrefecer",
+                    "defrosting": "A descongelar",
+                    "draining": "A drenar",
+                    "fast_preheat": "Pr\u00e9-aquecimento r\u00e1pido",
+                    "finished": "Terminado",
+                    "preheat": "Pr\u00e9-aquecer",
+                    "ready": "Pronto",
+                    "rinsing": "A enxaguar",
+                    "scheduled_end": "Fim programado",
+                    "scheduled_start": "In\u00edcio programado",
+                    "searing": "A selar",
+                    "sensing": "A detetar",
+                    "stone_heating": "Aquecimento de pedra",
+                    "time_hold_preheat": "Tempo de espera pr\u00e9-aquecimento",
+                    "warming": "A aquecer"
+                }
+            },
+            "oven_machine_state": {
+                "name": "Estado da m\u00e1quina",
+                "state": {
+                    "paused": "Em pausa",
+                    "ready": "Pronto",
+                    "running": "Em funcionamento"
+                }
+            },
+            "oven_machine_state_cavity_01": {
+                "name": "Estado da m\u00e1quina da segunda cavidade",
+                "state": {
+                    "paused": "Em pausa",
+                    "ready": "Pronto",
+                    "running": "Em funcionamento"
+                }
+            },
+            "oven_mode": {
+                "name": "Modo de forno",
+                "state": {
+                    "bake": "Cozer",
+                    "bottom_heat": "Calor em baixo",
+                    "broil": "Grelhar",
+                    "convection_bake": "Cozedura por convec\u00e7\u00e3o",
+                    "convection_broil": "Grelhador de convec\u00e7\u00e3o",
+                    "convection_roast": "Assado a convec\u00e7\u00e3o",
+                    "conventional": "Convencional",
+                    "defrosting": "A descongelar",
+                    "dehydrate": "Desidratar",
+                    "descale": "Descalcificar",
+                    "grill": "Grelha",
+                    "heating": "A aquecer",
+                    "microwave": "Micro-ondas",
+                    "microwave_plus_convection": "Micro-ondas e convec\u00e7\u00e3o",
+                    "microwave_plus_grill": "Micro-ondas e grelhador",
+                    "microwave_plus_hot_blast": "Micro-ondas e jato de ar quente",
+                    "microwave_plus_hot_blast_2": "Micro-ondas e jato de ar quente 2",
+                    "others": "Outros",
+                    "proof": "Modo de fermenta\u00e7\u00e3o",
+                    "rinse": "Enxaguar",
+                    "slim_middle": "Magro m\u00e9dio",
+                    "slim_strong": "Magro e forte",
+                    "slow_cook": "Cozinhar lentamente",
+                    "steam_bake": "Cozedura a vapor",
+                    "steam_bottom_heat_plus_convection": "Calor de fundo a vapor e convec\u00e7\u00e3o",
+                    "steam_cook": "Cozinhar a vapor",
+                    "steam_roast": "Assar a vapor",
+                    "strong_steam": "Vapor forte",
+                    "warming": "A aquecer"
+                }
+            },
+            "oven_mode_cavity_01": {
+                "name": "Modo de forno de segunda cavidade",
+                "state": {
+                    "bake": "Cozer",
+                    "bottom_heat": "Calor em baixo",
+                    "broil": "Grelhar",
+                    "convection_bake": "Cozedura por convec\u00e7\u00e3o",
+                    "convection_broil": "Grelhador de convec\u00e7\u00e3o",
+                    "convection_roast": "Assado a convec\u00e7\u00e3o",
+                    "conventional": "Convencional",
+                    "defrosting": "A descongelar",
+                    "dehydrate": "Desidratar",
+                    "descale": "Descalcificar",
+                    "grill": "Grelha",
+                    "heating": "A aquecer",
+                    "microwave": "Micro-ondas",
+                    "microwave_plus_convection": "Micro-ondas e convec\u00e7\u00e3o",
+                    "microwave_plus_grill": "Micro-ondas e grelhador",
+                    "microwave_plus_hot_blast": "Micro-ondas e jato de ar quente",
+                    "microwave_plus_hot_blast_2": "Micro-ondas e jato de ar quente 2",
+                    "others": "Outros",
+                    "proof": "Modo de fermenta\u00e7\u00e3o",
+                    "rinse": "Enxaguar",
+                    "slim_middle": "Magro m\u00e9dio",
+                    "slim_strong": "Magro e forte",
+                    "slow_cook": "Cozinhar lentamente",
+                    "steam_bake": "Cozedura a vapor",
+                    "steam_bottom_heat_plus_convection": "Calor de fundo a vapor e convec\u00e7\u00e3o",
+                    "steam_cook": "Cozinhar a vapor",
+                    "steam_roast": "Assar a vapor",
+                    "strong_steam": "Vapor forte",
+                    "warming": "A aquecer"
+                }
+            },
+            "oven_setpoint": {
+                "name": "Ponto de ajuste"
+            },
+            "oven_setpoint_cavity_01": {
+                "name": "Segundo ponto de regula\u00e7\u00e3o da cavidade"
+            },
+            "oven_temperature_cavity_01": {
+                "name": "Temperatura da segunda cavidade"
+            },
+            "pm10_health_concern": {
+                "name": "Preocupa\u00e7\u00e3o com a sa\u00fade relacionada ao PM10",
+                "state": {
+                    "good": "Boa",
+                    "hazardous": "Perigoso",
+                    "moderate": "Moderado",
+                    "slightly_unhealthy": "Ligeiramente insalubre",
+                    "unhealthy": "Insalubre",
+                    "very_unhealthy": "Muito insalubre"
+                }
+            },
+            "pm1_health_concern": {
+                "name": "Preocupa\u00e7\u00e3o com a sa\u00fade relacionada ao PM1",
+                "state": {
+                    "good": "Boa",
+                    "hazardous": "Perigoso",
+                    "moderate": "Moderado",
+                    "slightly_unhealthy": "Ligeiramente insalubre",
+                    "unhealthy": "Insalubre",
+                    "very_unhealthy": "Muito insalubre"
+                }
+            },
+            "pm25_health_concern": {
+                "name": "Preocupa\u00e7\u00e3o com a sa\u00fade relacionada \u00e0s PM2.5",
+                "state": {
+                    "good": "Boa",
+                    "hazardous": "Perigoso",
+                    "moderate": "Moderado",
+                    "slightly_unhealthy": "Ligeiramente insalubre",
+                    "unhealthy": "Insalubre",
+                    "very_unhealthy": "Muito insalubre"
+                }
+            },
+            "power_energy": {
+                "name": "Energia el\u00e9trica"
+            },
+            "power_source": {
+                "name": "Fonte de alimenta\u00e7\u00e3o"
+            },
+            "refrigeration_setpoint": {
+                "name": "Ponto de ajuste"
+            },
+            "robot_cleaner_cleaning_mode": {
+                "name": "Modo de limpeza",
+                "state": {
+                    "auto": "Auto",
+                    "manual": "Manual",
+                    "map": "Mapa",
+                    "part": "Parcial",
+                    "repeat": "Repetir",
+                    "stop": "Parar"
+                }
+            },
+            "robot_cleaner_movement": {
+                "name": "Movimento",
+                "state": {
+                    "after": "Ap\u00f3s",
+                    "alarm": "Alarme",
+                    "charging": "A carregar",
+                    "cleaning": "A limpar",
+                    "homing": "A ir para a base",
+                    "idle": "Inativo",
+                    "off": "Desligado",
+                    "pause": "Em pausa",
+                    "point": "Ponto",
+                    "reserve": "Reserva",
+                    "washing_mop": "A lavar a mopa"
+                }
+            },
+            "robot_cleaner_turbo_mode": {
+                "name": "Modo turbo",
+                "state": {
+                    "extra_silence": "Extra silencioso",
+                    "off": "Desligado",
+                    "on": "Ligado",
+                    "silence": "Silencioso"
+                }
+            },
+            "smoke_detector": {
+                "name": "Detetor de fumo",
+                "state": {
+                    "clear": "Limpo",
+                    "detected": "Detetado",
+                    "tested": "Testado"
+                }
+            },
+            "stick_cleaner_dust_bag_usage": {
+                "name": "Ciclos do saco de p\u00f3",
+                "unit_of_measurement": "ciclos"
+            },
+            "stick_cleaner_dustbin_last_emptied": {
+                "name": "\u00daltimo esvaziamento"
+            },
+            "stick_cleaner_operating_state": {
+                "state": {
+                    "emptying_dustbin": "A esvaziar o dep\u00f3sito de p\u00f3",
+                    "ready": "Pronto",
+                    "using_vacuum": "Utilizar aspirador",
+                    "uv_cleaning": "Limpeza UV",
+                    "uv_paused": "UV em pausa"
+                }
+            },
+            "thermostat_cooling_setpoint": {
+                "name": "Ponto de regula\u00e7\u00e3o do arrefecimento"
+            },
+            "thermostat_fan_mode": {
+                "name": "Modo ventila\u00e7\u00e3o"
+            },
+            "thermostat_heating_setpoint": {
+                "name": "Ponto de regula\u00e7\u00e3o do aquecimento"
+            },
+            "thermostat_mode": {
+                "name": "Modo"
+            },
+            "thermostat_operating_state": {
+                "name": "Estado de funcionamento"
+            },
+            "thermostat_setpoint": {
+                "name": "Ponto de ajuste"
+            },
+            "tv_channel": {
+                "name": "Canal de televis\u00e3o"
+            },
+            "tv_channel_name": {
+                "name": "Nome do canal de televis\u00e3o"
+            },
+            "uv_index": {
+                "name": "\u00cdndice UV"
+            },
+            "washer_job_state": {
+                "name": "Estado do trabalho",
+                "state": {
+                    "ai_rinse": "Enxaguamento com IA",
+                    "ai_spin": "Centrifuga\u00e7\u00e3o IA",
+                    "ai_wash": "Lavagem IA",
+                    "air_wash": "Lavagem a ar",
+                    "cooling": "A arrefecer",
+                    "delay_wash": "Lavagem retardada",
+                    "drying": "A secar",
+                    "finish": "Acabamento",
+                    "freeze_protection": "Prote\u00e7\u00e3o contra congelamento",
+                    "none": "Nenhum",
+                    "pre_wash": "Pr\u00e9-lavagem",
+                    "rinse": "Enxaguar",
+                    "spin": "Centrifuga\u00e7\u00e3o",
+                    "wash": "Lavagem",
+                    "weight_sensing": "Dete\u00e7\u00e3o de peso",
+                    "wrinkle_prevent": "Preven\u00e7\u00e3o de rugas"
+                }
+            },
+            "washer_machine_state": {
+                "name": "Estado da m\u00e1quina",
+                "state": {
+                    "pause": "Em pausa",
+                    "run": "Em funcionamento",
+                    "stop": "Parado"
+                }
+            },
+            "washer_mode": {
+                "name": "Modo de lavagem"
+            },
+            "washer_sub_completion_time": {
+                "name": "Tempo de conclus\u00e3o para o topo da m\u00e1quina"
+            },
+            "washer_sub_job_state": {
+                "name": "Estado do trabalho do topo da m\u00e1quina",
+                "state": {
+                    "ai_rinse": "Enxaguamento com IA",
+                    "ai_spin": "Centrifuga\u00e7\u00e3o IA",
+                    "ai_wash": "Lavagem IA",
+                    "air_wash": "Lavagem a ar",
+                    "cooling": "A arrefecer",
+                    "delay_wash": "Lavagem retardada",
+                    "drying": "A secar",
+                    "finish": "Acabamento",
+                    "freeze_protection": "Prote\u00e7\u00e3o contra congelamento",
+                    "none": "Nenhum",
+                    "pre_wash": "Pr\u00e9-lavagem",
+                    "rinse": "Enxaguar",
+                    "spin": "Centrifuga\u00e7\u00e3o",
+                    "wash": "Lavagem",
+                    "weight_sensing": "Dete\u00e7\u00e3o de peso",
+                    "wrinkle_prevent": "Preven\u00e7\u00e3o de rugas"
+                }
+            },
+            "washer_sub_machine_state": {
+                "name": "Estado da m\u00e1quina de lavar superior",
+                "state": {
+                    "pause": "Em pausa",
+                    "run": "Em funcionamento",
+                    "stop": "Parado"
+                }
+            },
+            "water_consumption": {
+                "name": "Consumo de \u00e1gua"
+            },
+            "water_filter_usage": {
+                "name": "Utiliza\u00e7\u00e3o do filtro de \u00e1gua"
+            },
+            "water_usage_current": {
+                "name": "Utiliza\u00e7\u00e3o atual de \u00e1gua"
+            },
+            "water_usage_day": {
+                "name": "Utiliza\u00e7\u00e3o da \u00e1gua hoje"
+            },
+            "water_usage_month": {
+                "name": "Consumo de \u00e1gua este m\u00eas"
+            },
+            "x_coordinate": {
+                "name": "Coordenada X"
+            },
+            "y_coordinate": {
+                "name": "Coordenada Y"
+            },
+            "z_coordinate": {
+                "name": "Coordenada Z"
+            }
+        },
+        "switch": {
+            "add_rinse": {
+                "name": "Adicionar abrilhantador"
+            },
+            "auto_cycle_link": {
+                "name": "Liga\u00e7\u00e3o do ciclo autom\u00e1tico"
+            },
+            "bubble_soak": {
+                "name": "Banho de bolhas"
+            },
+            "bypass_mode": {
+                "name": "Modo de desvio"
+            },
+            "display_lighting": {
+                "name": "Ilumina\u00e7\u00e3o do ecr\u00e3"
+            },
+            "do_not_disturb": {
+                "name": "N\u00e3o incomodar"
+            },
+            "dry_plus": {
+                "name": "Secagem plus"
+            },
+            "empty_dustbin": {
+                "name": "Esvaziar dep\u00f3sito do p\u00f3"
+            },
+            "heated_dry": {
+                "name": "Secagem aquecida"
+            },
+            "high_temp_wash": {
+                "name": "Lavagem a alta temperatura"
+            },
+            "hot_air_dry": {
+                "name": "Secagem com ar quente"
+            },
+            "ice_maker": {
+                "name": "Cubos de gelo"
+            },
+            "ice_maker_2": {
+                "name": "Picadas de gelo"
+            },
+            "keep_fresh_mode": {
+                "name": "Modo manter fresco"
+            },
+            "multi_tab": {
+                "name": "Multi-tab"
+            },
+            "power_cool": {
+                "name": "Arrefecimento r\u00e1pido"
+            },
+            "power_freeze": {
+                "name": "Congela\u00e7\u00e3o r\u00e1pida"
+            },
+            "purify": {
+                "name": "Purificar"
+            },
+            "rinse_plus": {
+                "name": "Enxaguamento plus"
+            },
+            "sabbath_mode": {
+                "name": "Modo Sabbath"
+            },
+            "sanitize": {
+                "name": "Higienizar"
+            },
+            "sanitizing_wash": {
+                "name": "Lavagem higi\u00e9nica"
+            },
+            "sound_detection": {
+                "name": "Dete\u00e7\u00e3o de som"
+            },
+            "sound_effect": {
+                "name": "Efeito sonoro"
+            },
+            "speed_booster": {
+                "name": "Refor\u00e7o de velocidade"
+            },
+            "steam_soak": {
+                "name": "Imers\u00e3o em vapor"
+            },
+            "storm_wash": {
+                "name": "Lavagem tempestade"
+            },
+            "wrinkle_prevent": {
+                "name": "Preven\u00e7\u00e3o de vincos"
+            }
+        },
+        "time": {
+            "do_not_disturb_end_time": {
+                "name": "Hora de fim de n\u00e3o incomodar"
+            },
+            "do_not_disturb_start_time": {
+                "name": "Hora de in\u00edcio de n\u00e3o incomodar"
+            }
+        },
+        "vacuum": {
+            "vacuum": {
+                "state_attributes": {
+                    "fan_speed": {
+                        "state": {
+                            "maximum": "M\u00e1ximo",
+                            "normal": "Normal",
+                            "quiet": "Silencioso",
+                            "smart": "Inteligente"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "exceptions": {
+        "oauth2_implementation_unavailable": {
+            "message": "Implementa\u00e7\u00e3o do OAuth2 indispon\u00edvel. Ser\u00e1 feita nova tentativa"
+        },
+        "remote_control_status": {
+            "message": "S\u00f3 pode ser alterado quando o controlo remoto est\u00e1 ativado"
+        }
+    },
+    "issues": {
+        "deprecated_dhw": {
+            "description": "O sensor {entity_name} (`{entity_id}`) est\u00e1 obsoleto porque foi substitu\u00eddo por uma entidade de caldeira.\n\nAtualize os seus pain\u00e9is e templates para utilizar a nova entidade de caldeira e desative o sensor para resolver este problema.",
+            "title": "Sensores de caldeira obsoletos"
+        },
+        "deprecated_dhw_scripts": {
+            "description": "O sensor {entity_name} (`{entity_id}`) est\u00e1 obsoleto porque foi substitu\u00eddo por uma entidade de caldeira.\n\nO sensor foi utilizado nas seguintes automatiza\u00e7\u00f5es ou scripts:\n{items}\n\nAtualize as automatiza\u00e7\u00f5es ou scripts acima para utilizar a nova entidade de aquecimento de \u00e1gua e desative o sensor para resolver este problema.",
+            "title": "Sensores de caldeira obsoletos"
+        },
+        "deprecated_media_player": {
+            "description": "O sensor {entity_name} (`{entity_id}`) est\u00e1 obsoleto porque foi substitu\u00eddo por uma entidade de leitor multim\u00e9dia.\n\nAtualize os seus pain\u00e9is e modelos para utilizar a nova entidade de leitor multim\u00e9dia e desative o sensor para corrigir este problema.",
+            "title": "Sensores do leitor multim\u00e9dia obsoletos"
+        },
+        "deprecated_media_player_scripts": {
+            "description": "O sensor {entity_name} (`{entity_id}`) est\u00e1 obsoleto porque foi substitu\u00eddo por uma entidade de leitor multim\u00e9dia.\n\nO sensor foi utilizado nas seguintes automatiza\u00e7\u00f5es ou scripts:\n{items}\n\nAtualize as automatiza\u00e7\u00f5es ou scripts acima para utilizar a nova entidade de leitor multim\u00e9dia e desative o sensor para corrigir este problema.",
+            "title": "Sensor obsoleto detetado em algumas automatiza\u00e7\u00f5es ou scripts"
+        },
+        "deprecated_switch_appliance": {
+            "description": "O interruptor `{entity_id}` est\u00e1 obsoleto porque as a\u00e7\u00f5es n\u00e3o funcionaram, pelo que foi substitu\u00eddo por um sensor bin\u00e1rio.\n\nAtualize os seus pain\u00e9is e modelos em conformidade e desative a entidade para corrigir este problema.",
+            "title": "Interruptor de aparelho obsoleto"
+        },
+        "deprecated_switch_appliance_scripts": {
+            "description": "O interruptor `{entity_id}` est\u00e1 obsoleto porque as a\u00e7\u00f5es n\u00e3o funcionaram, pelo que foi substitu\u00eddo por um sensor bin\u00e1rio.\n\nO interruptor foi utilizado nas seguintes automatiza\u00e7\u00f5es ou scripts:\n{items}\n\nUtilize o novo sensor bin\u00e1rio nas automatiza\u00e7\u00f5es ou scripts acima referidos e desative o interruptor para resolver este problema.",
+            "title": "Interruptor de aparelho obsoleto"
+        },
+        "deprecated_switch_dhw": {
+            "description": "O interruptor `{entity_id}` est\u00e1 obsoleto e foi adicionada uma entidade de caldeira para o substituir.\n\nAtualize os seus pain\u00e9is e modelos em conformidade e desative o interruptor para resolver este problema.",
+            "title": "Interruptor da bomba de calor obsoleto"
+        },
+        "deprecated_switch_dhw_scripts": {
+            "description": "O interruptor `{entity_id}` est\u00e1 obsoleto e foi adicionada uma entidade de caldeira para o substituir.\n\nO interruptor foi utilizado nas seguintes automatiza\u00e7\u00f5es ou scripts:\n{items}\n\nUtilize a nova entidade de caldeira nas automatiza\u00e7\u00f5es ou scripts acima referidos e desative o interruptor para resolver este problema.",
+            "title": "Interruptor da bomba de calor obsoleto"
+        },
+        "deprecated_switch_media_player": {
+            "description": "O interruptor `{entity_id}` est\u00e1 obsoleto e foi adicionada uma entidade de leitor multim\u00e9dia para o substituir.\n\nUtilize a nova entidade de leitor multim\u00e9dia nas automatiza\u00e7\u00f5es ou scripts acima referidos e desative a entidade para resolver este problema.",
+            "title": "Interruptor de aparelho obsoleto"
+        },
+        "deprecated_switch_media_player_scripts": {
+            "description": "O interruptor `{entity_id}` est\u00e1 obsoleto e foi adicionada uma entidade de leitor multim\u00e9dia para o substituir.\n\nO interruptor foi utilizado nas seguintes automatiza\u00e7\u00f5es ou scripts:\n{items}\n\nUtilize a nova entidade de leitor multim\u00e9dia nas automatiza\u00e7\u00f5es ou scripts acima referidos e desative o interruptor para resolver este problema.",
+            "title": "Interruptor de aparelho obsoleto"
+        }
+    }
+}

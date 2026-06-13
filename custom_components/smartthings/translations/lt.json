@@ -1,0 +1,1169 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Paskyra jau sukonfig\u016bruota",
+            "authorize_url_timeout": "Autorizacijos URL generavimo metu baig\u0117si skirtasis laikas.",
+            "cloud_not_enabled": "\u012esitikinkite, kad paleid\u017eiate Home Assistant su ' {default_config} ' \u012fgalinta j\u016bs\u0173 configuration.yaml.",
+            "missing_configuration": "Komponentas nesukonfig\u016bruotas. Pra\u0161ome vadovautis dokumentacija.",
+            "missing_scopes": "Autentifikuoti nepavyko. \u012esitikinkite, kad suteik\u0117te visus reikiamus leidimus.",
+            "no_url_available": "N\u0117ra URL. Nor\u0117dami gauti informacijos apie \u0161i\u0105 klaid\u0105, [\u017er. pagalbos skyri\u0173]({docs_url})",
+            "oauth_error": "Gauti neteisingi prieigos rakto duomenys.",
+            "oauth_failed": "Klaida gaunant prieigos rakt\u0105.",
+            "oauth_implementation_unavailable": "\u0160iuo metu n\u0117ra galim\u0173 OAuth2 diegim\u0173.",
+            "oauth_timeout": "OAuth prieigos rakto nagrin\u0117jimo metu baig\u0117si skirtasis laikas.",
+            "oauth_unauthorized": "OAuth prieigos teis\u0117s klaida gaunant prieigos rakt\u0105.",
+            "reauth_account_mismatch": "Autentifikuota paskyra nesutampa su paskyra, kuri\u0105 reikia autentifikuoti i\u0161 naujo. Prisijunkite naudodami tinkam\u0105 paskyr\u0105 ir pasirinkite tinkam\u0105 viet\u0105.",
+            "reauth_location_mismatch": "Autentifikuota vieta nesutampa su vieta, kuri\u0105 reikia autentifikuoti i\u0161 naujo. Prisijunkite naudodami tinkam\u0105 paskyr\u0105 ir pasirinkite tinkam\u0105 viet\u0105.",
+            "reauth_successful": "Pakartotinis autentifikavimas buvo s\u0117kmingas"
+        },
+        "error": {
+            "already_configured": "Paskyra jau sukonfig\u016bruota"
+        },
+        "initiate_flow": {
+            "user": "Prid\u0117ti paskyr\u0105"
+        },
+        "step": {
+            "oauth_discovery": {
+                "description": "Home Assistant rado SmartThings \u012frengin\u012f j\u016bs\u0173 tinkle. Paspauskite **Pateikti**, kad t\u0119stum\u0117te SmartThings nustatym\u0105."
+            },
+            "pick_implementation": {
+                "data": {
+                    "implementation": "Programos prisijungimo duomenys"
+                },
+                "data_description": {
+                    "implementation": "Prisijungimo duomenys, kuriuos norite naudoti autentifikavimui."
+                },
+                "title": "Pasirinkite autentifikavimo metod\u0105"
+            },
+            "reauth_confirm": {
+                "description": "SmartThings integracija turi i\u0161 naujo autentifikuoti paskyr\u0105",
+                "title": "Baig\u0117si {name} autentifikavimo galiojimas"
+            }
+        }
+    },
+    "entity": {
+        "binary_sensor": {
+            "acceleration": {
+                "name": "Pagreitis"
+            },
+            "child_lock": {
+                "name": "U\u017eraktas nuo vaik\u0173"
+            },
+            "cooktop_operating_state": {
+                "name": "Veikimo b\u016bsena"
+            },
+            "cool_select_plus_door": {
+                "name": "CoolSelect+ durys"
+            },
+            "cooler_door": {
+                "name": "\u0160aldytuvo durys"
+            },
+            "door": {
+                "name": "Durys"
+            },
+            "dryer_wrinkle_prevent_active": {
+                "name": "Aktyvios rauk\u0161li\u0173 prevencijos"
+            },
+            "filter_status": {
+                "name": "Filtro b\u016bsena"
+            },
+            "freezer_door": {
+                "name": "\u0160aldiklio durys"
+            },
+            "keep_fresh_mode_active": {
+                "name": "I\u0161laikyti aktyv\u0173 \u0161vie\u017ei\u0105 re\u017eim\u0105"
+            },
+            "microfiber_filter_blockage": {
+                "name": "Filtro u\u017esikim\u0161imas"
+            },
+            "oven_cavity_status": {
+                "name": "Antros ertm\u0117s b\u016bsena"
+            },
+            "remote_control": {
+                "name": "Nuotolinio valdymo pultas"
+            },
+            "robot_cleaner_dust_bag": {
+                "name": "Dulki\u0173 mai\u0161elis pilnas"
+            },
+            "stick_cleaner_dust_bag": {
+                "name": "Dulki\u0173 mai\u0161elis pilnas"
+            },
+            "stick_cleaner_status": {
+                "name": "Valiklio lazdel\u0117 stotyje"
+            },
+            "sub_remote_control": {
+                "name": "Vir\u0161utin\u0117s skalbimo ma\u0161inos nuotolinio valdymo pultas"
+            },
+            "valve": {
+                "name": "Vo\u017etuvas"
+            }
+        },
+        "button": {
+            "cancel": {
+                "name": "At\u0161aukti"
+            },
+            "cancel_and_drain": {
+                "name": "At\u0161aukti ir i\u0161tu\u0161tinti"
+            },
+            "pause": {
+                "name": "Pauz\u0117"
+            },
+            "reset_hepa_filter": {
+                "name": "Atstatyti HEPA filtr\u0105"
+            },
+            "reset_hood_filter": {
+                "name": "Atstatyti filtr\u0105"
+            },
+            "reset_water_filter": {
+                "name": "I\u0161 naujo nustatykite vandens filtr\u0105"
+            },
+            "resume": {
+                "name": "T\u0119sti"
+            },
+            "start": {
+                "name": "Prad\u0117ti"
+            },
+            "stop": {
+                "name": "Sustabdyti"
+            }
+        },
+        "climate": {
+            "air_conditioner": {
+                "state_attributes": {
+                    "fan_mode": {
+                        "state": {
+                            "turbo": "Turbo"
+                        }
+                    },
+                    "preset_mode": {
+                        "state": {
+                            "long_wind": "Ilgas v\u0117jas",
+                            "motion_direct": "Tiesioginis judesys",
+                            "motion_indirect": "Netiesioginis judesys",
+                            "quiet": "Tyliai",
+                            "smart": "I\u0161manioji taupykl\u0117",
+                            "wind_free": "WindFree",
+                            "wind_free_sleep": "WindFree miegas"
+                        }
+                    }
+                }
+            }
+        },
+        "event": {
+            "button": {
+                "state": {
+                    "double": "Dvigubas",
+                    "down": "\u017demyn",
+                    "down_2x": "\u017demyn 2x",
+                    "down_3x": "\u017demyn 3x",
+                    "down_4x": "\u017demyn 4x",
+                    "down_5x": "\u017demyn 5x",
+                    "down_6x": "\u017demyn 6x",
+                    "down_hold": "Laikykite \u017eemyn",
+                    "held": "Laikoma",
+                    "pushed": "Pastumtas",
+                    "pushed_2x": "Pastumtas 2x",
+                    "pushed_3x": "Pastumtas 3x",
+                    "pushed_4x": "Pastumtas 4x",
+                    "pushed_5x": "Pastumtas 5x",
+                    "pushed_6x": "Pastumtas 6x",
+                    "swipe_down": "Braukite \u017eemyn",
+                    "swipe_left": "Braukite kair\u0117n",
+                    "swipe_right": "Braukite de\u0161in\u0117n",
+                    "swipe_up": "Braukite auk\u0161tyn",
+                    "up": "Auk\u0161tyn",
+                    "up_2x": "Auk\u0161tyn 2x",
+                    "up_3x": "Auk\u0161tyn 3x",
+                    "up_4x": "Auk\u0161tyn 4x",
+                    "up_5x": "5x auk\u0161tyn",
+                    "up_6x": "Auk\u0161tyn 6x",
+                    "up_hold": "Laikymas auk\u0161tyn"
+                }
+            }
+        },
+        "fan": {
+            "hood": {
+                "state_attributes": {
+                    "preset_mode": {
+                        "state": {
+                            "smart": "I\u0161manus"
+                        }
+                    }
+                }
+            }
+        },
+        "light": {
+            "light": {
+                "name": "Lempa"
+            }
+        },
+        "media_player": {
+            "media_player": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "am": "AM",
+                            "analog1": "Analoginis 1",
+                            "analog2": "Analoginis 2",
+                            "analog3": "Analoginis 3",
+                            "aux": "AUX",
+                            "bluetooth": "Bluetooth",
+                            "cd": "Kompaktinis diskas",
+                            "coaxial": "Koaksialinis",
+                            "digital": "Skaitmeninis",
+                            "digital_input": "Skaitmenin\u0117 \u012fvestis",
+                            "digital_tv": "Skaitmenin\u0117 televizija",
+                            "fm": "FM",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "hdmi4": "HDMI 4",
+                            "hdmi5": "HDMI 5",
+                            "hdmi6": "HDMI 6",
+                            "melon": "Melionas",
+                            "network": "Tinklas",
+                            "optical": "Optinis",
+                            "phono": "Phono",
+                            "usb": "USB",
+                            "wifi": "Wi-Fi",
+                            "youtube": "YouTube"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "cool_select_plus_temperature": {
+                "name": "CoolSelect+ temperat\u016bra"
+            },
+            "cooler_temperature": {
+                "name": "\u0160aldytuvo temperat\u016bra"
+            },
+            "freezer_temperature": {
+                "name": "\u0160aldiklio temperat\u016bra"
+            },
+            "hood_fan_speed": {
+                "name": "Ventiliatoriaus greitis"
+            },
+            "target_temperature": {
+                "name": "Tikslin\u0117 temperat\u016bra"
+            },
+            "washer_rinse_cycles": {
+                "name": "Skalavimo ciklai",
+                "unit_of_measurement": "ciklai"
+            }
+        },
+        "select": {
+            "detergent_amount": {
+                "name": "Valiklio dozavimo kiekis",
+                "state": {
+                    "custom": "Pasirinktinis",
+                    "extra": "Papildomas",
+                    "less": "Ma\u017eiau",
+                    "none": "I\u0161jungta",
+                    "standard": "Standartinis"
+                }
+            },
+            "dust_filter_alarm": {
+                "name": "Dulki\u0173 filtro aliarmo slenkstis",
+                "unit_of_measurement": "valandos"
+            },
+            "flexible_detergent_amount": {
+                "name": "Lankstus skyriaus i\u0161leidimo kiekis",
+                "state": {
+                    "custom": "Pasirinktinis",
+                    "extra": "Papildomas",
+                    "less": "Ma\u017eiau",
+                    "none": "I\u0161jungta",
+                    "standard": "Standartinis"
+                }
+            },
+            "lamp": {
+                "name": "\u0160viestuvas",
+                "state": {
+                    "extra_high": "Ypa\u010d auk\u0161tas",
+                    "high": "Auk\u0161tas",
+                    "low": "\u017demas",
+                    "mid": "Vidurys",
+                    "off": "I\u0161jungta",
+                    "on": "\u012ejungta"
+                }
+            },
+            "operating_state": {
+                "state": {
+                    "pause": "Pristabdyta",
+                    "run": "B\u0117gimas",
+                    "stop": "Sustabdyta"
+                }
+            },
+            "robot_cleaner_cleaning_type": {
+                "name": "Valymo tipas",
+                "state": {
+                    "mop": "\u0160luost\u0117",
+                    "mop_after_vacuum": "\u0160luost\u0117 po siurbimo",
+                    "vacuum": "Dulki\u0173 siurblys",
+                    "vacuum_and_mop_together": "Siurbkite ir \u0161luokite kartu"
+                }
+            },
+            "robot_cleaner_driving_mode": {
+                "name": "Vairavimo re\u017eimas",
+                "state": {
+                    "area_then_walls": "Plotas, tada sienos",
+                    "quick_clean_zigzag_pattern": "Greitas valymas zigzago b\u016bdu",
+                    "walls_first": "Pirmiausia sienos"
+                }
+            },
+            "robot_cleaner_sound_mode": {
+                "name": "Garso re\u017eimas",
+                "state": {
+                    "mute": "Nutildyti",
+                    "tone": "Tonas",
+                    "voice": "Balsas"
+                }
+            },
+            "robot_cleaner_water_spray_level": {
+                "name": "Vandens lygis",
+                "state": {
+                    "high": "Auk\u0161tas",
+                    "low": "\u017demas",
+                    "medium": "Vidutinis",
+                    "moderate_high": "Vidutini\u0161kai auk\u0161tas",
+                    "moderate_low": "Vidutini\u0161kai \u017eemas"
+                }
+            },
+            "selected_zone": {
+                "name": "Pasirinkta zona",
+                "state": {
+                    "all": "Visi",
+                    "lower": "\u017demiau",
+                    "none": "N\u0117ra",
+                    "upper": "Vir\u0161utin\u0117"
+                }
+            },
+            "soil_level": {
+                "name": "Dirvo\u017eemio lygis",
+                "state": {
+                    "down": "\u017demyn",
+                    "extra_heavy": "Ypa\u010d sunkus",
+                    "extra_light": "Ypa\u010d \u0161viesa",
+                    "heavy": "Sunkus",
+                    "light": "\u0160viesa",
+                    "none": "N\u0117ra",
+                    "normal": "Normalus",
+                    "up": "Auk\u0161tyn"
+                }
+            },
+            "sound_detection_sensitivity": {
+                "name": "Garso aptikimo jautrumas",
+                "state": {
+                    "high": "Auk\u0161tas",
+                    "low": "\u017demas",
+                    "medium": "Vidutinis"
+                }
+            },
+            "spin_level": {
+                "name": "Sukimosi lygis",
+                "state": {
+                    "1000": "1000",
+                    "1200": "1200",
+                    "1400": "1400",
+                    "1600": "1600",
+                    "200": "200",
+                    "400": "400",
+                    "600": "600",
+                    "800": "800",
+                    "delicate": "Subtilus",
+                    "extra_high": "Ypa\u010d auk\u0161tas",
+                    "extra_low": "Labai \u017eemas",
+                    "high": "Auk\u0161tas",
+                    "low": "\u017demas",
+                    "medium": "Vidutinis",
+                    "no_spin": "N\u0117ra sukimo",
+                    "none": "N\u0117ra",
+                    "rinse_hold": "Skalavimo laikymas"
+                }
+            },
+            "water_temperature": {
+                "name": "Vandens temperat\u016bra",
+                "state": {
+                    "20": "20",
+                    "30": "30",
+                    "40": "40",
+                    "50": "50",
+                    "60": "60",
+                    "65": "65",
+                    "70": "70",
+                    "75": "75",
+                    "80": "80",
+                    "90": "90",
+                    "95": "95",
+                    "cold": "\u0160alta",
+                    "cool": "\u0160aunu",
+                    "eco_warm": "Ekologi\u0161kas \u0161iltas",
+                    "extra_hot": "Ypa\u010d kar\u0161ta",
+                    "extra_low": "Ypa\u010d \u017eemas",
+                    "high": "Auk\u0161tas",
+                    "hot": "Kar\u0161ta",
+                    "low": "\u017demas",
+                    "medium": "Vidutinis",
+                    "medium_low": "Vidutini\u0161kai \u017eemas",
+                    "none": "N\u0117ra",
+                    "semi_hot": "Pusiau kar\u0161ta",
+                    "tap_cold": "Bakstel\u0117kite \u0161alt\u0105",
+                    "warm": "\u0160ilta"
+                }
+            },
+            "zone_booster": {
+                "name": "Zonos stiprintuvas",
+                "state": {
+                    "all": "Visi",
+                    "left": "Kair\u0117",
+                    "none": "N\u0117ra",
+                    "right": "De\u0161in\u0117"
+                }
+            }
+        },
+        "sensor": {
+            "air_conditioner_mode": {
+                "name": "Oro kondicionieriaus re\u017eimas"
+            },
+            "air_quality": {
+                "name": "Oro kokyb\u0117"
+            },
+            "alarm": {
+                "name": "Signalizacija",
+                "state": {
+                    "both": "Stroboskopas ir sirena",
+                    "off": "I\u0161jungta",
+                    "siren": "Sirena",
+                    "strobe": "Stroboskopas"
+                }
+            },
+            "audio_volume": {
+                "name": "Garsumas"
+            },
+            "body_mass_index": {
+                "name": "K\u016bno mas\u0117s indeksas"
+            },
+            "body_weight": {
+                "name": "K\u016bno svoris"
+            },
+            "brightness_intensity": {
+                "name": "Ry\u0161kumo intensyvumas"
+            },
+            "carbon_monoxide_detector": {
+                "name": "Anglies monoksido detektorius",
+                "state": {
+                    "clear": "Ai\u0161kus",
+                    "detected": "Aptikta",
+                    "tested": "Patikrinta"
+                }
+            },
+            "completion_time": {
+                "name": "U\u017ebaigimo laikas"
+            },
+            "cooktop_operating_state": {
+                "name": "Veikimo b\u016bsena",
+                "state": {
+                    "finished": "Baigta",
+                    "paused": "Pristabdyta",
+                    "ready": "Paruo\u0161ta",
+                    "run": "B\u0117gimas"
+                }
+            },
+            "cooler_temperature": {
+                "name": "\u0160aldytuvo temperat\u016bra"
+            },
+            "dishwasher_job_state": {
+                "name": "Darbo b\u016bsena",
+                "state": {
+                    "air_wash": "Plovimas oru",
+                    "cooling": "Au\u0161inimas",
+                    "drying": "D\u017eiovinimas",
+                    "finish": "Baigti",
+                    "pre_drain": "I\u0161 anksto nusausinti",
+                    "pre_wash": "I\u0161ankstinis plovimas",
+                    "rinse": "Skalauti",
+                    "spin": "Sukimas",
+                    "wash": "Skalbti",
+                    "wrinkle_prevent": "Rauk\u0161li\u0173 prevencija"
+                }
+            },
+            "dishwasher_machine_state": {
+                "name": "Ma\u0161inos b\u016bsena",
+                "state": {
+                    "pause": "Pristabdyta",
+                    "run": "B\u0117gimas",
+                    "stop": "Sustabdyta"
+                }
+            },
+            "diverter_valve_position": {
+                "name": "Vo\u017etuvo pad\u0117tis",
+                "state": {
+                    "room": "Kambarys",
+                    "tank": "Rezervuaras"
+                }
+            },
+            "dryer_job_state": {
+                "name": "Darbo b\u016bsena",
+                "state": {
+                    "ai_drying": "AI d\u017eiovinimas",
+                    "continuous_dehumidifying": "Nuolatinis sausinimas",
+                    "cooling": "Au\u0161inimas",
+                    "dehumidifying": "Sausinantis",
+                    "delay_wash": "Atid\u0117tas plovimas",
+                    "drying": "D\u017eiovinimas",
+                    "finished": "Baigta",
+                    "freeze_protection": "Apsauga nuo u\u017e\u0161alimo",
+                    "internal_care": "Vidin\u0117 prie\u017ei\u016bra",
+                    "none": "N\u0117ra",
+                    "refreshing": "Gaivinantis",
+                    "sanitizing": "Dezinfekavimas",
+                    "thawing_frozen_inside": "At\u0161ildymas viduje u\u017e\u0161al\u0119s",
+                    "weight_sensing": "Svorio jutimas",
+                    "wrinkle_prevent": "Rauk\u0161li\u0173 prevencija"
+                }
+            },
+            "dryer_machine_state": {
+                "name": "Ma\u0161inos b\u016bsena",
+                "state": {
+                    "pause": "Pristabdyta",
+                    "run": "B\u0117gimas",
+                    "stop": "Sustabdyta"
+                }
+            },
+            "dryer_mode": {
+                "name": "D\u017eiovintuvo re\u017eimas"
+            },
+            "energy_difference": {
+                "name": "Energijos skirtumas"
+            },
+            "energy_saved": {
+                "name": "Sutaupyta energija"
+            },
+            "equivalent_carbon_dioxide": {
+                "name": "Anglies dioksido ekvivalentas"
+            },
+            "formaldehyde": {
+                "name": "Formaldehidas"
+            },
+            "freezer_temperature": {
+                "name": "\u0160aldiklio temperat\u016bra"
+            },
+            "gas_meter": {
+                "name": "Duj\u0173 skaitiklis"
+            },
+            "gas_meter_calorific": {
+                "name": "Duj\u0173 skaitiklis kaloringas"
+            },
+            "gas_meter_time": {
+                "name": "Duj\u0173 skaitiklio laikas"
+            },
+            "heating_mode": {
+                "name": "Degiklio {burner_id} \u0161ildymo re\u017eimas",
+                "state": {
+                    "boost": "Padidinti",
+                    "defrost": "Atitirpinimas",
+                    "keep_warm": "Laikyti \u0161iltai",
+                    "manual": "Rankinis",
+                    "melt": "Lydyti",
+                    "off": "I\u0161jungta",
+                    "quick_preheat": "Greitas \u012fkaitinimas",
+                    "simmer": "Tro\u0161kinkite"
+                }
+            },
+            "hood_filter_usage": {
+                "name": "Filtro naudojimas"
+            },
+            "infrared_level": {
+                "name": "Infraraudon\u0173j\u0173 spinduli\u0173 lygis"
+            },
+            "lighting_mode": {
+                "name": "Veiklos ap\u0161vietimo re\u017eimas"
+            },
+            "link_quality": {
+                "name": "Nuorod\u0173 kokyb\u0117"
+            },
+            "manual_level": {
+                "name": "Degiklio {burner_id} lygis"
+            },
+            "media_input_source": {
+                "name": "Medijos \u012fvesties \u0161altinis",
+                "state": {
+                    "am": "AM",
+                    "analog1": "Analoginis 1",
+                    "analog2": "Analoginis 2",
+                    "analog3": "Analoginis 3",
+                    "aux": "AUX",
+                    "bluetooth": "Bluetooth",
+                    "cd": "CD",
+                    "coaxial": "Koaksialinis",
+                    "digital": "Skaitmeninis",
+                    "digitaltv": "Skaitmenin\u0117 televizija",
+                    "fm": "FM",
+                    "hdmi": "HDMI",
+                    "hdmi1": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "hdmi4": "HDMI 4",
+                    "hdmi5": "HDMI 5",
+                    "hdmi6": "HDMI 6",
+                    "melon": "Melionas",
+                    "network": "Tinklas",
+                    "optical": "Optinis",
+                    "phono": "Phono",
+                    "usb": "USB",
+                    "wifi": "Wi-Fi",
+                    "youtube": "YouTube"
+                }
+            },
+            "media_playback_repeat": {
+                "name": "Medijos atk\u016brimo kartojimas"
+            },
+            "media_playback_shuffle": {
+                "name": "Medijos atk\u016brimo mai\u0161ymas"
+            },
+            "media_playback_status": {
+                "name": "Medijos atk\u016brimo b\u016bsena"
+            },
+            "microfiber_filter_job_state": {
+                "name": "Statusas",
+                "state": {
+                    "bypassing": "Apeinama",
+                    "filtering": "Filtruojama",
+                    "none": "Nieko",
+                    "sensing": "Sveriama",
+                    "stopping": "Stabdoma",
+                    "waiting": "Laukiama"
+                }
+            },
+            "microfiber_filter_operating_state": {
+                "name": "Darbin\u0117 b\u016bsena",
+                "state": {
+                    "paused": "Sustabdyta",
+                    "ready": "Paruo\u0161ta",
+                    "running": "Veikia"
+                }
+            },
+            "odor_sensor": {
+                "name": "Kvapo jutiklis"
+            },
+            "oven_completion_time_cavity_01": {
+                "name": "Antrojo ertm\u0117s u\u017ebaigimo laikas"
+            },
+            "oven_job_state": {
+                "name": "Darbo b\u016bsena",
+                "state": {
+                    "cleaning": "Valymas",
+                    "cooking": "Maisto gaminimas",
+                    "cooling": "Au\u0161inimas",
+                    "defrosting": "Atitirpinimas",
+                    "draining": "Nusausinimas",
+                    "fast_preheat": "Greitas pa\u0161ildymas",
+                    "finished": "Baigta",
+                    "preheat": "\u012ekaitinkite",
+                    "ready": "Paruo\u0161ta",
+                    "rinsing": "Skalavimas",
+                    "scheduled_end": "Numatyta pabaiga",
+                    "scheduled_start": "Numatyta prad\u017eia",
+                    "searing": "Skrudinimas",
+                    "sensing": "Jutimas",
+                    "stone_heating": "Akmeninis \u0161ildymas",
+                    "time_hold_preheat": "Laiko i\u0161laikymo \u012fkaitinimas",
+                    "warming": "At\u0161ilimas"
+                }
+            },
+            "oven_job_state_cavity_01": {
+                "name": "Antrojo ertm\u0117s darbo b\u016bsena",
+                "state": {
+                    "cleaning": "Valymas",
+                    "cooking": "Maisto gaminimas",
+                    "cooling": "Au\u0161inimas",
+                    "defrosting": "Atitirpinimas",
+                    "draining": "Nusausinimas",
+                    "fast_preheat": "Greitas pa\u0161ildymas",
+                    "finished": "Baigta",
+                    "preheat": "\u012ekaitinkite",
+                    "ready": "Paruo\u0161ta",
+                    "rinsing": "Skalavimas",
+                    "scheduled_end": "Numatyta pabaiga",
+                    "scheduled_start": "Numatyta prad\u017eia",
+                    "searing": "Skrudinimas",
+                    "sensing": "Jutimas",
+                    "stone_heating": "Akmeninis \u0161ildymas",
+                    "time_hold_preheat": "Laiko i\u0161laikymo \u012fkaitinimas",
+                    "warming": "At\u0161ilimas"
+                }
+            },
+            "oven_machine_state": {
+                "name": "Ma\u0161inos b\u016bsena",
+                "state": {
+                    "paused": "Pristabdyta",
+                    "ready": "Paruo\u0161ta",
+                    "running": "B\u0117gimas"
+                }
+            },
+            "oven_machine_state_cavity_01": {
+                "name": "Antrojo ertm\u0117s aparato b\u016bsena",
+                "state": {
+                    "paused": "Pristabdyta",
+                    "ready": "Paruo\u0161ta",
+                    "running": "B\u0117gimas"
+                }
+            },
+            "oven_mode": {
+                "name": "Orkait\u0117s re\u017eimas",
+                "state": {
+                    "bake": "Kepti",
+                    "bottom_heat": "Apatin\u0117 \u0161iluma",
+                    "broil": "Tro\u0161kinti",
+                    "convection_bake": "Konvekcinis kepimas",
+                    "convection_broil": "Konvekcin\u0117 keptuv\u0117",
+                    "convection_roast": "Konvekcinis kepimas",
+                    "conventional": "\u012eprastinis",
+                    "defrosting": "At\u0161ildymas",
+                    "dehydrate": "Dehidratuoti",
+                    "descale": "Nukalkinkite",
+                    "grill": "Grilis",
+                    "heating": "\u0160ildymas",
+                    "microwave": "Mikrobang\u0173 krosnel\u0117",
+                    "microwave_plus_convection": "Mikrobang\u0173 krosnel\u0117 ir konvekcija",
+                    "microwave_plus_grill": "Mikrobang\u0173 krosnel\u0117 ir grilis",
+                    "microwave_plus_hot_blast": "Mikrobang\u0173 krosnel\u0117 ir kar\u0161tas p\u016btimas",
+                    "microwave_plus_hot_blast_2": "Mikrobang\u0173 krosnel\u0117 ir kar\u0161tas p\u016btimas 2",
+                    "others": "Kiti",
+                    "proof": "\u012erodymas",
+                    "rinse": "Skalaukite",
+                    "slim_middle": "Plonas vidurys",
+                    "slim_strong": "Lieknas stiprus",
+                    "slow_cook": "L\u0117tas virimas",
+                    "steam_bake": "Kepimas garuose",
+                    "steam_bottom_heat_plus_convection": "Gar\u0173 apatin\u0117 \u0161iluma ir konvekcija",
+                    "steam_cook": "Virkite garuose",
+                    "steam_roast": "Kepimas garuose",
+                    "strong_steam": "Stipr\u016bs garai",
+                    "warming": "At\u0161ilimas"
+                }
+            },
+            "oven_mode_cavity_01": {
+                "name": "Antros ertm\u0117s orkait\u0117s re\u017eimas",
+                "state": {
+                    "bake": "Kepti",
+                    "bottom_heat": "Apatin\u0117 \u0161iluma",
+                    "broil": "Tro\u0161kinti",
+                    "convection_bake": "Konvekcinis kepimas",
+                    "convection_broil": "Konvekcin\u0117 keptuv\u0117",
+                    "convection_roast": "Konvekcinis kepimas",
+                    "conventional": "\u012eprastinis",
+                    "defrosting": "At\u0161ildymas",
+                    "dehydrate": "Dehidratuoti",
+                    "descale": "Nukalkinkite",
+                    "grill": "Grilis",
+                    "heating": "\u0160ildymas",
+                    "microwave": "Mikrobang\u0173 krosnel\u0117",
+                    "microwave_plus_convection": "Mikrobang\u0173 krosnel\u0117 ir konvekcija",
+                    "microwave_plus_grill": "Mikrobang\u0173 krosnel\u0117 ir grilis",
+                    "microwave_plus_hot_blast": "Mikrobang\u0173 krosnel\u0117 ir kar\u0161tas p\u016btimas",
+                    "microwave_plus_hot_blast_2": "Mikrobang\u0173 krosnel\u0117 ir kar\u0161tas p\u016btimas 2",
+                    "others": "Kiti",
+                    "proof": "\u012erodymas",
+                    "rinse": "Skalaukite",
+                    "slim_middle": "Plonas vidurys",
+                    "slim_strong": "Lieknas stiprus",
+                    "slow_cook": "L\u0117tas virimas",
+                    "steam_bake": "Kepimas garuose",
+                    "steam_bottom_heat_plus_convection": "Gar\u0173 apatin\u0117 \u0161iluma ir konvekcija",
+                    "steam_cook": "Virkite garuose",
+                    "steam_roast": "Kepimas garuose",
+                    "strong_steam": "Stipr\u016bs garai",
+                    "warming": "At\u0161ilimas"
+                }
+            },
+            "oven_setpoint": {
+                "name": "Nustatyta vert\u0117"
+            },
+            "oven_setpoint_cavity_01": {
+                "name": "Antrosios ertm\u0117s nustatymo ta\u0161kas"
+            },
+            "oven_temperature_cavity_01": {
+                "name": "Antros ertm\u0117s temperat\u016bra"
+            },
+            "pm10_health_concern": {
+                "name": "PM10 sveikatos problema",
+                "state": {
+                    "good": "Geras",
+                    "hazardous": "Pavojingas",
+                    "moderate": "Vidutinis",
+                    "slightly_unhealthy": "\u0160iek tiek nesveika",
+                    "unhealthy": "Nesveika",
+                    "very_unhealthy": "Labai nesveika"
+                }
+            },
+            "pm1_health_concern": {
+                "name": "PM1 sveikatos problema",
+                "state": {
+                    "good": "Geras",
+                    "hazardous": "Pavojingas",
+                    "moderate": "Vidutinis",
+                    "slightly_unhealthy": "\u0160iek tiek nesveika",
+                    "unhealthy": "Nesveika",
+                    "very_unhealthy": "Labai nesveika"
+                }
+            },
+            "pm25_health_concern": {
+                "name": "PM2.5 sveikatos problema",
+                "state": {
+                    "good": "Geras",
+                    "hazardous": "Pavojingas",
+                    "moderate": "Vidutinis",
+                    "slightly_unhealthy": "\u0160iek tiek nesveika",
+                    "unhealthy": "Nesveika",
+                    "very_unhealthy": "Labai nesveika"
+                }
+            },
+            "power_energy": {
+                "name": "Galios energija"
+            },
+            "power_source": {
+                "name": "Maitinimo \u0161altinis"
+            },
+            "refrigeration_setpoint": {
+                "name": "Nustatyta vert\u0117"
+            },
+            "robot_cleaner_cleaning_mode": {
+                "name": "Valymo re\u017eimas",
+                "state": {
+                    "auto": "Automatinis",
+                    "manual": "Rankinis",
+                    "map": "\u017dem\u0117lapis",
+                    "part": "Dalinis",
+                    "repeat": "Pakartokite",
+                    "stop": "Sustabdyti"
+                }
+            },
+            "robot_cleaner_movement": {
+                "name": "Jud\u0117jimas",
+                "state": {
+                    "after": "Po to",
+                    "alarm": "Signalizacija",
+                    "charging": "\u012ekrovimas",
+                    "cleaning": "Valymas",
+                    "homing": "Atvykimo adresas",
+                    "idle": "Nedaroma nieko",
+                    "off": "I\u0161jungta",
+                    "pause": "Pristabdyta",
+                    "point": "Ta\u0161kas",
+                    "reserve": "Rezervas",
+                    "washing_mop": "Skalbimo \u0161luost\u0117"
+                }
+            },
+            "robot_cleaner_turbo_mode": {
+                "name": "Turbo re\u017eimas",
+                "state": {
+                    "extra_silence": "Itin tylus",
+                    "off": "I\u0161jungta",
+                    "on": "\u012ejungta",
+                    "silence": "Tylusis"
+                }
+            },
+            "smoke_detector": {
+                "name": "D\u016bm\u0173 detektorius",
+                "state": {
+                    "clear": "Ai\u0161kus",
+                    "detected": "Aptikta",
+                    "tested": "Patikrinta"
+                }
+            },
+            "stick_cleaner_dust_bag_usage": {
+                "name": "Dulki\u0173 mai\u0161eli\u0173 ciklai",
+                "unit_of_measurement": "ciklai"
+            },
+            "stick_cleaner_dustbin_last_emptied": {
+                "name": "Paskutin\u012f kart\u0105 i\u0161tu\u0161tinta"
+            },
+            "stick_cleaner_operating_state": {
+                "state": {
+                    "emptying_dustbin": "\u0160iuk\u0161li\u0173 d\u0117\u017e\u0117s i\u0161tu\u0161tinimas",
+                    "ready": "Paruo\u0161ta",
+                    "using_vacuum": "Naudojant dulki\u0173 siurbl\u012f",
+                    "uv_cleaning": "UV valymas",
+                    "uv_paused": "UV pristabdytas"
+                }
+            },
+            "thermostat_cooling_setpoint": {
+                "name": "Au\u0161inimo nustatyta vert\u0117"
+            },
+            "thermostat_fan_mode": {
+                "name": "Ventiliatoriaus re\u017eimas"
+            },
+            "thermostat_heating_setpoint": {
+                "name": "\u0160ildymo nustatyta vert\u0117"
+            },
+            "thermostat_mode": {
+                "name": "Re\u017eimas"
+            },
+            "thermostat_operating_state": {
+                "name": "Veikimo b\u016bsena"
+            },
+            "thermostat_setpoint": {
+                "name": "Nustatyta vert\u0117"
+            },
+            "tv_channel": {
+                "name": "TV kanalas"
+            },
+            "tv_channel_name": {
+                "name": "TV kanalo pavadinimas"
+            },
+            "uv_index": {
+                "name": "UV indeksas"
+            },
+            "washer_job_state": {
+                "name": "Darbo b\u016bsena",
+                "state": {
+                    "ai_rinse": "AI skalavimas",
+                    "ai_spin": "AI sukimas",
+                    "ai_wash": "AI plovimas",
+                    "air_wash": "Plovimas oru",
+                    "cooling": "Au\u0161inimas",
+                    "delay_wash": "Atid\u0117tas plovimas",
+                    "drying": "D\u017eiovinimas",
+                    "finish": "Baigti",
+                    "freeze_protection": "Apsauga nuo u\u017e\u0161alimo",
+                    "none": "N\u0117ra",
+                    "pre_wash": "I\u0161ankstinis plovimas",
+                    "rinse": "Skalauti",
+                    "spin": "Sukimas",
+                    "wash": "Skalbti",
+                    "weight_sensing": "Svorio jutimas",
+                    "wrinkle_prevent": "Rauk\u0161li\u0173 prevencija"
+                }
+            },
+            "washer_machine_state": {
+                "name": "Ma\u0161inos b\u016bsena",
+                "state": {
+                    "pause": "Pristabdyta",
+                    "run": "B\u0117gimas",
+                    "stop": "Sustabdyta"
+                }
+            },
+            "washer_mode": {
+                "name": "Skalbimo re\u017eimas"
+            },
+            "washer_sub_completion_time": {
+                "name": "Vir\u0161utin\u0117s skalbimo ma\u0161inos u\u017ebaigimo laikas"
+            },
+            "washer_sub_job_state": {
+                "name": "Vir\u0161utin\u0117s skalbimo ma\u0161inos darbo b\u016bsena",
+                "state": {
+                    "ai_rinse": "AI skalavimas",
+                    "ai_spin": "AI sukimas",
+                    "ai_wash": "AI plovimas",
+                    "air_wash": "Plovimas oru",
+                    "cooling": "Au\u0161inimas",
+                    "delay_wash": "Atid\u0117tas plovimas",
+                    "drying": "D\u017eiovinimas",
+                    "finish": "Baigti",
+                    "freeze_protection": "Apsauga nuo u\u017e\u0161alimo",
+                    "none": "N\u0117ra",
+                    "pre_wash": "I\u0161ankstinis plovimas",
+                    "rinse": "Skalauti",
+                    "spin": "Sukimas",
+                    "wash": "Skalbti",
+                    "weight_sensing": "Svorio jutimas",
+                    "wrinkle_prevent": "Rauk\u0161li\u0173 prevencija"
+                }
+            },
+            "washer_sub_machine_state": {
+                "name": "Vir\u0161utin\u0117s skalbimo ma\u0161inos b\u016bsena",
+                "state": {
+                    "pause": "Pristabdyta",
+                    "run": "B\u0117gimas",
+                    "stop": "Sustabdyta"
+                }
+            },
+            "water_consumption": {
+                "name": "Vandens suvartojimas"
+            },
+            "water_filter_usage": {
+                "name": "Vandens filtro naudojimas"
+            },
+            "water_usage_current": {
+                "name": "Dabartinis vandens suvartojimas"
+            },
+            "water_usage_day": {
+                "name": "Vandens sunaudojimas \u0161iandien"
+            },
+            "water_usage_month": {
+                "name": "Vandens sunaudojimas \u0161\u012f m\u0117nes\u012f"
+            },
+            "x_coordinate": {
+                "name": "X koordinat\u0117"
+            },
+            "y_coordinate": {
+                "name": "Y koordinat\u0117"
+            },
+            "z_coordinate": {
+                "name": "Z koordinat\u0117"
+            }
+        },
+        "switch": {
+            "add_rinse": {
+                "name": "Prid\u0117ti skalavimo"
+            },
+            "auto_cycle_link": {
+                "name": "Auto Cycle Link"
+            },
+            "bubble_soak": {
+                "name": "Burbul\u0173 mirkymas"
+            },
+            "bypass_mode": {
+                "name": "Apeigos re\u017eimas"
+            },
+            "display_lighting": {
+                "name": "Ekrano ap\u0161vietimas"
+            },
+            "do_not_disturb": {
+                "name": "Netrukdyti"
+            },
+            "dry_plus": {
+                "name": "Sausas pliusas"
+            },
+            "empty_dustbin": {
+                "name": "Tu\u0161\u010dia \u0161iuk\u0161liad\u0117\u017e\u0117"
+            },
+            "heated_dry": {
+                "name": "\u0160ildomas sausas"
+            },
+            "high_temp_wash": {
+                "name": "Auk\u0161tos temperat\u016bros skalbimas"
+            },
+            "hot_air_dry": {
+                "name": "Kar\u0161to oro d\u017eiovinimas"
+            },
+            "ice_maker": {
+                "name": "Ledo kubeliai"
+            },
+            "ice_maker_2": {
+                "name": "Ledo k\u0105sniai"
+            },
+            "keep_fresh_mode": {
+                "name": "I\u0161laikykite \u0161vie\u017ei\u0105 re\u017eim\u0105"
+            },
+            "multi_tab": {
+                "name": "Keli\u0173 skirtuk\u0173"
+            },
+            "power_cool": {
+                "name": "Galingas v\u0117sinimas"
+            },
+            "power_freeze": {
+                "name": "Maitinimo \u012f\u0161aldymas"
+            },
+            "purify": {
+                "name": "I\u0161valyti"
+            },
+            "rinse_plus": {
+                "name": "Skalauti plius"
+            },
+            "sabbath_mode": {
+                "name": "\u0160abo re\u017eimas"
+            },
+            "sanitize": {
+                "name": "Sanitarin\u0117 prie\u017ei\u016bra"
+            },
+            "sanitizing_wash": {
+                "name": "Sanitarinis plovimas"
+            },
+            "sound_detection": {
+                "name": "Garso aptikimas"
+            },
+            "sound_effect": {
+                "name": "Garso efektas"
+            },
+            "speed_booster": {
+                "name": "Grei\u010dio stiprintuvas"
+            },
+            "steam_soak": {
+                "name": "Mirkymas garuose"
+            },
+            "storm_wash": {
+                "name": "Audros skalbimas"
+            },
+            "wrinkle_prevent": {
+                "name": "Rauk\u0161li\u0173 prevencija"
+            }
+        },
+        "time": {
+            "do_not_disturb_end_time": {
+                "name": "Netrukdymo re\u017eimo pabaigos laikas"
+            },
+            "do_not_disturb_start_time": {
+                "name": "Netrukdymo re\u017eimo prad\u017eios laikas"
+            }
+        },
+        "vacuum": {
+            "vacuum": {
+                "state_attributes": {
+                    "fan_speed": {
+                        "state": {
+                            "maximum": "Maksimalus",
+                            "normal": "Normalus",
+                            "quiet": "Tyla",
+                            "smart": "I\u0161manusis"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "exceptions": {
+        "oauth2_implementation_unavailable": {
+            "message": "OAuth2 diegimas nepasiekiamas, bus bandoma dar kart\u0105"
+        },
+        "remote_control_status": {
+            "message": "Galima pakeisti tik \u012fjungus nuotolinio valdymo pult\u0105"
+        }
+    },
+    "issues": {
+        "deprecated_dhw": {
+            "description": "Jutiklis {entity_name} (` {entity_id} `) nebenaudojamas, nes jis buvo pakeistas vandens \u0161ildytuvo objektu. \n \n Atnaujinkite savo ataskait\u0173 suvestines ir \u0161ablonus, kad b\u016bt\u0173 naudojamas naujas vandens \u0161ildytuvo objektas, ir i\u0161junkite jutikl\u012f, kad i\u0161spr\u0119stum\u0117te \u0161i\u0105 problem\u0105.",
+            "title": "Vandens \u0161ildytuvo jutikliai nebenaudojami"
+        },
+        "deprecated_dhw_scripts": {
+            "description": "Jutiklis {entity_name} (` {entity_id} `) yra nebenaudojamas, nes jis buvo pakeistas vandens \u0161ildytuvo objektu. \n \n Jutiklis buvo naudojamas \u0161iose automatizacijose arba scenarijuose: \n {items} \n \n Atnaujinkite auk\u0161\u010diau pateiktas automatizacijos arba scenarijus, kad b\u016bt\u0173 naudojamas naujas vandens \u0161ildytuvo objektas, ir i\u0161junkite jutikl\u012f, kad i\u0161spr\u0119stum\u0117te \u0161i\u0105 problem\u0105.",
+            "title": "Vandens \u0161ildytuvo jutikliai nebenaudojami"
+        },
+        "deprecated_media_player": {
+            "description": "Jutiklis {entity_name} (` {entity_id} `) nebenaudojamas, nes jis buvo pakeistas medijos leistuvo objektu. \n \n Atnaujinkite savo ataskait\u0173 suvestines ir \u0161ablonus, kad b\u016bt\u0173 naudojamas naujas medijos leistuvo objektas, ir i\u0161junkite jutikl\u012f, kad i\u0161spr\u0119stum\u0117te \u0161i\u0105 problem\u0105.",
+            "title": "Medijos grotuvo jutikliai nebenaudojami"
+        },
+        "deprecated_media_player_scripts": {
+            "description": "Jutiklis {entity_name} (` {entity_id} `) yra nebenaudojamas, nes jis buvo pakeistas medijos leistuvo objektu. \n \n Jutiklis buvo naudojamas \u0161iose automatizacijose arba scenarijuose: \n {items} \n \n Atnaujinkite auk\u0161\u010diau pateiktas automatizacijos arba scenarijus, kad b\u016bt\u0173 naudojamas naujas medijos leistuvo objektas, ir i\u0161junkite jutikl\u012f, kad i\u0161spr\u0119stum\u0117te \u0161i\u0105 problem\u0105.",
+            "title": "Kai kuriuose automatizavimuose ar scenarijuose aptiktas nebenaudojamas jutiklis"
+        },
+        "deprecated_switch_appliance": {
+            "description": "Jungiklis \u201e {entity_id} \u201c nebenaudojamas, nes veiksmai neveik\u0117, tod\u0117l jis buvo pakeistas dvejetainiu jutikliu. \n \n Atitinkamai atnaujinkite informacijos suvestines, \u0161ablonus ir i\u0161junkite objekt\u0105, kad i\u0161spr\u0119stum\u0117te \u0161i\u0105 problem\u0105.",
+            "title": "Prietaiso jungiklis nebenaudojamas"
+        },
+        "deprecated_switch_appliance_scripts": {
+            "description": "Jungiklis \u201e {entity_id} \u201c yra nebenaudojamas, nes veiksmai neveik\u0117, tod\u0117l jis buvo pakeistas dvejetainiu jutikliu. \n \n \u0160is jungiklis buvo naudojamas \u0161iose automatizacijose arba scenarijuose: \n {items} \n \n Nor\u0117dami i\u0161spr\u0119sti \u0161i\u0105 problem\u0105, naudokite nauj\u0105 dvejetain\u012f jutikl\u012f auk\u0161\u010diau pateiktose automatizacijose arba scenarijuose ir i\u0161junkite jungikl\u012f.",
+            "title": "Prietaiso jungiklis nebenaudojamas"
+        },
+        "deprecated_switch_dhw": {
+            "description": "Jungiklis ' {entity_id} ' yra nebenaudojamas, j\u012f pakeit\u0117 vandens \u0161ildytuvo objektas. \n \n Atitinkamai atnaujinkite savo ataskait\u0173 suvestines ir \u0161ablonus ir i\u0161junkite jungikl\u012f, kad i\u0161spr\u0119stum\u0117te \u0161i\u0105 problem\u0105.",
+            "title": "\u0160ilumos siurblio jungiklis nebenaudojamas"
+        },
+        "deprecated_switch_dhw_scripts": {
+            "description": "Jungiklis \u201e {entity_id} \u201c yra nebenaudojamas, o j\u012f pakeit\u0117 vandens \u0161ildytuvo objektas. \n \n \u0160is jungiklis buvo naudojamas \u0161iose automatizacijose arba scenarijuose: \n {items} \n \n Nor\u0117dami i\u0161spr\u0119sti \u0161i\u0105 problem\u0105, naudokite nauj\u0105 vandens \u0161ildytuvo objekt\u0105 auk\u0161\u010diau pateiktose automatizacijose arba scenarijuose ir i\u0161junkite jungikl\u012f.",
+            "title": "\u0160ilumos siurblio jungiklis nebenaudojamas"
+        },
+        "deprecated_switch_media_player": {
+            "description": "Jungiklis \u201e {entity_id} \u201c yra nebenaudojamas, j\u012f pakeit\u0117 medijos leistuvo objektas. \n \n Atitinkamai atnaujinkite savo ataskait\u0173 suvestines ir \u0161ablonus ir i\u0161junkite jungikl\u012f, kad i\u0161spr\u0119stum\u0117te \u0161i\u0105 problem\u0105.",
+            "title": "Prietaiso jungiklis nebenaudojamas"
+        },
+        "deprecated_switch_media_player_scripts": {
+            "description": "Jungiklis \u201e {entity_id} \u201c yra nebenaudojamas, o j\u012f pakeit\u0117 medijos leistuvo objektas. \n \n \u0160is jungiklis buvo naudojamas \u0161iose automatizacijose arba scenarijuose: \n {items} \n \n Nor\u0117dami i\u0161spr\u0119sti \u0161i\u0105 problem\u0105, naudokite nauj\u0105 medijos leistuvo objekt\u0105 auk\u0161\u010diau pateiktose automatizacijose arba scenarijuose ir i\u0161junkite jungikl\u012f.",
+            "title": "Prietaiso jungiklis nebenaudojamas"
+        }
+    }
+}

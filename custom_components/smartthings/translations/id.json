@@ -1,0 +1,142 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Akun sudah dikonfigurasi",
+            "missing_configuration": "Komponen tidak dikonfigurasi. Ikuti petunjuk dalam dokumentasi.",
+            "no_url_available": "Tidak ada URL yang tersedia. Untuk informasi tentang kesalahan ini, [lihat bagian bantuan]({docs_url})",
+            "oauth_error": "Menerima respons token yang tidak valid.",
+            "oauth_failed": "Terjadi kesalahan saat mendapatkan token akses.",
+            "oauth_unauthorized": "Kesalahan otorisasi OAuth saat mendapatkan token akses.",
+            "reauth_successful": "Autentikasi ulang berhasil"
+        },
+        "error": {
+            "already_configured": "Akun sudah dikonfigurasi"
+        },
+        "step": {
+            "pick_implementation": {
+                "data": {
+                    "implementation": "Kredensial Aplikasi"
+                },
+                "data_description": {
+                    "implementation": "Kredensial yang ingin digunakan untuk autentikasi."
+                },
+                "title": "Pilih metode autentikasi"
+            },
+            "reauth_confirm": {
+                "title": "Autentikasi ulang integrasi untuk {name}"
+            }
+        }
+    },
+    "entity": {
+        "binary_sensor": {
+            "door": {
+                "name": "Pintu"
+            }
+        },
+        "button": {
+            "stop": {
+                "name": "Hentikan"
+            }
+        },
+        "select": {
+            "detergent_amount": {
+                "state": {
+                    "none": "Mati"
+                }
+            },
+            "flexible_detergent_amount": {
+                "state": {
+                    "none": "Mati"
+                }
+            },
+            "lamp": {
+                "state": {
+                    "high": "Tinggi",
+                    "low": "Rendah",
+                    "off": "Mati",
+                    "on": "Nyala"
+                }
+            },
+            "operating_state": {
+                "state": {
+                    "pause": "Dijeda",
+                    "stop": "Dihentikan"
+                }
+            },
+            "soil_level": {
+                "state": {
+                    "normal": "Normal"
+                }
+            },
+            "spin_level": {
+                "state": {
+                    "high": "Tinggi",
+                    "low": "Rendah",
+                    "medium": "Sedang"
+                }
+            }
+        },
+        "sensor": {
+            "alarm": {
+                "state": {
+                    "off": "Mati"
+                }
+            },
+            "cooktop_operating_state": {
+                "state": {
+                    "paused": "Dijeda"
+                }
+            },
+            "dishwasher_machine_state": {
+                "state": {
+                    "pause": "Dijeda",
+                    "stop": "Dihentikan"
+                }
+            },
+            "dryer_machine_state": {
+                "state": {
+                    "pause": "Dijeda",
+                    "stop": "Dihentikan"
+                }
+            },
+            "heating_mode": {
+                "state": {
+                    "manual": "Manual",
+                    "off": "Mati"
+                }
+            },
+            "oven_machine_state": {
+                "state": {
+                    "paused": "Dijeda"
+                }
+            },
+            "robot_cleaner_cleaning_mode": {
+                "state": {
+                    "auto": "Otomatis",
+                    "manual": "Manual",
+                    "stop": "Hentikan"
+                }
+            },
+            "robot_cleaner_movement": {
+                "state": {
+                    "charging": "Mengisi daya",
+                    "idle": "Siaga",
+                    "off": "Mati",
+                    "pause": "Dijeda"
+                }
+            },
+            "robot_cleaner_turbo_mode": {
+                "state": {
+                    "off": "Mati",
+                    "on": "Nyala"
+                }
+            },
+            "washer_machine_state": {
+                "state": {
+                    "pause": "Dijeda",
+                    "stop": "Dihentikan"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,239 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "El compte ja est\u00e0 configurat",
+            "missing_configuration": "El component no est\u00e0 configurat. Mira'n la documentaci\u00f3.",
+            "no_url_available": "No hi ha cap URL disponible. Per a m\u00e9s informaci\u00f3 sobre aquest error, [consulta la secci\u00f3 d'ajuda]({docs_url})",
+            "oauth_error": "S'han rebut dades token inv\u00e0lides.",
+            "oauth_failed": "S'ha produ\u00eft un error en obtenir el 'token' d'acc\u00e9s.",
+            "oauth_unauthorized": "Error d'autoritzaci\u00f3 OAuth durant l'obtenci\u00f3 del 'token' d'acc\u00e9s.",
+            "reauth_successful": "Re-autenticaci\u00f3 realitzada correctament"
+        },
+        "error": {
+            "already_configured": "El compte ja est\u00e0 configurat"
+        },
+        "initiate_flow": {
+            "user": "Afegeix compte"
+        },
+        "step": {
+            "pick_implementation": {
+                "data": {
+                    "implementation": "Credencials d'aplicaci\u00f3"
+                },
+                "data_description": {
+                    "implementation": "Les credencials que vols fer servir per autenticar."
+                },
+                "title": "Selecciona el m\u00e8tode d'autenticaci\u00f3"
+            },
+            "reauth_confirm": {
+                "title": "L'autenticaci\u00f3 de {name} ha caducat"
+            }
+        }
+    },
+    "entity": {
+        "binary_sensor": {
+            "door": {
+                "name": "Porta"
+            },
+            "freezer_door": {
+                "name": "Porta del congelador"
+            }
+        },
+        "button": {
+            "pause": {
+                "name": "Pausa"
+            },
+            "start": {
+                "name": "Inicia"
+            },
+            "stop": {
+                "name": "Atura"
+            }
+        },
+        "light": {
+            "light": {
+                "name": "Llum"
+            }
+        },
+        "number": {
+            "hood_fan_speed": {
+                "name": "Velocitat del ventilador"
+            }
+        },
+        "select": {
+            "detergent_amount": {
+                "state": {
+                    "none": "OFF"
+                }
+            },
+            "flexible_detergent_amount": {
+                "state": {
+                    "none": "OFF"
+                }
+            },
+            "lamp": {
+                "state": {
+                    "high": "Alt/a",
+                    "low": "Baix/a",
+                    "off": "OFF",
+                    "on": "ON"
+                }
+            },
+            "operating_state": {
+                "state": {
+                    "pause": "Pausat/ada",
+                    "run": "En funcionament",
+                    "stop": "Parat"
+                }
+            },
+            "robot_cleaner_water_spray_level": {
+                "state": {
+                    "high": "Alt/a",
+                    "low": "Baix/a",
+                    "medium": "Mitj\u00e0/na"
+                }
+            },
+            "soil_level": {
+                "state": {
+                    "normal": "Normal"
+                }
+            },
+            "sound_detection_sensitivity": {
+                "state": {
+                    "high": "Alt/a",
+                    "low": "Baix/a",
+                    "medium": "Mitj\u00e0/na"
+                }
+            },
+            "spin_level": {
+                "state": {
+                    "high": "Alt/a",
+                    "low": "Baix/a",
+                    "medium": "Mitj\u00e0/na"
+                }
+            },
+            "water_temperature": {
+                "state": {
+                    "high": "Alt/a",
+                    "low": "Baix/a",
+                    "medium": "Mitj\u00e0/na"
+                }
+            }
+        },
+        "sensor": {
+            "alarm": {
+                "state": {
+                    "off": "OFF"
+                }
+            },
+            "cooktop_operating_state": {
+                "state": {
+                    "paused": "Pausat/ada",
+                    "run": "En funcionament"
+                }
+            },
+            "dishwasher_machine_state": {
+                "state": {
+                    "pause": "Pausat/ada",
+                    "run": "En funcionament",
+                    "stop": "Parat"
+                }
+            },
+            "dryer_machine_state": {
+                "state": {
+                    "pause": "Pausat/ada",
+                    "run": "En funcionament",
+                    "stop": "Parat"
+                }
+            },
+            "heating_mode": {
+                "state": {
+                    "manual": "Manual",
+                    "off": "OFF"
+                }
+            },
+            "microfiber_filter_operating_state": {
+                "state": {
+                    "paused": "Pausat/ada",
+                    "running": "En funcionament"
+                }
+            },
+            "oven_job_state": {
+                "state": {
+                    "rinsing": "Esbandint"
+                }
+            },
+            "oven_job_state_cavity_01": {
+                "state": {
+                    "rinsing": "Esbandint"
+                }
+            },
+            "oven_machine_state": {
+                "state": {
+                    "paused": "Pausat/ada",
+                    "running": "En funcionament"
+                }
+            },
+            "oven_machine_state_cavity_01": {
+                "state": {
+                    "paused": "Pausat/ada",
+                    "running": "En funcionament"
+                }
+            },
+            "robot_cleaner_cleaning_mode": {
+                "state": {
+                    "auto": "Auto",
+                    "manual": "Manual",
+                    "stop": "Atura"
+                }
+            },
+            "robot_cleaner_movement": {
+                "state": {
+                    "charging": "Carregant",
+                    "idle": "Inactiu",
+                    "off": "OFF",
+                    "pause": "Pausat/ada"
+                }
+            },
+            "robot_cleaner_turbo_mode": {
+                "state": {
+                    "off": "OFF",
+                    "on": "ON"
+                }
+            },
+            "washer_machine_state": {
+                "state": {
+                    "pause": "Pausat/ada",
+                    "run": "En funcionament",
+                    "stop": "Parat"
+                }
+            },
+            "washer_sub_machine_state": {
+                "state": {
+                    "pause": "Pausat/ada",
+                    "run": "En funcionament",
+                    "stop": "Parat"
+                }
+            }
+        },
+        "vacuum": {
+            "vacuum": {
+                "state_attributes": {
+                    "fan_speed": {
+                        "state": {
+                            "maximum": "M\u00e0xima",
+                            "normal": "Normal",
+                            "quiet": "Silenci\u00f3s",
+                            "smart": "Intel\u00b7ligent"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "exceptions": {
+        "oauth2_implementation_unavailable": {
+            "message": "Implementaci\u00f3 OAuth no disponible, es tornar\u00e0 a provar"
+        }
+    }
+}

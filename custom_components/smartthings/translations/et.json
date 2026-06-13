@@ -1,0 +1,1169 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Kasutaja on juba seadistatud",
+            "authorize_url_timeout": "Kinnitus-URLi loomise ajal\u00f5pp",
+            "cloud_not_enabled": "Veendu, et k\u00e4ivitad Home Assistanti kus failis configuration.yaml on lubatud ` {default_config} `.",
+            "missing_configuration": "Komponent pole seadistatud. Palun loe dokumentatsiooni.",
+            "missing_scopes": "Tuvastamine nurjus. Veendu, et oled andnud k\u00f5ik vajalikud load.",
+            "no_url_available": "URL pole saadaval. Selle t\u00f5rke kohta teabe saamiseks vaata [spikrijaotis]({docs_url})",
+            "oauth_error": "Saadi sobimatud loaandmed.",
+            "oauth_failed": "T\u00f5rge juurdep\u00e4\u00e4sut\u00f5endi hankimisel.",
+            "oauth_implementation_unavailable": "OAuth2 rakendusi pole hetkel saadaval.",
+            "oauth_timeout": "OAuthi loa lahendamise ajal\u00f5pp.",
+            "oauth_unauthorized": "OAuthi tuvastaimisviga juurdep\u00e4\u00e4sut\u00f5endi hankimisel.",
+            "reauth_account_mismatch": "Autentitud konto ei \u00fchti uuesti autenditava kontoga. Logi sisse \u00f5ige kontoga ja vali \u00f5ige asukoht.",
+            "reauth_location_mismatch": "Autentitud asukoht ei \u00fchti uuesti autenditava asukohaga. Logi sisse \u00f5ige kontoga ja vali \u00f5ige asukoht.",
+            "reauth_successful": "Taastuvastamine \u00f5nnestus"
+        },
+        "error": {
+            "already_configured": "Kasutaja on juba seadistatud"
+        },
+        "initiate_flow": {
+            "user": "Lisa konto"
+        },
+        "step": {
+            "oauth_discovery": {
+                "description": "Home Assistant leidis v\u00f5rgust SmartThingsi seadme. SmartThingsi seadistamise j\u00e4tkamiseks vajuta nuppu **Esita**."
+            },
+            "pick_implementation": {
+                "data": {
+                    "implementation": "Rakenduse volitused"
+                },
+                "data_description": {
+                    "implementation": "Tuvastamiseks kasutatavad volitused."
+                },
+                "title": "Vali tuvastusmeetod"
+            },
+            "reauth_confirm": {
+                "description": "SmartThingsi integreerimine peab konto uuesti autentima",
+                "title": "{name} autentimine aegus"
+            }
+        }
+    },
+    "entity": {
+        "binary_sensor": {
+            "acceleration": {
+                "name": "Kiirendus"
+            },
+            "child_lock": {
+                "name": "Lapselukk"
+            },
+            "cooktop_operating_state": {
+                "name": "T\u00f6\u00f6seisund"
+            },
+            "cool_select_plus_door": {
+                "name": "CoolSelect+ uks"
+            },
+            "cooler_door": {
+                "name": "K\u00fclmiku uks"
+            },
+            "door": {
+                "name": "Uks"
+            },
+            "dryer_wrinkle_prevent_active": {
+                "name": "Kortsude ennetamine on aktiivne"
+            },
+            "filter_status": {
+                "name": "Filtri olek"
+            },
+            "freezer_door": {
+                "name": "S\u00fcgavk\u00fclmiku uks"
+            },
+            "keep_fresh_mode_active": {
+                "name": "Hoia v\u00e4rske re\u017eiim on aktiivne"
+            },
+            "microfiber_filter_blockage": {
+                "name": "Filtri ummistus"
+            },
+            "oven_cavity_status": {
+                "name": "Teise ahju olek"
+            },
+            "remote_control": {
+                "name": "Kaugjuhtimine"
+            },
+            "robot_cleaner_dust_bag": {
+                "name": "Tolmukott on t\u00e4is"
+            },
+            "stick_cleaner_dust_bag": {
+                "name": "Tolmukott on t\u00e4is"
+            },
+            "stick_cleaner_status": {
+                "name": "Stick cleaner jaamas"
+            },
+            "sub_remote_control": {
+                "name": "\u00dclemise pesumasina kaugjuhtimine"
+            },
+            "valve": {
+                "name": "Klapp"
+            }
+        },
+        "button": {
+            "cancel": {
+                "name": "Loobu"
+            },
+            "cancel_and_drain": {
+                "name": "Loobu ja t\u00fchjenda"
+            },
+            "pause": {
+                "name": "Paus"
+            },
+            "reset_hepa_filter": {
+                "name": "HEPA-filtri l\u00e4htestamine"
+            },
+            "reset_hood_filter": {
+                "name": "L\u00e4htesta filter"
+            },
+            "reset_water_filter": {
+                "name": "Veefiltri l\u00e4htestamine"
+            },
+            "resume": {
+                "name": "J\u00e4tka"
+            },
+            "start": {
+                "name": "K\u00e4ivita"
+            },
+            "stop": {
+                "name": "Peata"
+            }
+        },
+        "climate": {
+            "air_conditioner": {
+                "state_attributes": {
+                    "fan_mode": {
+                        "state": {
+                            "turbo": "Turbo"
+                        }
+                    },
+                    "preset_mode": {
+                        "state": {
+                            "long_wind": "Aeglane tuul",
+                            "motion_direct": "Otsene liikumine",
+                            "motion_indirect": "Kaudne liikumine",
+                            "quiet": "Vaikne",
+                            "smart": "Nutikas s\u00e4\u00e4stja",
+                            "wind_free": "WindFree",
+                            "wind_free_sleep": "WindFree \u00f6\u00f6re\u017eiim"
+                        }
+                    }
+                }
+            }
+        },
+        "event": {
+            "button": {
+                "state": {
+                    "double": "Topeltkl\u00f5ps",
+                    "down": "Alla",
+                    "down_2x": "Alla nupp 2x",
+                    "down_3x": "Alla nupp 3x",
+                    "down_4x": "Alla nupp 4x",
+                    "down_5x": "Alla nupp 5x",
+                    "down_6x": "Alla nupp 6x",
+                    "down_hold": "Alla nupp hoitud",
+                    "held": "Hoitud",
+                    "pushed": "Vajutatud",
+                    "pushed_2x": "Vajutatud 2x",
+                    "pushed_3x": "Vajutatud 3x",
+                    "pushed_4x": "Vajutatud 4x",
+                    "pushed_5x": "Vajutatud 5x",
+                    "pushed_6x": "Vajutatud 6x",
+                    "swipe_down": "Nipsa alla",
+                    "swipe_left": "Nipsa vasakule",
+                    "swipe_right": "Nipsa paremale",
+                    "swipe_up": "Nipsa \u00fcles",
+                    "up": "\u00dcles nupp",
+                    "up_2x": "\u00dcles nupp 2x",
+                    "up_3x": "\u00dcles nupp 3x",
+                    "up_4x": "\u00dcles nupp 4x",
+                    "up_5x": "\u00dcles nupp 5x",
+                    "up_6x": "\u00dcles nupp 6x",
+                    "up_hold": "\u00dcles nupu hoidmine"
+                }
+            }
+        },
+        "fan": {
+            "hood": {
+                "state_attributes": {
+                    "preset_mode": {
+                        "state": {
+                            "smart": "Nutikas"
+                        }
+                    }
+                }
+            }
+        },
+        "light": {
+            "light": {
+                "name": "Tuled"
+            }
+        },
+        "media_player": {
+            "media_player": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "am": "AM",
+                            "analog1": "Analoog 1",
+                            "analog2": "Analoog 2",
+                            "analog3": "Analoog 3",
+                            "aux": "AUX",
+                            "bluetooth": "Bluetooth",
+                            "cd": "CD",
+                            "coaxial": "Koaksiaal",
+                            "digital": "Digitaalne",
+                            "digital_input": "Digitaalne sisend",
+                            "digital_tv": "Digi-TV",
+                            "fm": "FM",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "hdmi4": "HDMI 4",
+                            "hdmi5": "HDMI 5",
+                            "hdmi6": "HDMI 6",
+                            "melon": "Melon",
+                            "network": "V\u00f5rk",
+                            "optical": "Optiline",
+                            "phono": "Phono",
+                            "usb": "USB",
+                            "wifi": "Wi-Fi",
+                            "youtube": "YouTube"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "cool_select_plus_temperature": {
+                "name": "CoolSelect+ temperatuur"
+            },
+            "cooler_temperature": {
+                "name": "K\u00fclmiku temperatuur"
+            },
+            "freezer_temperature": {
+                "name": "S\u00fcgavk\u00fclmiku temperatuur"
+            },
+            "hood_fan_speed": {
+                "name": "Ventilaatori kiirus"
+            },
+            "target_temperature": {
+                "name": "Soovitud temperatuur"
+            },
+            "washer_rinse_cycles": {
+                "name": "Loputusts\u00fckleid",
+                "unit_of_measurement": "ts\u00fcklit"
+            }
+        },
+        "select": {
+            "detergent_amount": {
+                "name": "Pesuvahendi doseerimiskogus",
+                "state": {
+                    "custom": "Kohandatud",
+                    "extra": "Ekstra",
+                    "less": "V\u00e4hem",
+                    "none": "V\u00e4ljas",
+                    "standard": "Tavaline"
+                }
+            },
+            "dust_filter_alarm": {
+                "name": "Tolmufiltri h\u00e4ire k\u00fcnnis",
+                "unit_of_measurement": "tundi"
+            },
+            "flexible_detergent_amount": {
+                "name": "Paindliku kambri v\u00e4ljastuskogus",
+                "state": {
+                    "custom": "Kohandatud",
+                    "extra": "Ekstra",
+                    "less": "V\u00e4hem",
+                    "none": "V\u00e4ljas",
+                    "standard": "Tavaline"
+                }
+            },
+            "lamp": {
+                "name": "Lamp",
+                "state": {
+                    "extra_high": "Eriti k\u00f5rge",
+                    "high": "K\u00f5rge",
+                    "low": "Madal",
+                    "mid": "Keskmine",
+                    "off": "V\u00e4ljas",
+                    "on": "Sees"
+                }
+            },
+            "operating_state": {
+                "state": {
+                    "pause": "Peatatud",
+                    "run": "T\u00f6\u00f6tab",
+                    "stop": "Peatatud"
+                }
+            },
+            "robot_cleaner_cleaning_type": {
+                "name": "Puhastamise t\u00fc\u00fcp",
+                "state": {
+                    "mop": "Mopp",
+                    "mop_after_vacuum": "Moppimine p\u00e4rast tolmu imeerimist",
+                    "vacuum": "Tolmuimeja",
+                    "vacuum_and_mop_together": "Tolmuimeja ja mopp koos"
+                }
+            },
+            "robot_cleaner_driving_mode": {
+                "name": "Puhastusre\u017eiim",
+                "state": {
+                    "area_then_walls": "Enne puhastusala seej\u00e4rel seinad",
+                    "quick_clean_zigzag_pattern": "Kiire puhastus siksakilise mustriga",
+                    "walls_first": "Esmalt seinad"
+                }
+            },
+            "robot_cleaner_sound_mode": {
+                "name": "Helire\u017eiim",
+                "state": {
+                    "mute": "Vaigistus",
+                    "tone": "T\u00e4mber",
+                    "voice": "H\u00e4\u00e4l"
+                }
+            },
+            "robot_cleaner_water_spray_level": {
+                "name": "Veetase",
+                "state": {
+                    "high": "K\u00f5rge",
+                    "low": "Madal",
+                    "medium": "Keskmine",
+                    "moderate_high": "M\u00f5\u00f5dukalt k\u00f5rge",
+                    "moderate_low": "M\u00f5\u00f5dukalt madal"
+                }
+            },
+            "selected_zone": {
+                "name": "Valitud tsoon",
+                "state": {
+                    "all": "K\u00f5ik",
+                    "lower": "Alumine",
+                    "none": "Puudub",
+                    "upper": "\u00dclemine"
+                }
+            },
+            "soil_level": {
+                "name": "Pinnase tase",
+                "state": {
+                    "down": "Alla",
+                    "extra_heavy": "Eriti tugev",
+                    "extra_light": "Eriti kerge",
+                    "heavy": "Tugev",
+                    "light": "Kerge",
+                    "none": "Puudub",
+                    "normal": "Tavaline",
+                    "up": "\u00dcles"
+                }
+            },
+            "sound_detection_sensitivity": {
+                "name": "Heli tuvastamise tundlikkus",
+                "state": {
+                    "high": "K\u00f5rge",
+                    "low": "Madal",
+                    "medium": "Keskmine"
+                }
+            },
+            "spin_level": {
+                "name": "Tsentrifuugimise tase",
+                "state": {
+                    "1000": "1000",
+                    "1200": "1200",
+                    "1400": "1400",
+                    "1600": "1600",
+                    "200": "200",
+                    "400": "400",
+                    "600": "600",
+                    "800": "800",
+                    "delicate": "\u00d5rn",
+                    "extra_high": "Eriti k\u00f5rge",
+                    "extra_low": "Eriti madal",
+                    "high": "K\u00f5rge",
+                    "low": "Madal",
+                    "medium": "Keskmine",
+                    "no_spin": "Ilma tsentrifuugimata",
+                    "none": "Puudub",
+                    "rinse_hold": "Loputuse viivitus"
+                }
+            },
+            "water_temperature": {
+                "name": "Vee temperatuur",
+                "state": {
+                    "20": "20",
+                    "30": "30",
+                    "40": "40",
+                    "50": "50",
+                    "60": "60",
+                    "65": "65",
+                    "70": "70",
+                    "75": "75",
+                    "80": "80",
+                    "90": "90",
+                    "95": "95",
+                    "cold": "K\u00fclm",
+                    "cool": "Jahe",
+                    "eco_warm": "\u00d6ko soe",
+                    "extra_hot": "Eriti kuum",
+                    "extra_low": "Eriti madal",
+                    "high": "K\u00f5rge",
+                    "hot": "Kuum",
+                    "low": "Madal",
+                    "medium": "Keskmine",
+                    "medium_low": "Keskmiselt madal",
+                    "none": "Puudub",
+                    "semi_hot": "Poolkuum",
+                    "tap_cold": "Kraanik\u00fclm",
+                    "warm": "Soe"
+                }
+            },
+            "zone_booster": {
+                "name": "Tsooni v\u00f5imendaja",
+                "state": {
+                    "all": "K\u00f5ik",
+                    "left": "Vasak",
+                    "none": "Puudub",
+                    "right": "Parem"
+                }
+            }
+        },
+        "sensor": {
+            "air_conditioner_mode": {
+                "name": "Konditsioneeri re\u017eiim"
+            },
+            "air_quality": {
+                "name": "\u00d5hu kvaliteet"
+            },
+            "alarm": {
+                "name": "H\u00e4ire",
+                "state": {
+                    "both": "Stroboskoop ja sireen",
+                    "off": "V\u00e4ljas",
+                    "siren": "Sireen",
+                    "strobe": "Stroboskoop"
+                }
+            },
+            "audio_volume": {
+                "name": "Helitugevus"
+            },
+            "body_mass_index": {
+                "name": "Kehamassiindeks"
+            },
+            "body_weight": {
+                "name": "Kehakaal"
+            },
+            "brightness_intensity": {
+                "name": "Heleduse intensiivsus"
+            },
+            "carbon_monoxide_detector": {
+                "name": "Vingugaasiandur",
+                "state": {
+                    "clear": "Puudub",
+                    "detected": "Tuvastatud",
+                    "tested": "Testitud"
+                }
+            },
+            "completion_time": {
+                "name": "L\u00f5petamise aeg"
+            },
+            "cooktop_operating_state": {
+                "name": "T\u00f6\u00f6seisund",
+                "state": {
+                    "finished": "L\u00f5petanud",
+                    "paused": "Peatatud",
+                    "ready": "Valmis",
+                    "run": "T\u00f6\u00f6tab"
+                }
+            },
+            "cooler_temperature": {
+                "name": "K\u00fclmiku temperatuur"
+            },
+            "dishwasher_job_state": {
+                "name": "T\u00f6\u00f6 olek",
+                "state": {
+                    "air_wash": "\u00d5hupesu",
+                    "cooling": "Jahutamine",
+                    "drying": "Kuivatamine",
+                    "finish": "L\u00f5petamine",
+                    "pre_drain": "Eeln\u00f5rutamine",
+                    "pre_wash": "Eelpesu",
+                    "rinse": "Loputamine",
+                    "spin": "Tsentrifuugimine",
+                    "wash": "Pesemine",
+                    "wrinkle_prevent": "Kortsude ennetamine"
+                }
+            },
+            "dishwasher_machine_state": {
+                "name": "Masina olek",
+                "state": {
+                    "pause": "Peatatud",
+                    "run": "T\u00f6\u00f6tab",
+                    "stop": "Peatatud"
+                }
+            },
+            "diverter_valve_position": {
+                "name": "Klapi asend",
+                "state": {
+                    "room": "Tuba",
+                    "tank": "Paak"
+                }
+            },
+            "dryer_job_state": {
+                "name": "T\u00f6\u00f6 olek",
+                "state": {
+                    "ai_drying": "AI kuivatamine",
+                    "continuous_dehumidifying": "Pidev niiskuse eemaldamine",
+                    "cooling": "Jahutamine",
+                    "dehumidifying": "Niiskuse eemaldamine",
+                    "delay_wash": "Pesemise viivitus",
+                    "drying": "Kuivatamine",
+                    "finished": "L\u00f5petanud",
+                    "freeze_protection": "K\u00fclmumiskaitse",
+                    "internal_care": "Sisemine hooldus",
+                    "none": "Puudub",
+                    "refreshing": "V\u00e4rskendamine",
+                    "sanitizing": "Desinfitseerimine",
+                    "thawing_frozen_inside": "Seest k\u00fclmutatud sulatamine",
+                    "weight_sensing": "Kaalu tuvastamine",
+                    "wrinkle_prevent": "Kortsude ennetamine"
+                }
+            },
+            "dryer_machine_state": {
+                "name": "Masina olek",
+                "state": {
+                    "pause": "Peatatud",
+                    "run": "T\u00f6\u00f6tab",
+                    "stop": "Peatatud"
+                }
+            },
+            "dryer_mode": {
+                "name": "Kuivati re\u017eiim"
+            },
+            "energy_difference": {
+                "name": "Energia erinevus"
+            },
+            "energy_saved": {
+                "name": "S\u00e4\u00e4stetud energia"
+            },
+            "equivalent_carbon_dioxide": {
+                "name": "Ekvivalentne s\u00fcsinikdioksiid"
+            },
+            "formaldehyde": {
+                "name": "Formaldeh\u00fc\u00fcd"
+            },
+            "freezer_temperature": {
+                "name": "S\u00fcgavk\u00fclmiku temperatuur"
+            },
+            "gas_meter": {
+                "name": "Gaasiarvesti"
+            },
+            "gas_meter_calorific": {
+                "name": "K\u00fcttev\u00e4\u00e4rtusega gaasiarvesti"
+            },
+            "gas_meter_time": {
+                "name": "Gaasim\u00f5\u00f5tja aeg"
+            },
+            "heating_mode": {
+                "name": "P\u00f5leti {burner_id} k\u00fcttere\u017eiim",
+                "state": {
+                    "boost": "Turbo",
+                    "defrost": "Sulatamine",
+                    "keep_warm": "Hoia soojas",
+                    "manual": "K\u00e4sitsi",
+                    "melt": "Sulata",
+                    "off": "V\u00e4ljas",
+                    "quick_preheat": "Kiire eelsoojendus",
+                    "simmer": "Hautamine"
+                }
+            },
+            "hood_filter_usage": {
+                "name": "Filtri kasutusaeg"
+            },
+            "infrared_level": {
+                "name": "Infrapuna tase"
+            },
+            "lighting_mode": {
+                "name": "Tegevusvalgustuse re\u017eiim"
+            },
+            "link_quality": {
+                "name": "\u00dchenduse kvaliteet"
+            },
+            "manual_level": {
+                "name": "P\u00f5leti {burner_id} v\u00f5imsus"
+            },
+            "media_input_source": {
+                "name": "Meediumi sisendallikas",
+                "state": {
+                    "am": "AM",
+                    "analog1": "Analoog 1",
+                    "analog2": "Analoog 2",
+                    "analog3": "Analoog 3",
+                    "aux": "AUX",
+                    "bluetooth": "Bluetooth",
+                    "cd": "CD",
+                    "coaxial": "Koaksiaalne",
+                    "digital": "Digitaalne",
+                    "digitaltv": "Digi-TV",
+                    "fm": "FM",
+                    "hdmi": "HDMI",
+                    "hdmi1": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "hdmi4": "HDMI 4",
+                    "hdmi5": "HDMI 5",
+                    "hdmi6": "HDMI 6",
+                    "melon": "Melon",
+                    "network": "V\u00f5rk",
+                    "optical": "Optiline",
+                    "phono": "Fono",
+                    "usb": "USB",
+                    "wifi": "Wi-Fi",
+                    "youtube": "YouTube"
+                }
+            },
+            "media_playback_repeat": {
+                "name": "Meediumi taasesituse kordus"
+            },
+            "media_playback_shuffle": {
+                "name": "Meedi juhusesitus"
+            },
+            "media_playback_status": {
+                "name": "Meedia taasesituse olek"
+            },
+            "microfiber_filter_job_state": {
+                "name": "T\u00f6\u00f6 olek",
+                "state": {
+                    "bypassing": "Vahele j\u00e4tmine",
+                    "filtering": "Filtreerimine",
+                    "none": "Puudub",
+                    "sensing": "Kaalu tuvastamine",
+                    "stopping": "Peatamine",
+                    "waiting": "Ootamine"
+                }
+            },
+            "microfiber_filter_operating_state": {
+                "name": "T\u00f6\u00f6seisund",
+                "state": {
+                    "paused": "Peatatud",
+                    "ready": "Valmis",
+                    "running": "T\u00f6\u00f6tab"
+                }
+            },
+            "odor_sensor": {
+                "name": "L\u00f5hnaandur"
+            },
+            "oven_completion_time_cavity_01": {
+                "name": "Teise ahju valmimise aeg"
+            },
+            "oven_job_state": {
+                "name": "T\u00f6\u00f6 olek",
+                "state": {
+                    "cleaning": "Puhastamine",
+                    "cooking": "Toiduvalmistamine",
+                    "cooling": "Jahutamine",
+                    "defrosting": "Sulatamine",
+                    "draining": "\u00c4ravool",
+                    "fast_preheat": "Kiire eelsoojendus",
+                    "finished": "L\u00f5petanud",
+                    "preheat": "Eelsoojendus",
+                    "ready": "Valmis",
+                    "rinsing": "Loputamine",
+                    "scheduled_end": "Planeeritud l\u00f5pp",
+                    "scheduled_start": "Planeeritud algus",
+                    "searing": "P\u00f5letamine",
+                    "sensing": "Tuvastamine",
+                    "stone_heating": "Kivide k\u00fctmine",
+                    "time_hold_preheat": "Eelsoojenduse aja hoidmine",
+                    "warming": "Soojenemine"
+                }
+            },
+            "oven_job_state_cavity_01": {
+                "name": "Teise ahju t\u00f6\u00f6 olek",
+                "state": {
+                    "cleaning": "Puhastamine",
+                    "cooking": "Toiduvalmistamine",
+                    "cooling": "Jahutamine",
+                    "defrosting": "Sulatamine",
+                    "draining": "\u00c4ravool",
+                    "fast_preheat": "Kiire eelsoojendus",
+                    "finished": "L\u00f5petanud",
+                    "preheat": "Eelsoojendus",
+                    "ready": "Valmis",
+                    "rinsing": "Loputamine",
+                    "scheduled_end": "Planeeritud l\u00f5pp",
+                    "scheduled_start": "Planeeritud algus",
+                    "searing": "P\u00f5letamine",
+                    "sensing": "Tuvastamine",
+                    "stone_heating": "Kivide k\u00fctmine",
+                    "time_hold_preheat": "Eelsoojenduse aja hoidmine",
+                    "warming": "Soojenemine"
+                }
+            },
+            "oven_machine_state": {
+                "name": "Masina olek",
+                "state": {
+                    "paused": "Peatatud",
+                    "ready": "Valmis",
+                    "running": "T\u00f6\u00f6tab"
+                }
+            },
+            "oven_machine_state_cavity_01": {
+                "name": "Teise masina olek",
+                "state": {
+                    "paused": "Peatatud",
+                    "ready": "Valmis",
+                    "running": "T\u00f6\u00f6tab"
+                }
+            },
+            "oven_mode": {
+                "name": "Ahju re\u017eiim",
+                "state": {
+                    "bake": "K\u00fcpsetamine",
+                    "bottom_heat": "Alumine kuumus",
+                    "broil": "Praadimine",
+                    "convection_bake": "P\u00f6\u00f6rd\u00f5huga k\u00fcpsetamine",
+                    "convection_broil": "P\u00f6\u00f6rd\u00f5huga praadimine",
+                    "convection_roast": "P\u00f6\u00f6rd\u00f5huga r\u00f6stimine",
+                    "conventional": "Tavap\u00e4rane",
+                    "defrosting": "Sulatamine",
+                    "dehydrate": "Kuivatamine",
+                    "descale": "Katlakivi eemaldamine",
+                    "grill": "Grill",
+                    "heating": "Kuumutamine",
+                    "microwave": "Mikrolaine",
+                    "microwave_plus_convection": "Mikrolaine pluss konvektsioon",
+                    "microwave_plus_grill": "Mikrolaineahi pluss grill",
+                    "microwave_plus_hot_blast": "Mikrolaine pluss konvektsioon",
+                    "microwave_plus_hot_blast_2": "Mikrolaine pluss konvektsioon 2",
+                    "others": "Muud",
+                    "proof": "Kinnitus",
+                    "rinse": "Loputamine",
+                    "slim_middle": "\u00d5huke keskmine",
+                    "slim_strong": "\u00d5huke tugev",
+                    "slow_cook": "Aeglane k\u00fcpsetamine",
+                    "steam_bake": "Auruga k\u00fcpsetamine",
+                    "steam_bottom_heat_plus_convection": "Auruga p\u00f5hjak\u00fcte pluss konvektsioon",
+                    "steam_cook": "Auruga k\u00fcpsetamine",
+                    "steam_roast": "Auruga r\u00f6stimine",
+                    "strong_steam": "Tugev aur",
+                    "warming": "Soojenemine"
+                }
+            },
+            "oven_mode_cavity_01": {
+                "name": "Teise ahju re\u017eiim",
+                "state": {
+                    "bake": "K\u00fcpsetamine",
+                    "bottom_heat": "Alumine kuumus",
+                    "broil": "Praadimine",
+                    "convection_bake": "P\u00f6\u00f6rd\u00f5huga k\u00fcpsetamine",
+                    "convection_broil": "P\u00f6\u00f6rd\u00f5huga praadimine",
+                    "convection_roast": "P\u00f6\u00f6rd\u00f5huga r\u00f6stimine",
+                    "conventional": "Tavap\u00e4rane",
+                    "defrosting": "Sulatamine",
+                    "dehydrate": "Kuivatamine",
+                    "descale": "Katlakivi eemaldamine",
+                    "grill": "Grill",
+                    "heating": "Kuumutamine",
+                    "microwave": "Mikrolaine",
+                    "microwave_plus_convection": "Mikrolaine pluss konvektsioon",
+                    "microwave_plus_grill": "Mikrolaineahi pluss grill",
+                    "microwave_plus_hot_blast": "Mikrolaine pluss konvektsioon",
+                    "microwave_plus_hot_blast_2": "Mikrolaine pluss konvektsioon 2",
+                    "others": "Muud",
+                    "proof": "Kinnitus",
+                    "rinse": "Loputamine",
+                    "slim_middle": "\u00d5huke keskmine",
+                    "slim_strong": "\u00d5huke tugev",
+                    "slow_cook": "Aeglane k\u00fcpsetamine",
+                    "steam_bake": "Auruga k\u00fcpsetamine",
+                    "steam_bottom_heat_plus_convection": "Auruga p\u00f5hjak\u00fcte pluss konvektsioon",
+                    "steam_cook": "Auruga k\u00fcpsetamine",
+                    "steam_roast": "Auruga r\u00f6stimine",
+                    "strong_steam": "Tugev aur",
+                    "warming": "Soojenemine"
+                }
+            },
+            "oven_setpoint": {
+                "name": "Soovitud v\u00e4\u00e4rtus"
+            },
+            "oven_setpoint_cavity_01": {
+                "name": "Teise ahju seadepunkt"
+            },
+            "oven_temperature_cavity_01": {
+                "name": "Teise ahju temperatuur"
+            },
+            "pm10_health_concern": {
+                "name": "PM10 terviseprobleem",
+                "state": {
+                    "good": "Hea",
+                    "hazardous": "Ohtlik",
+                    "moderate": "M\u00f5\u00f5dukas",
+                    "slightly_unhealthy": "Veidi ebatervislik",
+                    "unhealthy": "Ebatervislik",
+                    "very_unhealthy": "V\u00e4ga ebatervislik"
+                }
+            },
+            "pm1_health_concern": {
+                "name": "PM1 terviseprobleem",
+                "state": {
+                    "good": "Hea",
+                    "hazardous": "Ohtlik",
+                    "moderate": "M\u00f5\u00f5dukas",
+                    "slightly_unhealthy": "Veidi ebatervislik",
+                    "unhealthy": "Ebatervislik",
+                    "very_unhealthy": "V\u00e4ga ebatervislik"
+                }
+            },
+            "pm25_health_concern": {
+                "name": "PM2.5 terviseprobleem",
+                "state": {
+                    "good": "Hea",
+                    "hazardous": "Ohtlik",
+                    "moderate": "M\u00f5\u00f5dukas",
+                    "slightly_unhealthy": "Veidi ebatervislik",
+                    "unhealthy": "Ebatervislik",
+                    "very_unhealthy": "V\u00e4ga ebatervislik"
+                }
+            },
+            "power_energy": {
+                "name": "V\u00f5imsusenergia"
+            },
+            "power_source": {
+                "name": "Toiteallikas"
+            },
+            "refrigeration_setpoint": {
+                "name": "Soovitud v\u00e4\u00e4rtus"
+            },
+            "robot_cleaner_cleaning_mode": {
+                "name": "Puhastusre\u017eiim",
+                "state": {
+                    "auto": "Automaatne",
+                    "manual": "K\u00e4sitsi",
+                    "map": "Kaart",
+                    "part": "Osaline",
+                    "repeat": "Korda",
+                    "stop": "Peata"
+                }
+            },
+            "robot_cleaner_movement": {
+                "name": "Liikumine",
+                "state": {
+                    "after": "P\u00e4rast",
+                    "alarm": "H\u00e4ire",
+                    "charging": "Laadimine",
+                    "cleaning": "Puhastamine",
+                    "homing": "Teel laadimisjaama",
+                    "idle": "Ootel",
+                    "off": "V\u00e4ljas",
+                    "pause": "Peatatud",
+                    "point": "Punkt",
+                    "reserve": "Reserv",
+                    "washing_mop": "Pesumopp"
+                }
+            },
+            "robot_cleaner_turbo_mode": {
+                "name": "Turbore\u017eiim",
+                "state": {
+                    "extra_silence": "\u00dclivaikne",
+                    "off": "V\u00e4ljas",
+                    "on": "Sees",
+                    "silence": "Vaikne"
+                }
+            },
+            "smoke_detector": {
+                "name": "Suitsuandur",
+                "state": {
+                    "clear": "Puudub",
+                    "detected": "Tuvastatud",
+                    "tested": "Testitud"
+                }
+            },
+            "stick_cleaner_dust_bag_usage": {
+                "name": "Tolmukoti ts\u00fcklid",
+                "unit_of_measurement": "ts\u00fcklit"
+            },
+            "stick_cleaner_dustbin_last_emptied": {
+                "name": "Viimati t\u00fchjendatud"
+            },
+            "stick_cleaner_operating_state": {
+                "state": {
+                    "emptying_dustbin": "Pr\u00fcgikasti t\u00fchjendamine",
+                    "ready": "Valmis",
+                    "using_vacuum": "Kasutab tolmuimejat",
+                    "uv_cleaning": "UV-puhastus",
+                    "uv_paused": "UV peatatud"
+                }
+            },
+            "thermostat_cooling_setpoint": {
+                "name": "Jahutuse seadepunkt"
+            },
+            "thermostat_fan_mode": {
+                "name": "Ventilaatori re\u017eiim"
+            },
+            "thermostat_heating_setpoint": {
+                "name": "K\u00fctte seadepunkt"
+            },
+            "thermostat_mode": {
+                "name": "Re\u017eiim"
+            },
+            "thermostat_operating_state": {
+                "name": "T\u00f6\u00f6seisund"
+            },
+            "thermostat_setpoint": {
+                "name": "Soovitud v\u00e4\u00e4rtus"
+            },
+            "tv_channel": {
+                "name": "Telekanal"
+            },
+            "tv_channel_name": {
+                "name": "Telekanali nimi"
+            },
+            "uv_index": {
+                "name": "UV-indeks"
+            },
+            "washer_job_state": {
+                "name": "T\u00f6\u00f6 olek",
+                "state": {
+                    "ai_rinse": "AI loputus",
+                    "ai_spin": "AI tsentrifuug",
+                    "ai_wash": "AI pesu",
+                    "air_wash": "\u00d5hupesu",
+                    "cooling": "Jahutamine",
+                    "delay_wash": "Pesemise viivitus",
+                    "drying": "Kuivatamine",
+                    "finish": "L\u00f5petamine",
+                    "freeze_protection": "K\u00fclmumiskaitse",
+                    "none": "Puudub",
+                    "pre_wash": "Eelpesu",
+                    "rinse": "Loputamine",
+                    "spin": "Tsentrifuugimine",
+                    "wash": "Pesemine",
+                    "weight_sensing": "Kaalu tuvastamine",
+                    "wrinkle_prevent": "Kortsude ennetamine"
+                }
+            },
+            "washer_machine_state": {
+                "name": "Masina olek",
+                "state": {
+                    "pause": "Peatatud",
+                    "run": "T\u00f6\u00f6tab",
+                    "stop": "Peatatud"
+                }
+            },
+            "washer_mode": {
+                "name": "Pesumasina re\u017eiim"
+            },
+            "washer_sub_completion_time": {
+                "name": "\u00dclemise pesumasina l\u00f5petamise aeg"
+            },
+            "washer_sub_job_state": {
+                "name": "\u00dclemise pesumasina t\u00f6\u00f6 olek",
+                "state": {
+                    "ai_rinse": "AI loputus",
+                    "ai_spin": "AI tsentrifuug",
+                    "ai_wash": "AI pesu",
+                    "air_wash": "\u00d5hupesu",
+                    "cooling": "Jahutamine",
+                    "delay_wash": "Pesemise viivitus",
+                    "drying": "Kuivatamine",
+                    "finish": "L\u00f5petamine",
+                    "freeze_protection": "K\u00fclmumiskaitse",
+                    "none": "Puudub",
+                    "pre_wash": "Eelpesu",
+                    "rinse": "Loputamine",
+                    "spin": "Tsentrifuugimine",
+                    "wash": "Pesemine",
+                    "weight_sensing": "Kaalu tuvastamine",
+                    "wrinkle_prevent": "Kortsude ennetamine"
+                }
+            },
+            "washer_sub_machine_state": {
+                "name": "Pesumasina \u00fclemise osa olek",
+                "state": {
+                    "pause": "Peatatud",
+                    "run": "T\u00f6\u00f6tab",
+                    "stop": "Peatatud"
+                }
+            },
+            "water_consumption": {
+                "name": "Veetarbimine"
+            },
+            "water_filter_usage": {
+                "name": "Veefiltri kasutamine"
+            },
+            "water_usage_current": {
+                "name": "Praegune veekasutus"
+            },
+            "water_usage_day": {
+                "name": "Vee tarbimine t\u00e4na"
+            },
+            "water_usage_month": {
+                "name": "Vee tarbimine sel kuul"
+            },
+            "x_coordinate": {
+                "name": "X koordinaat"
+            },
+            "y_coordinate": {
+                "name": "Y koordinaat"
+            },
+            "z_coordinate": {
+                "name": "Z-koordinaat"
+            }
+        },
+        "switch": {
+            "add_rinse": {
+                "name": "Loputuse lisamine"
+            },
+            "auto_cycle_link": {
+                "name": "Auto Cycle Link"
+            },
+            "bubble_soak": {
+                "name": "Mullidega leotamine"
+            },
+            "bypass_mode": {
+                "name": "Vahelej\u00e4tmise re\u017eiim"
+            },
+            "display_lighting": {
+                "name": "Ekraani valgustus"
+            },
+            "do_not_disturb": {
+                "name": "Mitte segada re\u017eiim"
+            },
+            "dry_plus": {
+                "name": "Kuivatus pluss"
+            },
+            "empty_dustbin": {
+                "name": "T\u00fchjenda pr\u00fcgikast"
+            },
+            "heated_dry": {
+                "name": "Kuumutamisega kuivatus"
+            },
+            "high_temp_wash": {
+                "name": "K\u00f5rge temperatuuriga pesu"
+            },
+            "hot_air_dry": {
+                "name": "Kuuma \u00f5huga kuivatamine"
+            },
+            "ice_maker": {
+                "name": "J\u00e4\u00e4kuubikud"
+            },
+            "ice_maker_2": {
+                "name": "Purustatud j\u00e4\u00e4"
+            },
+            "keep_fresh_mode": {
+                "name": "Hoia v\u00e4rske re\u017eiim"
+            },
+            "multi_tab": {
+                "name": "Multi-tab"
+            },
+            "power_cool": {
+                "name": "Kiirjahutus"
+            },
+            "power_freeze": {
+                "name": "Kiirk\u00fclmutamine"
+            },
+            "purify": {
+                "name": "Puhasta"
+            },
+            "rinse_plus": {
+                "name": "Loputamine pluss"
+            },
+            "sabbath_mode": {
+                "name": "Hingamisp\u00e4eva re\u017eiim"
+            },
+            "sanitize": {
+                "name": "Desinfitseeri"
+            },
+            "sanitizing_wash": {
+                "name": "Desinfitseeriv pesu"
+            },
+            "sound_detection": {
+                "name": "Heli tuvastamine"
+            },
+            "sound_effect": {
+                "name": "Heliefekt"
+            },
+            "speed_booster": {
+                "name": "Kiiruse v\u00f5imendaja"
+            },
+            "steam_soak": {
+                "name": "Auruga leotamine"
+            },
+            "storm_wash": {
+                "name": "Kiirpesu"
+            },
+            "wrinkle_prevent": {
+                "name": "Kortsude ennetamine"
+            }
+        },
+        "time": {
+            "do_not_disturb_end_time": {
+                "name": "\u00c4ra sega re\u017eiimi l\u00f5ppaeg"
+            },
+            "do_not_disturb_start_time": {
+                "name": "\u00c4ra sega re\u017eiimi algusaeg"
+            }
+        },
+        "vacuum": {
+            "vacuum": {
+                "state_attributes": {
+                    "fan_speed": {
+                        "state": {
+                            "maximum": "Maksimaalne",
+                            "normal": "Tavaline",
+                            "quiet": "Vaikne",
+                            "smart": "Nutikas"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "exceptions": {
+        "oauth2_implementation_unavailable": {
+            "message": "OAuth2 rakendamine pole saadaval, proovin uuesti"
+        },
+        "remote_control_status": {
+            "message": "Saab muuta ainult siis kui kaugjuhtimine on lubatud"
+        }
+    },
+    "issues": {
+        "deprecated_dhw": {
+            "description": "Andur {entity_name} (`{entity_id}') on kasutuselt k\u00f5rvaldatud, kuna see on asendatud veesoojendi \u00fcksusega.\n\nV\u00e4rskenda oma vaateid ja malle, et kasutada uut veesoojendi \u00fcksust, ja keela andur selle probleemi lahendamiseks.",
+            "title": "Veesoojendi andurid on aegunud"
+        },
+        "deprecated_dhw_scripts": {
+            "description": "Andur {entity_name} (`{entity_id}') on kasutuselt k\u00f5rvaldatud, kuna see on asendatud veesoojendi \u00fcksusega.\n\nAndurit kasutati j\u00e4rgmistes automaatikates v\u00f5i skriptides:{items}\n\nV\u00e4rskenda \u00fclaltoodud automatiseerimisi v\u00f5i skripte, et kasutada uut veesoojendi \u00fcksust ja keela andur selle probleemi lahendamiseks.",
+            "title": "Veesoojendi andurid on aegunud"
+        },
+        "deprecated_media_player": {
+            "description": "Andur {entity_name} (`{entity_id}`) on aegunud, sest see on asendatud meediam\u00e4ngija \u00fcksusega.\n\nAjakohasta oma armatuurlauad ja mallid, et kasutada uut meediam\u00e4ngija \u00fcksust ja l\u00fclita see andur v\u00e4lja, et see probleem lahendada.",
+            "title": "Meediumipleieri andurid on aegunud"
+        },
+        "deprecated_media_player_scripts": {
+            "description": "Andur {entity_name} (` {entity_id} `) on aegunud, kuna see on asendatud meediumipleieri olemiga. \n \n Andurit kasutati j\u00e4rgmistes automatiseerimises v\u00f5i skriptides: \n {items} \n \n Uue meediumipleieri olemi kasutamiseks v\u00e4rskenda \u00fclaltoodud automatiseerimisi v\u00f5i skripte ja keela see andur probleemi lahendamiseks.",
+            "title": "M\u00f5nes automatiseerimises v\u00f5i skriptis tuvastati aegunud andur"
+        },
+        "deprecated_switch_appliance": {
+            "description": "L\u00fcliti {entity_id} tugi on aegunud, kuna toimingud ei toiminud, mist\u00f5ttu on see asendatud binaarse anduriga. \n \nV\u00e4rskenda vastavalt oma juhtpaneele ja malle ning keela selle probleemi lahendamiseks olem.",
+            "title": "Seadme l\u00fcliti on aegunud"
+        },
+        "deprecated_switch_appliance_scripts": {
+            "description": "L\u00fcliti ` {entity_id} ` tugi on aegunud, kuna toimingud ei toiminud, mist\u00f5ttu on see asendatud binaarse anduriga. \n \n L\u00fclitit kasutati j\u00e4rgmistes automatiseerimises v\u00f5i skriptides: \n {items} \n \n Kasuta uut binaarandurit selle probleemi lahendamiseks \u00fclaltoodud automatiseerimises v\u00f5i skriptides ja keela l\u00fcliti.",
+            "title": "Seadme l\u00fcliti on aegunud"
+        },
+        "deprecated_switch_dhw": {
+            "description": "L\u00fcliti `{entity_id}` on aegunud ja selle asemele on lisatud veesoojendi \u00fcksus\n\nUuenda oma vaated ja mallid vastavalt ja keela l\u00fcliti, et seda probleemi parandada.",
+            "title": "Soojuspumba l\u00fcliti on aegunud"
+        },
+        "deprecated_switch_dhw_scripts": {
+            "description": "L\u00fcliti `{entity_id}` on kasutuselt k\u00f5rvaldatud ja selle asemele on lisatud veesoojendi \u00fcksus.\n\nL\u00fclitit kasutati j\u00e4rgmistes automaatikates v\u00f5i skriptides:{items}\n\nKasuta \u00fclaltoodud automaatikates v\u00f5i skriptides uut veesoojendi \u00fcksust ja keela l\u00fcliti selle probleemi lahendamiseks.",
+            "title": "Soojuspumba l\u00fcliti on aegunud"
+        },
+        "deprecated_switch_media_player": {
+            "description": "L\u00fcliti `{entity_id}` on aegunud ja selle asemele on lisatud meediam\u00e4ngija-olem.\n\nKasuta uut meediam\u00e4ngija-olenmit \u00fclaltoodud automatiseerimistes v\u00f5i skriptides ja l\u00fclita see olem v\u00e4lja, et see probleem lahendada.",
+            "title": "Seadme l\u00fcliti on aegunud"
+        },
+        "deprecated_switch_media_player_scripts": {
+            "description": "L\u00fcliti `{entity_id}` on kasutuselt k\u00f5rvaldatud ja selle asemele on lisatud meediumipleieri olem.\n\nL\u00fclitit kasutati j\u00e4rgmistes automaatikates v\u00f5i skriptides:\n{items}\n\nKasuta \u00fclaltoodud automatiseerimistes v\u00f5i skriptides uut meediumipleieri olemit ja keela l\u00fcliti selle probleemi lahendamiseks.",
+            "title": "Seadme l\u00fcliti on aegunud"
+        }
+    }
+}

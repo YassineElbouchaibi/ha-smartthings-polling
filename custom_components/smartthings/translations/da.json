@@ -1,0 +1,28 @@
+{
+    "entity": {
+        "button": {
+            "reset_hepa_filter": {
+                "name": "Nulstil HEPA filter"
+            }
+        },
+        "switch": {
+            "sound_detection": {
+                "name": "Lyddetektion"
+            }
+        },
+        "vacuum": {
+            "vacuum": {
+                "state_attributes": {
+                    "fan_speed": {
+                        "state": {
+                            "maximum": "Maksimum",
+                            "normal": "Normal",
+                            "quiet": "Stille",
+                            "smart": "Smart"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

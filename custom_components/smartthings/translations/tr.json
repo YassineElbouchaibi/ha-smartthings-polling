@@ -1,0 +1,1124 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Hesap zaten yap\u0131land\u0131r\u0131lm\u0131\u015f",
+            "authorize_url_timeout": "Yetkilendirme URL'si olu\u015fturulurken zaman a\u015f\u0131m\u0131 olu\u015ftu.",
+            "cloud_not_enabled": "L\u00fctfen Home Assistant'\u0131 configuration.yaml dosyan\u0131zda ` {default_config} ` etkinle\u015ftirilmi\u015f olarak \u00e7al\u0131\u015ft\u0131rd\u0131\u011f\u0131n\u0131zdan emin olun.",
+            "missing_configuration": "Bile\u015fen yap\u0131land\u0131r\u0131lmam\u0131\u015f. L\u00fctfen belgeleri takip edin.",
+            "missing_scopes": "Kimlik do\u011frulama ba\u015far\u0131s\u0131z oldu. L\u00fctfen gerekli t\u00fcm izinleri verdi\u011finizden emin olun.",
+            "no_url_available": "Kullan\u0131labilir URL yok. Bu hata hakk\u0131nda bilgi i\u00e7in [yard\u0131m b\u00f6l\u00fcm\u00fcne bak\u0131n]({docs_url})",
+            "oauth_error": "Ge\u00e7ersiz anahtar verileri al\u0131nd\u0131.",
+            "oauth_failed": "Eri\u015fim anahtar\u0131 al\u0131n\u0131rken hata olu\u015ftu.",
+            "oauth_implementation_unavailable": "\u015eu anda hi\u00e7bir OAuth2 uygulamas\u0131 mevcut de\u011fil.",
+            "oauth_timeout": "OAuth belirtecinin \u00e7\u00f6z\u00fcmlenmesi s\u0131ras\u0131nda zaman a\u015f\u0131m\u0131 olu\u015ftu.",
+            "oauth_unauthorized": "Eri\u015fim anahtar\u0131 al\u0131n\u0131rken OAuth yetkilendirme hatas\u0131.",
+            "reauth_account_mismatch": "Do\u011frulanan hesap, yeniden do\u011frulanacak hesapla e\u015fle\u015fmiyor. L\u00fctfen do\u011fru hesapla giri\u015f yap\u0131n ve do\u011fru konumu se\u00e7in.",
+            "reauth_location_mismatch": "Do\u011frulanan konum, yeniden do\u011frulanacak konumla e\u015fle\u015fmiyor. L\u00fctfen do\u011fru hesapla oturum a\u00e7\u0131n ve do\u011fru konumu se\u00e7in.",
+            "reauth_successful": "Yeniden kimlik do\u011frulama ba\u015far\u0131l\u0131 oldu"
+        },
+        "error": {
+            "already_configured": "Hesap zaten yap\u0131land\u0131r\u0131lm\u0131\u015f"
+        },
+        "initiate_flow": {
+            "user": "Hesap ekle"
+        },
+        "step": {
+            "oauth_discovery": {
+                "description": "Home Assistant, a\u011f\u0131n\u0131zda bir SmartThings cihaz\u0131 buldu. SmartThings kurulumuna devam etmek i\u00e7in **G\u00f6nder** d\u00fc\u011fmesine bas\u0131n."
+            },
+            "pick_implementation": {
+                "data": {
+                    "implementation": "Ba\u015fvuru kimlik bilgileri"
+                },
+                "data_description": {
+                    "implementation": "Kimlik do\u011frulamas\u0131 i\u00e7in kullanmak istedi\u011finiz kimlik bilgileri."
+                },
+                "title": "Kimlik do\u011frulama y\u00f6ntemini se\u00e7"
+            },
+            "reauth_confirm": {
+                "description": "SmartThings entegrasyonunun hesab\u0131n\u0131z\u0131 yeniden do\u011frulamas\u0131 gerekiyor",
+                "title": "{name} i\u00e7in kimlik do\u011frulaman\u0131n s\u00fcresi doldu"
+            }
+        }
+    },
+    "entity": {
+        "binary_sensor": {
+            "acceleration": {
+                "name": "H\u0131zlanma"
+            },
+            "child_lock": {
+                "name": "\u00c7ocuk kilidi"
+            },
+            "cooktop_operating_state": {
+                "name": "\u00c7al\u0131\u015fma durumu"
+            },
+            "cool_select_plus_door": {
+                "name": "CoolSelect+ kap\u0131"
+            },
+            "cooler_door": {
+                "name": "Buzdolab\u0131 kap\u0131s\u0131"
+            },
+            "door": {
+                "name": "Kap\u0131"
+            },
+            "dryer_wrinkle_prevent_active": {
+                "name": "K\u0131r\u0131\u015f\u0131kl\u0131k \u00f6nleyici aktif"
+            },
+            "filter_status": {
+                "name": "Filtre durumu"
+            },
+            "freezer_door": {
+                "name": "Dondurucu kap\u0131s\u0131"
+            },
+            "keep_fresh_mode_active": {
+                "name": "Taze modu aktif tutun"
+            },
+            "microfiber_filter_blockage": {
+                "name": "Filtre t\u0131kan\u0131kl\u0131\u011f\u0131"
+            },
+            "oven_cavity_status": {
+                "name": "\u0130kinci bo\u015fluk durumu"
+            },
+            "remote_control": {
+                "name": "Uzaktan kontrol"
+            },
+            "robot_cleaner_dust_bag": {
+                "name": "Toz torbas\u0131 dolu"
+            },
+            "stick_cleaner_dust_bag": {
+                "name": "Toz torbas\u0131 dolu"
+            },
+            "stick_cleaner_status": {
+                "name": "\u0130stasyonda \u00e7ubuk temizleyici"
+            },
+            "sub_remote_control": {
+                "name": "\u00dcst y\u0131kay\u0131c\u0131 uzaktan kumandas\u0131"
+            },
+            "valve": {
+                "name": "Vana"
+            }
+        },
+        "button": {
+            "cancel": {
+                "name": "\u0130ptal"
+            },
+            "cancel_and_drain": {
+                "name": "\u0130ptal edin ve bo\u015falt\u0131n"
+            },
+            "pause": {
+                "name": "Duraklat"
+            },
+            "reset_hepa_filter": {
+                "name": "HEPA filtreyi s\u0131f\u0131rla"
+            },
+            "reset_hood_filter": {
+                "name": "Filtreyi s\u0131f\u0131rla"
+            },
+            "reset_water_filter": {
+                "name": "Su filtresini s\u0131f\u0131rla"
+            },
+            "resume": {
+                "name": "S\u00fcrd\u00fcr"
+            },
+            "start": {
+                "name": "Ba\u015flat"
+            },
+            "stop": {
+                "name": "Durdur"
+            }
+        },
+        "climate": {
+            "air_conditioner": {
+                "state_attributes": {
+                    "fan_mode": {
+                        "state": {
+                            "turbo": "Turbo"
+                        }
+                    },
+                    "preset_mode": {
+                        "state": {
+                            "long_wind": "Uzun r\u00fczgar",
+                            "motion_direct": "Do\u011frudan hareket",
+                            "motion_indirect": "Dolayl\u0131 hareket",
+                            "quiet": "Sessiz",
+                            "smart": "Ak\u0131ll\u0131 tasarruf\u00e7u",
+                            "wind_free": "R\u00fczgars\u0131z",
+                            "wind_free_sleep": "R\u00fczgars\u0131z uyku"
+                        }
+                    }
+                }
+            }
+        },
+        "event": {
+            "button": {
+                "state": {
+                    "double": "\u00c7ift",
+                    "down": "A\u015fa\u011f\u0131",
+                    "down_2x": "A\u015fa\u011f\u0131 2x",
+                    "down_3x": "3 kez a\u015fa\u011f\u0131",
+                    "down_4x": "4 kez a\u015fa\u011f\u0131",
+                    "down_5x": "5 kat a\u015fa\u011f\u0131",
+                    "down_6x": "6 kez a\u015fa\u011f\u0131",
+                    "down_hold": "A\u015fa\u011f\u0131 tutma",
+                    "held": "Tutulmu\u015f",
+                    "pushed": "\u0130tildi",
+                    "pushed_2x": "2 kez itildi",
+                    "pushed_3x": "3 kez itildi",
+                    "pushed_4x": "4 kez itildi",
+                    "pushed_5x": "5 kez itildi",
+                    "pushed_6x": "6 kez itildi",
+                    "swipe_down": "A\u015fa\u011f\u0131 kayd\u0131r\u0131n",
+                    "swipe_left": "Sola kayd\u0131r\u0131n",
+                    "swipe_right": "Sa\u011fa kayd\u0131r\u0131n",
+                    "swipe_up": "Yukar\u0131 kayd\u0131r\u0131n",
+                    "up": "Yukar\u0131",
+                    "up_2x": "2 kat yukar\u0131",
+                    "up_3x": "3 kat yukar\u0131",
+                    "up_4x": "4 kat yukar\u0131",
+                    "up_5x": "5 kat yukar\u0131",
+                    "up_6x": "6 kat yukar\u0131",
+                    "up_hold": "Yukar\u0131 tutun"
+                }
+            }
+        },
+        "fan": {
+            "hood": {
+                "state_attributes": {
+                    "preset_mode": {
+                        "state": {
+                            "smart": "Ak\u0131ll\u0131"
+                        }
+                    }
+                }
+            }
+        },
+        "light": {
+            "light": {
+                "name": "I\u015f\u0131k"
+            }
+        },
+        "number": {
+            "cool_select_plus_temperature": {
+                "name": "CoolSelect+ s\u0131cakl\u0131k"
+            },
+            "cooler_temperature": {
+                "name": "Buzdolab\u0131 s\u0131cakl\u0131\u011f\u0131"
+            },
+            "freezer_temperature": {
+                "name": "Dondurucu s\u0131cakl\u0131\u011f\u0131"
+            },
+            "hood_fan_speed": {
+                "name": "Fan h\u0131z\u0131"
+            },
+            "target_temperature": {
+                "name": "Hedef s\u0131cakl\u0131k"
+            },
+            "washer_rinse_cycles": {
+                "name": "Durulama d\u00f6ng\u00fcleri",
+                "unit_of_measurement": "d\u00f6ng\u00fcler"
+            }
+        },
+        "select": {
+            "detergent_amount": {
+                "name": "Deterjan da\u011f\u0131t\u0131m miktar\u0131",
+                "state": {
+                    "custom": "Ki\u015fiselle\u015ftirilmi\u015f",
+                    "extra": "Ekstra",
+                    "less": "Daha az",
+                    "none": "Kapal\u0131",
+                    "standard": "Standart"
+                }
+            },
+            "dust_filter_alarm": {
+                "name": "Toz filtresi alarm e\u015fi\u011fi",
+                "unit_of_measurement": "saatler"
+            },
+            "flexible_detergent_amount": {
+                "name": "Esnek b\u00f6lme da\u011f\u0131t\u0131m miktar\u0131",
+                "state": {
+                    "custom": "Ki\u015fiselle\u015ftirilmi\u015f",
+                    "extra": "Ekstra",
+                    "less": "Daha az",
+                    "none": "Kapal\u0131",
+                    "standard": "Standart"
+                }
+            },
+            "lamp": {
+                "name": "Lamba",
+                "state": {
+                    "extra_high": "Ekstra y\u00fcksek",
+                    "high": "Y\u00fcksek",
+                    "low": "D\u00fc\u015f\u00fck",
+                    "mid": "Orta",
+                    "off": "Kapal\u0131",
+                    "on": "A\u00e7\u0131k"
+                }
+            },
+            "operating_state": {
+                "state": {
+                    "pause": "Durduruldu",
+                    "run": "\u00c7al\u0131\u015f\u0131yor",
+                    "stop": "Durduruldu"
+                }
+            },
+            "robot_cleaner_cleaning_type": {
+                "name": "Temizlik t\u00fcr\u00fc",
+                "state": {
+                    "mop": "Paspas",
+                    "mop_after_vacuum": "S\u00fcp\u00fcrd\u00fckten sonra paspas",
+                    "vacuum": "S\u00fcp\u00fcrme",
+                    "vacuum_and_mop_together": "S\u00fcp\u00fcrme ve paspas birlikte"
+                }
+            },
+            "robot_cleaner_driving_mode": {
+                "name": "S\u00fcr\u00fc\u015f modu",
+                "state": {
+                    "area_then_walls": "Alan ve ard\u0131ndan duvarlar",
+                    "quick_clean_zigzag_pattern": "Zikzak desenli h\u0131zl\u0131 temizlik",
+                    "walls_first": "\u00d6nce duvarlar"
+                }
+            },
+            "robot_cleaner_sound_mode": {
+                "name": "Ses modu",
+                "state": {
+                    "mute": "Sessiz",
+                    "tone": "Ton",
+                    "voice": "Ses"
+                }
+            },
+            "robot_cleaner_water_spray_level": {
+                "name": "Su seviyesi",
+                "state": {
+                    "high": "Y\u00fcksek",
+                    "low": "D\u00fc\u015f\u00fck",
+                    "medium": "Orta",
+                    "moderate_high": "Orta y\u00fcksek",
+                    "moderate_low": "Orta d\u00fc\u015f\u00fck"
+                }
+            },
+            "selected_zone": {
+                "name": "Se\u00e7ilen b\u00f6lge",
+                "state": {
+                    "all": "T\u00fcm\u00fc",
+                    "lower": "Alt",
+                    "none": "Hi\u00e7biri",
+                    "upper": "\u00dcst"
+                }
+            },
+            "soil_level": {
+                "name": "Toprak seviyesi",
+                "state": {
+                    "down": "A\u015fa\u011f\u0131",
+                    "extra_heavy": "Ekstra a\u011f\u0131r",
+                    "extra_light": "Ekstra \u0131\u015f\u0131k",
+                    "heavy": "A\u011f\u0131r",
+                    "light": "I\u015f\u0131k",
+                    "none": "Hi\u00e7biri",
+                    "normal": "Normal",
+                    "up": "Yukar\u0131"
+                }
+            },
+            "sound_detection_sensitivity": {
+                "name": "Ses alg\u0131lama hassasiyeti",
+                "state": {
+                    "high": "Y\u00fcksek",
+                    "low": "D\u00fc\u015f\u00fck",
+                    "medium": "Orta"
+                }
+            },
+            "spin_level": {
+                "name": "S\u0131kma devri",
+                "state": {
+                    "1000": "1000",
+                    "1200": "1200",
+                    "1400": "1400",
+                    "1600": "1600",
+                    "200": "200",
+                    "400": "400",
+                    "600": "600",
+                    "800": "800",
+                    "delicate": "Narin",
+                    "extra_high": "Ekstra y\u00fcksek",
+                    "extra_low": "Ekstra D\u00fc\u015f\u00fck",
+                    "high": "Y\u00fcksek",
+                    "low": "D\u00fc\u015f\u00fck",
+                    "medium": "Orta",
+                    "no_spin": "D\u00f6nd\u00fcrme yok",
+                    "none": "Hi\u00e7biri",
+                    "rinse_hold": "Durulama bekletme"
+                }
+            },
+            "water_temperature": {
+                "name": "Su s\u0131cakl\u0131\u011f\u0131",
+                "state": {
+                    "20": "20",
+                    "30": "30",
+                    "40": "40",
+                    "50": "50",
+                    "60": "60",
+                    "65": "65",
+                    "70": "70",
+                    "75": "75",
+                    "80": "80",
+                    "90": "90",
+                    "95": "95",
+                    "cold": "So\u011fuk",
+                    "cool": "Serin",
+                    "eco_warm": "Eko S\u0131cak",
+                    "extra_hot": "Ekstra S\u0131cak",
+                    "extra_low": "Ekstra D\u00fc\u015f\u00fck",
+                    "high": "Y\u00fcksek",
+                    "hot": "Hot",
+                    "low": "D\u00fc\u015f\u00fck",
+                    "medium": "Orta",
+                    "medium_low": "Orta D\u00fc\u015f\u00fck",
+                    "none": "Hi\u00e7biri",
+                    "semi_hot": "Yar\u0131 S\u0131cak",
+                    "tap_cold": "So\u011fuk",
+                    "warm": "S\u0131cak"
+                }
+            },
+            "zone_booster": {
+                "name": "B\u00f6lge g\u00fc\u00e7lendirici",
+                "state": {
+                    "all": "T\u00fcm\u00fc",
+                    "left": "Sol",
+                    "none": "Hi\u00e7biri",
+                    "right": "Sa\u011f"
+                }
+            }
+        },
+        "sensor": {
+            "air_conditioner_mode": {
+                "name": "Klima modu"
+            },
+            "air_quality": {
+                "name": "Hava kalitesi"
+            },
+            "alarm": {
+                "name": "Alarm",
+                "state": {
+                    "both": "Strobe ve siren",
+                    "off": "Kapal\u0131",
+                    "siren": "Siren",
+                    "strobe": "Fla\u015f\u00f6r"
+                }
+            },
+            "audio_volume": {
+                "name": "Seviye"
+            },
+            "body_mass_index": {
+                "name": "V\u00fccut kitle indeksi"
+            },
+            "body_weight": {
+                "name": "V\u00fccut a\u011f\u0131rl\u0131\u011f\u0131"
+            },
+            "brightness_intensity": {
+                "name": "Parlakl\u0131k yo\u011funlu\u011fu"
+            },
+            "carbon_monoxide_detector": {
+                "name": "Karbon monoksit dedekt\u00f6r\u00fc",
+                "state": {
+                    "clear": "Temiz",
+                    "detected": "Alg\u0131land\u0131",
+                    "tested": "Test edildi"
+                }
+            },
+            "completion_time": {
+                "name": "Tamamlanma s\u00fcresi"
+            },
+            "cooktop_operating_state": {
+                "name": "\u00c7al\u0131\u015fma durumu",
+                "state": {
+                    "finished": "Bitti",
+                    "paused": "Durduruldu",
+                    "ready": "Haz\u0131r",
+                    "run": "\u00c7al\u0131\u015f\u0131yor"
+                }
+            },
+            "cooler_temperature": {
+                "name": "Buzdolab\u0131 s\u0131cakl\u0131\u011f\u0131"
+            },
+            "dishwasher_job_state": {
+                "name": "\u0130\u015f durumu",
+                "state": {
+                    "air_wash": "Hava ile y\u0131kama",
+                    "cooling": "So\u011futuluyor",
+                    "drying": "Kurutuluyor",
+                    "finish": "Bitir",
+                    "pre_drain": "\u00d6n bo\u015faltma",
+                    "pre_wash": "\u00d6n y\u0131kama",
+                    "rinse": "Durulama",
+                    "spin": "Kurutma",
+                    "wash": "Y\u0131kama",
+                    "wrinkle_prevent": "K\u0131r\u0131\u015f\u0131kl\u0131k \u00f6nleme"
+                }
+            },
+            "dishwasher_machine_state": {
+                "name": "Makine durumu",
+                "state": {
+                    "pause": "Durduruldu",
+                    "run": "\u00c7al\u0131\u015f\u0131yor",
+                    "stop": "Durduruldu"
+                }
+            },
+            "diverter_valve_position": {
+                "name": "Vana pozisyonu",
+                "state": {
+                    "room": "Oda",
+                    "tank": "Tank"
+                }
+            },
+            "dryer_job_state": {
+                "name": "\u0130\u015f durumu",
+                "state": {
+                    "ai_drying": "Yapay zeka kurutma",
+                    "continuous_dehumidifying": "S\u00fcrekli nem alma",
+                    "cooling": "So\u011futuluyor",
+                    "dehumidifying": "Nem alma",
+                    "delay_wash": "Gecikmeli y\u0131kama",
+                    "drying": "Kurutuluyor",
+                    "finished": "Bitti",
+                    "freeze_protection": "Donmaya kar\u015f\u0131 koruma",
+                    "internal_care": "Dahili bak\u0131m",
+                    "none": "Hi\u00e7biri",
+                    "refreshing": "Canland\u0131r\u0131c\u0131",
+                    "sanitizing": "Dezenfekte etme",
+                    "thawing_frozen_inside": "Donmu\u015f halde i\u00e7eride \u00e7\u00f6z\u00fclme",
+                    "weight_sensing": "A\u011f\u0131rl\u0131k alg\u0131lama",
+                    "wrinkle_prevent": "K\u0131r\u0131\u015f\u0131kl\u0131k \u00f6nleme"
+                }
+            },
+            "dryer_machine_state": {
+                "name": "Makine durumu",
+                "state": {
+                    "pause": "Durduruldu",
+                    "run": "\u00c7al\u0131\u015f\u0131yor",
+                    "stop": "Durduruldu"
+                }
+            },
+            "dryer_mode": {
+                "name": "Kurutma modu"
+            },
+            "energy_difference": {
+                "name": "Enerji fark\u0131"
+            },
+            "energy_saved": {
+                "name": "Enerji tasarrufu"
+            },
+            "equivalent_carbon_dioxide": {
+                "name": "E\u015fde\u011fer karbondioksit"
+            },
+            "formaldehyde": {
+                "name": "Formaldehit"
+            },
+            "freezer_temperature": {
+                "name": "Dondurucu s\u0131cakl\u0131\u011f\u0131"
+            },
+            "gas_meter": {
+                "name": "Gaz sayac\u0131"
+            },
+            "gas_meter_calorific": {
+                "name": "Gaz sayac\u0131 kalorifik de\u011feri"
+            },
+            "gas_meter_time": {
+                "name": "Gaz sayac\u0131 zaman\u0131"
+            },
+            "heating_mode": {
+                "name": "Br\u00fcl\u00f6r {burner_id} \u0131s\u0131tma modu",
+                "state": {
+                    "boost": "G\u00fc\u00e7l\u00fc",
+                    "defrost": "Buz \u00e7\u00f6zme",
+                    "keep_warm": "S\u0131cak tutun",
+                    "manual": "Manuel",
+                    "melt": "Eritmek",
+                    "off": "Kapal\u0131",
+                    "quick_preheat": "H\u0131zl\u0131 \u00f6n \u0131s\u0131tma",
+                    "simmer": "Kaynatmak"
+                }
+            },
+            "hood_filter_usage": {
+                "name": "Filtre kullan\u0131m\u0131"
+            },
+            "infrared_level": {
+                "name": "K\u0131z\u0131l\u00f6tesi seviye"
+            },
+            "lighting_mode": {
+                "name": "Etkinlik ayd\u0131nlatma modu"
+            },
+            "link_quality": {
+                "name": "Ba\u011flant\u0131 kalitesi"
+            },
+            "manual_level": {
+                "name": "Br\u00fcl\u00f6r {burner_id} seviyesi"
+            },
+            "media_input_source": {
+                "name": "Medya giri\u015f kayna\u011f\u0131",
+                "state": {
+                    "am": "AM",
+                    "analog1": "Analog 1",
+                    "analog2": "Analog 2",
+                    "analog3": "Analog 3",
+                    "aux": "AUX",
+                    "bluetooth": "Bluetooth",
+                    "cd": "CD",
+                    "coaxial": "Koaksiyel",
+                    "digital": "Dijital",
+                    "digitaltv": "Dijital TV",
+                    "fm": "FM",
+                    "hdmi": "HDMI",
+                    "hdmi1": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "hdmi4": "HDMI 4",
+                    "hdmi5": "HDMI5",
+                    "hdmi6": "HDMI6",
+                    "melon": "Kavun",
+                    "network": "A\u011f",
+                    "optical": "Optik",
+                    "phono": "Fono",
+                    "usb": "USB",
+                    "wifi": "Wi-Fi",
+                    "youtube": "YouTube"
+                }
+            },
+            "media_playback_repeat": {
+                "name": "Medya oynatma tekrar\u0131"
+            },
+            "media_playback_shuffle": {
+                "name": "Medya oynatma kar\u0131\u015ft\u0131rma"
+            },
+            "media_playback_status": {
+                "name": "Medya oynatma durumu"
+            },
+            "microfiber_filter_job_state": {
+                "name": "\u0130\u015f durumu",
+                "state": {
+                    "bypassing": "Bypass ediliyor",
+                    "filtering": "Filtreleniyor",
+                    "none": "Hi\u00e7biri",
+                    "sensing": "A\u011f\u0131rl\u0131k alg\u0131lan\u0131yor",
+                    "stopping": "Durduruluyor",
+                    "waiting": "Bekliyor"
+                }
+            },
+            "microfiber_filter_operating_state": {
+                "name": "\u00c7al\u0131\u015fma durumu",
+                "state": {
+                    "paused": "Durduruldu",
+                    "ready": "Haz\u0131r",
+                    "running": "\u00c7al\u0131\u015f\u0131yor"
+                }
+            },
+            "odor_sensor": {
+                "name": "Koku sens\u00f6r\u00fc"
+            },
+            "oven_completion_time_cavity_01": {
+                "name": "\u0130kinci bo\u015flu\u011fun tamamlanma s\u00fcresi"
+            },
+            "oven_job_state": {
+                "name": "\u0130\u015f durumu",
+                "state": {
+                    "cleaning": "Temizleniyor",
+                    "cooking": "Pi\u015fiyor",
+                    "cooling": "So\u011futuluyor",
+                    "defrosting": "Buz \u00e7\u00f6zme",
+                    "draining": "Bo\u015faltma",
+                    "fast_preheat": "H\u0131zl\u0131 \u00f6n \u0131s\u0131tma",
+                    "finished": "Bitti",
+                    "preheat": "\u00d6n \u0131s\u0131tma",
+                    "ready": "Haz\u0131r",
+                    "rinsing": "Durulan\u0131yor",
+                    "scheduled_end": "Zamanlanm\u0131\u015f biti\u015f",
+                    "scheduled_start": "Planlanm\u0131\u015f ba\u015flang\u0131\u00e7",
+                    "searing": "Kavurucu",
+                    "sensing": "Alg\u0131lama",
+                    "stone_heating": "Ta\u015f \u0131s\u0131tma",
+                    "time_hold_preheat": "Zaman tutma \u00f6n \u0131s\u0131tma",
+                    "warming": "Is\u0131nma"
+                }
+            },
+            "oven_job_state_cavity_01": {
+                "name": "\u0130kinci bo\u015fluk i\u015fi durumu",
+                "state": {
+                    "cleaning": "Temizleniyor",
+                    "cooking": "Pi\u015fiyor",
+                    "cooling": "So\u011futuluyor",
+                    "defrosting": "Buz \u00e7\u00f6zme",
+                    "draining": "Bo\u015faltma",
+                    "fast_preheat": "H\u0131zl\u0131 \u00f6n \u0131s\u0131tma",
+                    "finished": "Bitti",
+                    "preheat": "\u00d6n \u0131s\u0131tma",
+                    "ready": "Haz\u0131r",
+                    "rinsing": "Durulan\u0131yor",
+                    "scheduled_end": "Zamanlanm\u0131\u015f biti\u015f",
+                    "scheduled_start": "Planlanm\u0131\u015f ba\u015flang\u0131\u00e7",
+                    "searing": "Kavurucu",
+                    "sensing": "Alg\u0131lama",
+                    "stone_heating": "Ta\u015f \u0131s\u0131tma",
+                    "time_hold_preheat": "Zaman tutma \u00f6n \u0131s\u0131tma",
+                    "warming": "Is\u0131nma"
+                }
+            },
+            "oven_machine_state": {
+                "name": "Makine durumu",
+                "state": {
+                    "paused": "Durduruldu",
+                    "ready": "Haz\u0131r",
+                    "running": "\u00c7al\u0131\u015f\u0131yor"
+                }
+            },
+            "oven_machine_state_cavity_01": {
+                "name": "\u0130kinci bo\u015fluklu makine durumu",
+                "state": {
+                    "paused": "Durduruldu",
+                    "ready": "Haz\u0131r",
+                    "running": "\u00c7al\u0131\u015f\u0131yor"
+                }
+            },
+            "oven_mode": {
+                "name": "F\u0131r\u0131n modu",
+                "state": {
+                    "bake": "Pi\u015fir",
+                    "bottom_heat": "Alttan \u0131s\u0131tma",
+                    "broil": "Izgara",
+                    "convection_bake": "Konveksiyonlu pi\u015firme",
+                    "convection_broil": "Konveksiyonlu \u0131zgara",
+                    "convection_roast": "Konveksiyonlu kavurma",
+                    "conventional": "Geleneksel",
+                    "defrosting": "Buz \u00e7\u00f6zme",
+                    "dehydrate": "Kurutma",
+                    "descale": "Kire\u00e7 \u00e7\u00f6zme",
+                    "grill": "Izgara",
+                    "heating": "Is\u0131t\u0131l\u0131yor",
+                    "microwave": "Mikrodalga",
+                    "microwave_plus_convection": "Mikrodalga art\u0131 konveksiyon",
+                    "microwave_plus_grill": "Mikrodalga + \u0131zgara",
+                    "microwave_plus_hot_blast": "Mikrodalga + s\u0131cak hava \u00fcfleme",
+                    "microwave_plus_hot_blast_2": "Mikrodalga art\u0131 s\u0131cak hava 2",
+                    "others": "Di\u011ferleri",
+                    "proof": "Kan\u0131t",
+                    "rinse": "Durulama",
+                    "slim_middle": "\u0130nce orta",
+                    "slim_strong": "\u0130nce g\u00fc\u00e7l\u00fc",
+                    "slow_cook": "Yava\u015f pi\u015firme",
+                    "steam_bake": "Buharda pi\u015firme",
+                    "steam_bottom_heat_plus_convection": "Buhar alt \u0131s\u0131tma art\u0131 konveksiyon",
+                    "steam_cook": "Buharda pi\u015firme",
+                    "steam_roast": "Buharda k\u0131zartma",
+                    "strong_steam": "G\u00fc\u00e7l\u00fc buhar",
+                    "warming": "Is\u0131n\u0131yor"
+                }
+            },
+            "oven_mode_cavity_01": {
+                "name": "\u0130kinci b\u00f6lmeli f\u0131r\u0131n modu",
+                "state": {
+                    "bake": "Pi\u015fir",
+                    "bottom_heat": "Alttan \u0131s\u0131tma",
+                    "broil": "Izgara",
+                    "convection_bake": "Konveksiyonlu pi\u015firme",
+                    "convection_broil": "Konveksiyonlu \u0131zgara",
+                    "convection_roast": "Konveksiyonlu kavurma",
+                    "conventional": "Geleneksel",
+                    "defrosting": "Buz \u00e7\u00f6zme",
+                    "dehydrate": "Kurutma",
+                    "descale": "Kire\u00e7 \u00e7\u00f6zme",
+                    "grill": "Izgara",
+                    "heating": "Is\u0131t\u0131l\u0131yor",
+                    "microwave": "Mikrodalga",
+                    "microwave_plus_convection": "Mikrodalga art\u0131 konveksiyon",
+                    "microwave_plus_grill": "Mikrodalga + \u0131zgara",
+                    "microwave_plus_hot_blast": "Mikrodalga + s\u0131cak hava \u00fcfleme",
+                    "microwave_plus_hot_blast_2": "Mikrodalga art\u0131 s\u0131cak hava 2",
+                    "others": "Di\u011ferleri",
+                    "proof": "Kan\u0131t",
+                    "rinse": "Durulama",
+                    "slim_middle": "\u0130nce orta",
+                    "slim_strong": "\u0130nce g\u00fc\u00e7l\u00fc",
+                    "slow_cook": "Yava\u015f pi\u015firme",
+                    "steam_bake": "Buharda pi\u015firme",
+                    "steam_bottom_heat_plus_convection": "Buhar alt \u0131s\u0131tma art\u0131 konveksiyon",
+                    "steam_cook": "Buharda pi\u015firme",
+                    "steam_roast": "Buharda k\u0131zartma",
+                    "strong_steam": "G\u00fc\u00e7l\u00fc buhar",
+                    "warming": "Is\u0131n\u0131yor"
+                }
+            },
+            "oven_setpoint": {
+                "name": "Ayar Noktas\u0131"
+            },
+            "oven_setpoint_cavity_01": {
+                "name": "\u0130kinci bo\u015fluk ayar noktas\u0131"
+            },
+            "oven_temperature_cavity_01": {
+                "name": "\u0130kinci bo\u015fluk s\u0131cakl\u0131\u011f\u0131"
+            },
+            "pm10_health_concern": {
+                "name": "PM10 sa\u011fl\u0131k endi\u015fesi",
+                "state": {
+                    "good": "\u0130yi",
+                    "hazardous": "Tehlikeli",
+                    "moderate": "Il\u0131man",
+                    "slightly_unhealthy": "Biraz sa\u011fl\u0131ks\u0131z",
+                    "unhealthy": "Sa\u011fl\u0131ks\u0131z",
+                    "very_unhealthy": "\u00c7ok sa\u011fl\u0131ks\u0131z"
+                }
+            },
+            "pm1_health_concern": {
+                "name": "PM1 sa\u011fl\u0131k endi\u015fesi",
+                "state": {
+                    "good": "\u0130yi",
+                    "hazardous": "Tehlikeli",
+                    "moderate": "Il\u0131man",
+                    "slightly_unhealthy": "Biraz sa\u011fl\u0131ks\u0131z",
+                    "unhealthy": "Sa\u011fl\u0131ks\u0131z",
+                    "very_unhealthy": "\u00c7ok sa\u011fl\u0131ks\u0131z"
+                }
+            },
+            "pm25_health_concern": {
+                "name": "PM2.5 sa\u011fl\u0131k endi\u015fesi",
+                "state": {
+                    "good": "\u0130yi",
+                    "hazardous": "Tehlikeli",
+                    "moderate": "Il\u0131man",
+                    "slightly_unhealthy": "Biraz sa\u011fl\u0131ks\u0131z",
+                    "unhealthy": "Sa\u011fl\u0131ks\u0131z",
+                    "very_unhealthy": "\u00c7ok sa\u011fl\u0131ks\u0131z"
+                }
+            },
+            "power_energy": {
+                "name": "G\u00fc\u00e7 enerjisi"
+            },
+            "power_source": {
+                "name": "G\u00fc\u00e7 kayna\u011f\u0131"
+            },
+            "refrigeration_setpoint": {
+                "name": "Ayar Noktas\u0131"
+            },
+            "robot_cleaner_cleaning_mode": {
+                "name": "Temizleme modu",
+                "state": {
+                    "auto": "Otomatik",
+                    "manual": "Manuel",
+                    "map": "Harita",
+                    "part": "K\u0131smi",
+                    "repeat": "Tekrarla",
+                    "stop": "Durdur"
+                }
+            },
+            "robot_cleaner_movement": {
+                "name": "Hareket",
+                "state": {
+                    "after": "Sonra",
+                    "alarm": "Alarm",
+                    "charging": "\u015earj oluyor",
+                    "cleaning": "Temizleniyor",
+                    "homing": "Eve d\u00f6n\u00fc\u015f",
+                    "idle": "Bo\u015fta",
+                    "off": "Kapal\u0131",
+                    "pause": "Durduruldu",
+                    "point": "Nokta",
+                    "reserve": "Rezerv",
+                    "washing_mop": "Y\u0131kama paspas\u0131"
+                }
+            },
+            "robot_cleaner_turbo_mode": {
+                "name": "Turbo modu",
+                "state": {
+                    "extra_silence": "Ekstra sessiz",
+                    "off": "Kapal\u0131",
+                    "on": "A\u00e7\u0131k",
+                    "silence": "Sessiz"
+                }
+            },
+            "smoke_detector": {
+                "name": "Duman dedekt\u00f6r\u00fc",
+                "state": {
+                    "clear": "Temiz",
+                    "detected": "Alg\u0131land\u0131",
+                    "tested": "Test edildi"
+                }
+            },
+            "stick_cleaner_dust_bag_usage": {
+                "name": "Toz torbas\u0131 d\u00f6ng\u00fcleri",
+                "unit_of_measurement": "d\u00f6ng\u00fcler"
+            },
+            "stick_cleaner_dustbin_last_emptied": {
+                "name": "Son bo\u015falt\u0131lan"
+            },
+            "stick_cleaner_operating_state": {
+                "state": {
+                    "emptying_dustbin": "\u00c7\u00f6p kovas\u0131n\u0131n bo\u015falt\u0131lmas\u0131",
+                    "ready": "Haz\u0131r",
+                    "using_vacuum": "Vakum kullan\u0131m\u0131",
+                    "uv_cleaning": "UV temizleniyor",
+                    "uv_paused": "UV duraklat\u0131ld\u0131"
+                }
+            },
+            "thermostat_cooling_setpoint": {
+                "name": "So\u011futma ayar noktas\u0131"
+            },
+            "thermostat_fan_mode": {
+                "name": "Fan modu"
+            },
+            "thermostat_heating_setpoint": {
+                "name": "Is\u0131tma ayar noktas\u0131"
+            },
+            "thermostat_mode": {
+                "name": "Mod"
+            },
+            "thermostat_operating_state": {
+                "name": "\u00c7al\u0131\u015fma durumu"
+            },
+            "thermostat_setpoint": {
+                "name": "Ayar Noktas\u0131"
+            },
+            "tv_channel": {
+                "name": "TV kanal\u0131"
+            },
+            "tv_channel_name": {
+                "name": "TV kanal\u0131 ad\u0131"
+            },
+            "uv_index": {
+                "name": "UV endeksi"
+            },
+            "washer_job_state": {
+                "name": "\u0130\u015f durumu",
+                "state": {
+                    "ai_rinse": "AI durulama",
+                    "ai_spin": "Yapay zeka kurutma",
+                    "ai_wash": "Yapay zeka y\u0131kama",
+                    "air_wash": "Hava ile y\u0131kama",
+                    "cooling": "So\u011futuluyor",
+                    "delay_wash": "Gecikmeli y\u0131kama",
+                    "drying": "Kurutuluyor",
+                    "finish": "Bitir",
+                    "freeze_protection": "Donmaya kar\u015f\u0131 koruma",
+                    "none": "Hi\u00e7biri",
+                    "pre_wash": "\u00d6n y\u0131kama",
+                    "rinse": "Durulama",
+                    "spin": "Kurutma",
+                    "wash": "Y\u0131kama",
+                    "weight_sensing": "A\u011f\u0131rl\u0131k alg\u0131lama",
+                    "wrinkle_prevent": "K\u0131r\u0131\u015f\u0131kl\u0131k \u00f6nleme"
+                }
+            },
+            "washer_machine_state": {
+                "name": "Makine durumu",
+                "state": {
+                    "pause": "Durduruldu",
+                    "run": "\u00c7al\u0131\u015f\u0131yor",
+                    "stop": "Durduruldu"
+                }
+            },
+            "washer_mode": {
+                "name": "Y\u0131kama modu"
+            },
+            "washer_sub_completion_time": {
+                "name": "\u00dcst y\u0131kay\u0131c\u0131 tamamlanma s\u00fcresi"
+            },
+            "washer_sub_job_state": {
+                "name": "\u00dcst y\u0131kay\u0131c\u0131 i\u015f durumu",
+                "state": {
+                    "ai_rinse": "AI durulama",
+                    "ai_spin": "Yapay zeka kurutma",
+                    "ai_wash": "Yapay zeka y\u0131kama",
+                    "air_wash": "Hava ile y\u0131kama",
+                    "cooling": "So\u011futuluyor",
+                    "delay_wash": "Gecikmeli y\u0131kama",
+                    "drying": "Kurutuluyor",
+                    "finish": "Bitir",
+                    "freeze_protection": "Donmaya kar\u015f\u0131 koruma",
+                    "none": "Hi\u00e7biri",
+                    "pre_wash": "\u00d6n y\u0131kama",
+                    "rinse": "Durulama",
+                    "spin": "Kurutma",
+                    "wash": "Y\u0131kama",
+                    "weight_sensing": "A\u011f\u0131rl\u0131k alg\u0131lama",
+                    "wrinkle_prevent": "K\u0131r\u0131\u015f\u0131kl\u0131k \u00f6nleme"
+                }
+            },
+            "washer_sub_machine_state": {
+                "name": "\u00dcst y\u0131kay\u0131c\u0131 makine durumu",
+                "state": {
+                    "pause": "Durduruldu",
+                    "run": "\u00c7al\u0131\u015f\u0131yor",
+                    "stop": "Durduruldu"
+                }
+            },
+            "water_consumption": {
+                "name": "Su t\u00fcketimi"
+            },
+            "water_filter_usage": {
+                "name": "Su filtresi kullan\u0131m\u0131"
+            },
+            "x_coordinate": {
+                "name": "X koordinat\u0131"
+            },
+            "y_coordinate": {
+                "name": "Y koordinat\u0131"
+            },
+            "z_coordinate": {
+                "name": "Z koordinat\u0131"
+            }
+        },
+        "switch": {
+            "add_rinse": {
+                "name": "Durulama ekleyin"
+            },
+            "auto_cycle_link": {
+                "name": "Otomatik D\u00f6ng\u00fc Ba\u011flant\u0131s\u0131"
+            },
+            "bubble_soak": {
+                "name": "Kabarc\u0131k Islatma"
+            },
+            "bypass_mode": {
+                "name": "Bypass modu"
+            },
+            "display_lighting": {
+                "name": "Ekran ayd\u0131nlatmas\u0131"
+            },
+            "do_not_disturb": {
+                "name": "Rahats\u0131z etmeyin"
+            },
+            "dry_plus": {
+                "name": "Kuru art\u0131"
+            },
+            "empty_dustbin": {
+                "name": "Bo\u015f \u00e7\u00f6p kutusu"
+            },
+            "heated_dry": {
+                "name": "Is\u0131tmal\u0131 kuru"
+            },
+            "high_temp_wash": {
+                "name": "Y\u00fcksek s\u0131cakl\u0131kta y\u0131kama"
+            },
+            "hot_air_dry": {
+                "name": "S\u0131cak hava kurutma"
+            },
+            "ice_maker": {
+                "name": "K\u00fcp buz"
+            },
+            "ice_maker_2": {
+                "name": "Buzlu Is\u0131r\u0131klar"
+            },
+            "keep_fresh_mode": {
+                "name": "Taze modunu koru"
+            },
+            "multi_tab": {
+                "name": "\u00c7oklu sekme"
+            },
+            "power_cool": {
+                "name": "G\u00fc\u00e7l\u00fc serinlik"
+            },
+            "power_freeze": {
+                "name": "G\u00fc\u00e7 dondurma"
+            },
+            "purify": {
+                "name": "Ar\u0131nd\u0131r\u0131l\u0131yor"
+            },
+            "rinse_plus": {
+                "name": "Durulama art\u0131"
+            },
+            "sabbath_mode": {
+                "name": "\u015eabat modu"
+            },
+            "sanitize": {
+                "name": "Dezenfekte et"
+            },
+            "sanitizing_wash": {
+                "name": "Dezenfekte edici y\u0131kama"
+            },
+            "sound_detection": {
+                "name": "Ses alg\u0131lama"
+            },
+            "sound_effect": {
+                "name": "Ses efekti"
+            },
+            "speed_booster": {
+                "name": "H\u0131zland\u0131r\u0131c\u0131"
+            },
+            "steam_soak": {
+                "name": "Buhar banyosu"
+            },
+            "storm_wash": {
+                "name": "F\u0131rt\u0131nan\u0131n etkisi"
+            },
+            "wrinkle_prevent": {
+                "name": "K\u0131r\u0131\u015f\u0131kl\u0131k \u00f6nleyici"
+            }
+        },
+        "time": {
+            "do_not_disturb_end_time": {
+                "name": "Rahats\u0131z etmeyin biti\u015f zaman\u0131"
+            },
+            "do_not_disturb_start_time": {
+                "name": "Rahats\u0131z etmeyin ba\u015flang\u0131\u00e7 zaman\u0131"
+            }
+        },
+        "vacuum": {
+            "vacuum": {
+                "state_attributes": {
+                    "fan_speed": {
+                        "state": {
+                            "maximum": "Maksimum",
+                            "normal": "Normal",
+                            "quiet": "Sessiz",
+                            "smart": "Ak\u0131ll\u0131"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "exceptions": {
+        "oauth2_implementation_unavailable": {
+            "message": "OAuth2 uygulamas\u0131 kullan\u0131lam\u0131yor, yeniden denenecek"
+        },
+        "remote_control_status": {
+            "message": "Yaln\u0131zca uzaktan kumanda etkinle\u015ftirildi\u011finde de\u011fi\u015ftirilebilir"
+        }
+    },
+    "issues": {
+        "deprecated_dhw": {
+            "description": "{entity_name} (` {entity_id} `) sens\u00f6r\u00fc, bir su \u0131s\u0131t\u0131c\u0131s\u0131 varl\u0131\u011f\u0131yla de\u011fi\u015ftirildi\u011fi i\u00e7in kullan\u0131m d\u0131\u015f\u0131 b\u0131rak\u0131ld\u0131. \n \n L\u00fctfen panolar\u0131n\u0131z\u0131 ve \u015fablonlar\u0131n\u0131z\u0131 yeni su \u0131s\u0131t\u0131c\u0131s\u0131 varl\u0131\u011f\u0131n\u0131 kullanacak \u015fekilde g\u00fcncelleyin ve bu sorunu gidermek i\u00e7in sens\u00f6r\u00fc devre d\u0131\u015f\u0131 b\u0131rak\u0131n.",
+            "title": "Su \u0131s\u0131t\u0131c\u0131 sens\u00f6rleri kullan\u0131m d\u0131\u015f\u0131 b\u0131rak\u0131ld\u0131"
+        },
+        "deprecated_dhw_scripts": {
+            "description": "{entity_name} (` {entity_id} `) sens\u00f6r\u00fc, bir su \u0131s\u0131t\u0131c\u0131s\u0131 varl\u0131\u011f\u0131yla de\u011fi\u015ftirildi\u011fi i\u00e7in kullan\u0131m d\u0131\u015f\u0131 b\u0131rak\u0131ld\u0131. \n \n Sens\u00f6r a\u015fa\u011f\u0131daki otomasyonlarda veya betiklerde kullan\u0131ld\u0131: \n {items} \n \n L\u00fctfen bu sorunu gidermek i\u00e7in yukar\u0131daki otomasyonlar\u0131 veya betikleri yeni su \u0131s\u0131t\u0131c\u0131s\u0131 varl\u0131\u011f\u0131n\u0131 kullanacak \u015fekilde g\u00fcncelleyin ve sens\u00f6r\u00fc devre d\u0131\u015f\u0131 b\u0131rak\u0131n.",
+            "title": "Su \u0131s\u0131t\u0131c\u0131 sens\u00f6rleri kullan\u0131m d\u0131\u015f\u0131 b\u0131rak\u0131ld\u0131"
+        },
+        "deprecated_media_player": {
+            "description": "Sens\u00f6r {entity_name} (`{entity_id}`)` art\u0131k kullan\u0131lm\u0131yor \u00e7\u00fcnk\u00fc yerini bir medya oynat\u0131c\u0131 varl\u0131\u011f\u0131 ald\u0131. \n panolar\u0131n\u0131z\u0131 ve \u015fablonlar\u0131n\u0131z\u0131 yeni medya oynat\u0131c\u0131 varl\u0131\u011f\u0131n\u0131 kullanacak \u015fekilde g\u00fcncelleyin \n bu sorunu d\u00fczeltmek i\u00e7in sens\u00f6r\u00fc devre d\u0131\u015f\u0131 b\u0131rak\u0131n.",
+            "title": "Medya oynat\u0131c\u0131 sens\u00f6rleri kullan\u0131mdan kald\u0131r\u0131ld\u0131."
+        },
+        "deprecated_media_player_scripts": {
+            "description": "Sens\u00f6r {entity_name} (`{entity_id}`) bir medya oynat\u0131c\u0131 varl\u0131\u011f\u0131yla de\u011fi\u015ftirildi\u011fi i\u00e7in kullan\u0131mdan kald\u0131r\u0131lm\u0131\u015ft\u0131r. \n \n Sens\u00f6r a\u015fa\u011f\u0131daki otomasyonlarda veya betiklerde kullan\u0131lm\u0131\u015ft\u0131r:\n{items}\n\nL\u00fctfen bu sorunu d\u00fczeltmek i\u00e7in yukar\u0131daki otomasyonlar\u0131 veya betikleri yeni medya oynat\u0131c\u0131s\u0131 varl\u0131\u011f\u0131n\u0131 kullanacak \u015fekilde g\u00fcncelleyin ve sens\u00f6r\u00fc devre d\u0131\u015f\u0131 b\u0131rak\u0131n.",
+            "title": "Baz\u0131 otomasyonlarda veya betiklerde kullan\u0131m d\u0131\u015f\u0131 b\u0131rak\u0131lm\u0131\u015f sens\u00f6r alg\u0131land\u0131"
+        },
+        "deprecated_switch_appliance": {
+            "description": "Anahtar `{entity_id}` eylemleri i\u015fe yaramad\u0131\u011f\u0131 i\u00e7in kullan\u0131mdan kald\u0131r\u0131ld\u0131, bu nedenle bunun yerine ikili bir sens\u00f6r kullan\u0131ld\u0131. \n \n L\u00fctfen panolar\u0131n\u0131z\u0131 ve \u015fablonlar\u0131n\u0131z\u0131 buna g\u00f6re g\u00fcncelleyin ve bu sorunu gidermek i\u00e7in varl\u0131\u011f\u0131 devre d\u0131\u015f\u0131 b\u0131rak\u0131n.",
+            "title": "Cihaz anahtar\u0131 kullan\u0131m d\u0131\u015f\u0131 b\u0131rak\u0131ld\u0131"
+        },
+        "deprecated_switch_appliance_scripts": {
+            "description": "Anahtar `{entity_id}` eylemleri i\u015fe yaramad\u0131\u011f\u0131 i\u00e7in kullan\u0131mdan kald\u0131r\u0131ld\u0131, bu nedenle bunun yerine ikili bir sens\u00f6r kullan\u0131ld\u0131. \n \n Anahtar a\u015fa\u011f\u0131daki otomasyonlarda veya betiklerde kullan\u0131ld\u0131:\n{items}\n\nL\u00fctfen yukar\u0131daki otomasyonlarda veya betiklerde yeni ikili sens\u00f6r\u00fc kullan\u0131n ve bu sorunu d\u00fczeltmek i\u00e7in anahtar\u0131 devre d\u0131\u015f\u0131 b\u0131rak\u0131n.",
+            "title": "Cihaz anahtar\u0131 kullan\u0131m d\u0131\u015f\u0131 b\u0131rak\u0131ld\u0131"
+        },
+        "deprecated_switch_dhw": {
+            "description": "` {entity_id} ` anahtar\u0131 kullan\u0131mdan kald\u0131r\u0131ld\u0131 ve yerine bir su \u0131s\u0131t\u0131c\u0131s\u0131 varl\u0131\u011f\u0131 eklendi. \n \n L\u00fctfen panolar\u0131n\u0131z\u0131 ve \u015fablonlar\u0131n\u0131z\u0131 buna g\u00f6re g\u00fcncelleyin ve bu sorunu d\u00fczeltmek i\u00e7in anahtar\u0131 devre d\u0131\u015f\u0131 b\u0131rak\u0131n.",
+            "title": "Is\u0131 pompas\u0131 anahtar\u0131 kullan\u0131m d\u0131\u015f\u0131 b\u0131rak\u0131ld\u0131"
+        },
+        "deprecated_switch_dhw_scripts": {
+            "description": "` {entity_id} ` anahtar\u0131 kullan\u0131mdan kald\u0131r\u0131ld\u0131 ve yerine bir su \u0131s\u0131t\u0131c\u0131s\u0131 varl\u0131\u011f\u0131 eklendi. \n \n Anahtar a\u015fa\u011f\u0131daki otomasyonlarda veya betiklerde kullan\u0131ld\u0131: \n {items} \n \n L\u00fctfen yukar\u0131daki otomasyonlarda veya betiklerde yeni su \u0131s\u0131t\u0131c\u0131s\u0131 varl\u0131\u011f\u0131n\u0131 kullan\u0131n ve bu sorunu d\u00fczeltmek i\u00e7in anahtar\u0131 devre d\u0131\u015f\u0131 b\u0131rak\u0131n.",
+            "title": "Is\u0131 pompas\u0131 anahtar\u0131 kullan\u0131m d\u0131\u015f\u0131 b\u0131rak\u0131ld\u0131"
+        },
+        "deprecated_switch_media_player": {
+            "description": "Anahtar `{entity_id}` \n media player \n ` \u00f6zelli\u011fi kullan\u0131mdan kald\u0131r\u0131lm\u0131\u015ft\u0131r ve yerine bir medya oynat\u0131c\u0131 \u00f6zelli\u011fi eklenmi\u015ftir. L\u00fctfen panolar\u0131n\u0131z\u0131 ve \u015fablonlar\u0131n\u0131z\u0131 buna g\u00f6re g\u00fcncelleyin ve bu sorunu d\u00fczeltmek i\u00e7in anahtar\u0131 devre d\u0131\u015f\u0131 b\u0131rak\u0131n.",
+            "title": "Cihaz anahtar\u0131 kullan\u0131m d\u0131\u015f\u0131 b\u0131rak\u0131ld\u0131"
+        },
+        "deprecated_switch_media_player_scripts": {
+            "description": "Anahtar `{entity_id}` kullan\u0131mdan kald\u0131r\u0131ld\u0131 ve yerine bir medya oynat\u0131c\u0131s\u0131 eklendi. \n \n Anahtar a\u015fa\u011f\u0131daki otomasyonlarda veya betiklerde kullan\u0131ld\u0131:\n{items}\n\nL\u00fctfen yukar\u0131daki otomasyonlarda veya betiklerde yeni medya oynat\u0131c\u0131s\u0131 varl\u0131\u011f\u0131n\u0131 kullan\u0131n ve bu sorunu d\u00fczeltmek i\u00e7in anahtar\u0131 devre d\u0131\u015f\u0131 b\u0131rak\u0131n.",
+            "title": "Cihaz anahtar\u0131 kullan\u0131m d\u0131\u015f\u0131 b\u0131rak\u0131ld\u0131"
+        }
+    }
+}

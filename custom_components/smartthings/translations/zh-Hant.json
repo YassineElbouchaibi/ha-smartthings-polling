@@ -1,0 +1,1169 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "\u5e33\u865f\u5df2\u7d93\u8a2d\u5b9a\u5b8c\u6210",
+            "authorize_url_timeout": "\u7522\u751f\u8a8d\u8b49\u7db2\u5740\u6642\u903e\u6642\u3002",
+            "cloud_not_enabled": "\u8acb\u78ba\u8a8d\u65bc configuration.yaml \u4e2d\u958b\u555f ` {default_config} ` \u4ee5\u57f7\u884c Home Assistant\u3002",
+            "missing_configuration": "\u5143\u4ef6\u5c1a\u672a\u8a2d\u5b9a\uff0c\u8acb\u53c3\u95b1\u6587\u4ef6\u8aaa\u660e\u3002",
+            "missing_scopes": "\u8a8d\u8b49\u5931\u6557\u3002\u8acb\u78ba\u5b9a\u6388\u4e88\u6240\u6709\u5fc5\u8981\u7684\u6b0a\u9650\u3002",
+            "no_url_available": "\u6c92\u6709\u53ef\u7528\u7684\u7db2\u5740\u3002\u95dc\u65bc\u6b64\u932f\u8aa4\u66f4\u8a73\u7d30\u8a0a\u606f\uff0c[\u9ede\u9078\u5354\u52a9\u7ae0\u7bc0]({docs_url})",
+            "oauth_error": "\u6536\u5230\u7121\u6548\u7684\u6b0a\u6756\u8cc7\u6599\u3002",
+            "oauth_failed": "\u53d6\u5f97\u5b58\u53d6\u6b0a\u6756\u6642\u51fa\u73fe\u932f\u8aa4\u3002",
+            "oauth_implementation_unavailable": "\u76ee\u524d\u6c92\u6709\u53ef\u7528\u7684 OAuth2 \u5be6\u4f5c\u3002",
+            "oauth_timeout": "\u89e3\u6790 OAuth \u6b0a\u6756\u6642\u903e\u6642\u3002",
+            "oauth_unauthorized": "\u53d6\u5f97\u5b58\u53d6\u6b0a\u6756\u6642 OAuth \u6388\u6b0a\u932f\u8aa4\u3002",
+            "reauth_account_mismatch": "\u5df2\u8a8d\u8b49\u7684\u5e33\u865f\u8207\u9700\u8981\u91cd\u65b0\u8a8d\u8b49\u7684\u5e33\u865f\u4e0d\u7b26\u5408\u3002\u8acb\u4f7f\u7528\u6b63\u78ba\u7684\u5e33\u865f\u767b\u5165\u4e26\u9078\u64c7\u6b63\u78ba\u7684\u4f4d\u7f6e\u3002",
+            "reauth_location_mismatch": "\u5df2\u8a8d\u8b49\u7684\u4f4d\u7f6e\u8207\u9700\u8981\u91cd\u65b0\u8a8d\u8b49\u7684\u4f4d\u7f6e\u4e0d\u7b26\u5408\u3002\u8acb\u4f7f\u7528\u6b63\u78ba\u7684\u5e33\u865f\u767b\u5165\u4e26\u9078\u64c7\u6b63\u78ba\u4f4d\u7f6e\u3002",
+            "reauth_successful": "\u91cd\u65b0\u8a8d\u8b49\u6210\u529f"
+        },
+        "error": {
+            "already_configured": "\u5e33\u865f\u5df2\u7d93\u8a2d\u5b9a\u5b8c\u6210"
+        },
+        "initiate_flow": {
+            "user": "\u65b0\u589e\u5e33\u865f"
+        },
+        "step": {
+            "oauth_discovery": {
+                "description": "Home Assistant \u65bc\u7db2\u8def\u4e0a\u767c\u73fe SmartThings \u88dd\u7f6e\u3002\u8acb\u6309\u4e0b**\u50b3\u9001**\u4ee5\u7e7c\u7e8c\u8a2d\u5b9a SmartThings\u3002"
+            },
+            "pick_implementation": {
+                "data": {
+                    "implementation": "\u61c9\u7528\u6191\u8b49"
+                },
+                "data_description": {
+                    "implementation": "\u7528\u65bc\u8eab\u4efd\u9a57\u8b49\u7684\u6191\u8b49\u3002"
+                },
+                "title": "\u9078\u64c7\u9a57\u8b49\u6a21\u5f0f"
+            },
+            "reauth_confirm": {
+                "description": "SmartThings \u6574\u5408\u9700\u8981\u91cd\u65b0\u8a8d\u8b49\u60a8\u7684\u5e33\u865f",
+                "title": "{name} \u8a8d\u8b49\u5df2\u904e\u671f"
+            }
+        }
+    },
+    "entity": {
+        "binary_sensor": {
+            "acceleration": {
+                "name": "\u52a0\u901f"
+            },
+            "child_lock": {
+                "name": "\u5152\u7ae5\u9396"
+            },
+            "cooktop_operating_state": {
+                "name": "\u64cd\u4f5c\u72c0\u614b"
+            },
+            "cool_select_plus_door": {
+                "name": "CoolSelect+ door"
+            },
+            "cooler_door": {
+                "name": "\u51b0\u7bb1\u9580"
+            },
+            "door": {
+                "name": "\u9580"
+            },
+            "dryer_wrinkle_prevent_active": {
+                "name": "\u6297\u76ba\u555f\u7528"
+            },
+            "filter_status": {
+                "name": "\u6ffe\u82af\u72c0\u614b"
+            },
+            "freezer_door": {
+                "name": "\u51b7\u51cd\u5ba4\u9580"
+            },
+            "keep_fresh_mode_active": {
+                "name": "\u4fdd\u9bae\u6a21\u5f0f\u5df2\u555f\u52d5"
+            },
+            "microfiber_filter_blockage": {
+                "name": "\u904e\u6ffe\u5668\u5835\u585e"
+            },
+            "oven_cavity_status": {
+                "name": "\u7b2c\u4e8c\u8154\u9ad4\u72c0\u614b"
+            },
+            "remote_control": {
+                "name": "\u9060\u7aef\u63a7\u5236"
+            },
+            "robot_cleaner_dust_bag": {
+                "name": "\u96c6\u5875\u888b\u5df2\u6eff"
+            },
+            "stick_cleaner_dust_bag": {
+                "name": "\u96c6\u5875\u888b\u5df2\u6eff"
+            },
+            "stick_cleaner_status": {
+                "name": "\u57fa\u5730\u53f0\u4e2d\u7684\u6e05\u6f54\u68d2"
+            },
+            "sub_remote_control": {
+                "name": "\u4e0a\u5c64\u6d17\u8863\u6a5f\u9060\u7aef\u63a7\u5236"
+            },
+            "valve": {
+                "name": "\u95a5\u9580"
+            }
+        },
+        "button": {
+            "cancel": {
+                "name": "\u53d6\u6d88"
+            },
+            "cancel_and_drain": {
+                "name": "\u53d6\u6d88\u4e26\u6e05\u7a7a"
+            },
+            "pause": {
+                "name": "\u66ab\u505c"
+            },
+            "reset_hepa_filter": {
+                "name": "\u91cd\u7f6e HEPA \u6ffe\u7db2"
+            },
+            "reset_hood_filter": {
+                "name": "\u91cd\u7f6e\u6ffe\u7db2"
+            },
+            "reset_water_filter": {
+                "name": "\u91cd\u7f6e\u6c34\u6ffe\u7db2"
+            },
+            "resume": {
+                "name": "\u7e7c\u7e8c"
+            },
+            "start": {
+                "name": "\u958b\u59cb"
+            },
+            "stop": {
+                "name": "\u505c\u6b62"
+            }
+        },
+        "climate": {
+            "air_conditioner": {
+                "state_attributes": {
+                    "fan_mode": {
+                        "state": {
+                            "turbo": "\u5168\u901f"
+                        }
+                    },
+                    "preset_mode": {
+                        "state": {
+                            "long_wind": "\u9577\u98a8",
+                            "motion_direct": "\u52d5\u4f5c\u76f4\u63a5",
+                            "motion_indirect": "\u52d5\u4f5c\u9593\u63a5",
+                            "quiet": "\u975c\u97f3",
+                            "smart": "\u667a\u80fd\u7701\u96fb",
+                            "wind_free": "WindFree",
+                            "wind_free_sleep": "WindFree \u7761\u7720"
+                        }
+                    }
+                }
+            }
+        },
+        "event": {
+            "button": {
+                "state": {
+                    "double": "\u96d9\u6309",
+                    "down": "\u5411\u4e0b",
+                    "down_2x": "\u5411\u4e0b 2 \u6b21",
+                    "down_3x": "\u5411\u4e0b 3 \u6b21",
+                    "down_4x": "\u5411\u4e0b 4 \u6b21",
+                    "down_5x": "\u5411\u4e0b 5 \u6b21",
+                    "down_6x": "\u5411\u4e0b 6 \u6b21",
+                    "down_hold": "\u5411\u4e0b\u6309\u4f4f",
+                    "held": "\u63e1\u4f4f",
+                    "pushed": "\u63a8\u52d5",
+                    "pushed_2x": "\u63a8\u52d5 2 \u6b21",
+                    "pushed_3x": "\u63a8\u52d5 3 \u6b21",
+                    "pushed_4x": "\u63a8\u52d5 4 \u6b21",
+                    "pushed_5x": "\u63a8\u52d5 5 \u6b21",
+                    "pushed_6x": "\u63a8\u52d5 6 \u6b21",
+                    "swipe_down": "\u5411\u4e0b\u6ed1",
+                    "swipe_left": "\u5411\u5de6\u6ed1",
+                    "swipe_right": "\u5411\u53f3\u6ed1",
+                    "swipe_up": "\u5411\u4e0a\u6ed1",
+                    "up": "\u5411\u4e0a",
+                    "up_2x": "\u5411\u4e0a 2 \u6b21",
+                    "up_3x": "\u5411\u4e0a 3 \u6b21",
+                    "up_4x": "\u5411\u4e0a 4 \u6b21",
+                    "up_5x": "\u5411\u4e0a 5 \u6b21",
+                    "up_6x": "\u5411\u4e0a 6 \u6b21",
+                    "up_hold": "\u5411\u4e0a\u6309\u4f4f"
+                }
+            }
+        },
+        "fan": {
+            "hood": {
+                "state_attributes": {
+                    "preset_mode": {
+                        "state": {
+                            "smart": "\u667a\u80fd"
+                        }
+                    }
+                }
+            }
+        },
+        "light": {
+            "light": {
+                "name": "\u71c8\u5149"
+            }
+        },
+        "media_player": {
+            "media_player": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "am": "AM",
+                            "analog1": "\u985e\u6bd4 1",
+                            "analog2": "\u985e\u6bd4 2",
+                            "analog3": "\u985e\u6bd4 3",
+                            "aux": "AUX",
+                            "bluetooth": "\u85cd\u7259",
+                            "cd": "CD",
+                            "coaxial": "\u540c\u8ef8",
+                            "digital": "\u6578\u4f4d",
+                            "digital_input": "\u6578\u4f4d\u8f38\u5165",
+                            "digital_tv": "\u6578\u4f4d\u96fb\u8996",
+                            "fm": "FM",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "hdmi4": "HDMI 4",
+                            "hdmi5": "HDMI 5",
+                            "hdmi6": "HDMI 6",
+                            "melon": "Melon",
+                            "network": "\u7db2\u8def",
+                            "optical": "\u5149\u7e96",
+                            "phono": "\u64f4\u5927\u6a5f",
+                            "usb": "USB",
+                            "wifi": "Wi-Fi",
+                            "youtube": "YouTube"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "cool_select_plus_temperature": {
+                "name": "CoolSelect+ \u6eab\u5ea6"
+            },
+            "cooler_temperature": {
+                "name": "\u51b0\u7bb1\u6eab\u5ea6"
+            },
+            "freezer_temperature": {
+                "name": "\u51b7\u51cd\u5ba4\u6eab\u5ea6"
+            },
+            "hood_fan_speed": {
+                "name": "\u98a8\u6247\u8f49\u901f"
+            },
+            "target_temperature": {
+                "name": "\u8a2d\u5b9a\u6eab\u5ea6"
+            },
+            "washer_rinse_cycles": {
+                "name": "\u6e05\u6d17\u6b21\u6578",
+                "unit_of_measurement": "\u6b21\u6578"
+            }
+        },
+        "select": {
+            "detergent_amount": {
+                "name": "\u6d17\u6ecc\u5291\u5206\u914d\u91cf",
+                "state": {
+                    "custom": "\u81ea\u8a02",
+                    "extra": "\u8d85\u5f37",
+                    "less": "\u66f4\u5c11",
+                    "none": "\u95dc\u9589",
+                    "standard": "\u6a19\u6e96"
+                }
+            },
+            "dust_filter_alarm": {
+                "name": "\u96c6\u5875\u6ffe\u7db2\u8b66\u5831\u81e8\u754c\u503c",
+                "unit_of_measurement": "\u5c0f\u6642"
+            },
+            "flexible_detergent_amount": {
+                "name": "\u5f48\u6027\u9694\u9593\u5206\u914d\u91cf",
+                "state": {
+                    "custom": "\u81ea\u8a02",
+                    "extra": "\u8d85\u5f37",
+                    "less": "\u66f4\u5c11",
+                    "none": "\u95dc\u9589",
+                    "standard": "\u6a19\u6e96"
+                }
+            },
+            "lamp": {
+                "name": "\u71c8",
+                "state": {
+                    "extra_high": "\u6975\u9ad8",
+                    "high": "\u9ad8",
+                    "low": "\u4f4e",
+                    "mid": "\u4e2d",
+                    "off": "\u95dc\u9589",
+                    "on": "\u958b\u555f"
+                }
+            },
+            "operating_state": {
+                "state": {
+                    "pause": "\u5df2\u66ab\u505c",
+                    "run": "\u57f7\u884c\u4e2d",
+                    "stop": "\u5df2\u505c\u6b62"
+                }
+            },
+            "robot_cleaner_cleaning_type": {
+                "name": "\u6e05\u6383\u985e\u578b",
+                "state": {
+                    "mop": "\u62d6\u5730",
+                    "mop_after_vacuum": "\u65bc\u6e05\u6383\u5f8c\u62d6\u5730",
+                    "vacuum": "\u6e05\u6383",
+                    "vacuum_and_mop_together": "\u540c\u6642\u6e05\u6383\u8207\u62d6\u5730"
+                }
+            },
+            "robot_cleaner_driving_mode": {
+                "name": "\u79fb\u52d5\u6a21\u5f0f",
+                "state": {
+                    "area_then_walls": "\u5340\u57df\u7136\u5f8c\u7246\u908a",
+                    "quick_clean_zigzag_pattern": "\u4ee5\u4e4b\u5b57\u5f62\u5feb\u901f\u6e05\u6383",
+                    "walls_first": "\u7246\u908a\u512a\u5148"
+                }
+            },
+            "robot_cleaner_sound_mode": {
+                "name": "\u97f3\u6548\u6a21\u5f0f",
+                "state": {
+                    "mute": "\u975c\u97f3",
+                    "tone": "\u63d0\u793a\u97f3",
+                    "voice": "\u8a9e\u97f3"
+                }
+            },
+            "robot_cleaner_water_spray_level": {
+                "name": "\u6c34\u4f4d",
+                "state": {
+                    "high": "\u9ad8",
+                    "low": "\u4f4e",
+                    "medium": "\u4e2d",
+                    "moderate_high": "\u4e2d\u7b49\u504f\u9ad8",
+                    "moderate_low": "\u4e2d\u7b49\u504f\u4f4e"
+                }
+            },
+            "selected_zone": {
+                "name": "\u9078\u5b9a\u5340\u57df",
+                "state": {
+                    "all": "\u5168\u90e8",
+                    "lower": "\u4e0b\u65b9",
+                    "none": "\u7121",
+                    "upper": "\u4e0a\u65b9"
+                }
+            },
+            "soil_level": {
+                "name": "\u8863\u7269\u9ad2\u5ea6",
+                "state": {
+                    "down": "\u5411\u4e0b",
+                    "extra_heavy": "\u6975\u91cd\u5ea6",
+                    "extra_light": "\u6975\u8f15\u5ea6",
+                    "heavy": "\u91cd\u5ea6",
+                    "light": "\u8f15\u5ea6",
+                    "none": "\u7121",
+                    "normal": "\u6b63\u5e38",
+                    "up": "\u5411\u4e0a"
+                }
+            },
+            "sound_detection_sensitivity": {
+                "name": "\u8072\u97f3\u611f\u6e2c\u9748\u654f\u5ea6",
+                "state": {
+                    "high": "\u9ad8",
+                    "low": "\u4f4e",
+                    "medium": "\u4e2d"
+                }
+            },
+            "spin_level": {
+                "name": "\u812b\u6c34\u7b49\u7d1a",
+                "state": {
+                    "1000": "1000",
+                    "1200": "1200",
+                    "1400": "1400",
+                    "1600": "1600",
+                    "200": "200",
+                    "400": "400",
+                    "600": "600",
+                    "800": "800",
+                    "delicate": "\u7cbe\u7dfb",
+                    "extra_high": "\u8d85\u9ad8",
+                    "extra_low": "\u8d85\u4f4e",
+                    "high": "\u9ad8",
+                    "low": "\u4f4e",
+                    "medium": "\u4e2d",
+                    "no_spin": "\u4e0d\u812b\u6c34",
+                    "none": "\u7121",
+                    "rinse_hold": "\u6c96\u6d17\u7dad\u6301"
+                }
+            },
+            "water_temperature": {
+                "name": "\u6c34\u6eab",
+                "state": {
+                    "20": "20",
+                    "30": "30",
+                    "40": "40",
+                    "50": "50",
+                    "60": "60",
+                    "65": "65",
+                    "70": "70",
+                    "75": "75",
+                    "80": "80",
+                    "90": "90",
+                    "95": "95",
+                    "cold": "\u51b7",
+                    "cool": "\u6dbc\u723d",
+                    "eco_warm": "\u7bc0\u80fd\u6eab\u6696",
+                    "extra_hot": "\u6975\u71b1",
+                    "extra_low": "\u8d85\u4f4e",
+                    "high": "\u9ad8",
+                    "hot": "\u71b1",
+                    "low": "\u4f4e",
+                    "medium": "\u4e2d",
+                    "medium_low": "\u4e2d\u4f4e",
+                    "none": "\u7121",
+                    "semi_hot": "\u534a\u71b1",
+                    "tap_cold": "\u8f15\u51b7",
+                    "warm": "\u6eab\u6696"
+                }
+            },
+            "zone_booster": {
+                "name": "\u5340\u57df\u589e\u76ca",
+                "state": {
+                    "all": "\u5168\u90e8",
+                    "left": "\u5de6\u908a",
+                    "none": "\u7121",
+                    "right": "\u53f3\u908a"
+                }
+            }
+        },
+        "sensor": {
+            "air_conditioner_mode": {
+                "name": "\u7a7a\u8abf\u6a21\u5f0f"
+            },
+            "air_quality": {
+                "name": "\u7a7a\u6c23\u54c1\u8cea"
+            },
+            "alarm": {
+                "name": "\u8b66\u5831",
+                "state": {
+                    "both": "\u9583\u5149\u8207\u8b66\u5831",
+                    "off": "\u95dc\u9589",
+                    "siren": "\u8b66\u5831",
+                    "strobe": "\u9583\u5149"
+                }
+            },
+            "audio_volume": {
+                "name": "\u97f3\u91cf"
+            },
+            "body_mass_index": {
+                "name": "\u9ad4\u91cd\u6307\u6578"
+            },
+            "body_weight": {
+                "name": "\u9ad4\u91cd"
+            },
+            "brightness_intensity": {
+                "name": "\u4eae\u5ea6\u5f37\u5ea6"
+            },
+            "carbon_monoxide_detector": {
+                "name": "\u4e00\u6c27\u5316\u78b3\u5075\u6e2c\u5668",
+                "state": {
+                    "clear": "\u6e05\u6de8",
+                    "detected": "\u5df2\u5075\u6e2c",
+                    "tested": "\u5df2\u6e2c\u8a66"
+                }
+            },
+            "completion_time": {
+                "name": "\u5b8c\u6210\u6642\u9593"
+            },
+            "cooktop_operating_state": {
+                "name": "\u64cd\u4f5c\u72c0\u614b",
+                "state": {
+                    "finished": "\u5b8c\u6210",
+                    "paused": "\u5df2\u66ab\u505c",
+                    "ready": "\u5c31\u7dd2",
+                    "run": "\u57f7\u884c\u4e2d"
+                }
+            },
+            "cooler_temperature": {
+                "name": "\u51b0\u7bb1\u6eab\u5ea6"
+            },
+            "dishwasher_job_state": {
+                "name": "\u5de5\u4f5c\u72c0\u614b",
+                "state": {
+                    "air_wash": "\u71b1\u98a8\u6e05\u65b0",
+                    "cooling": "\u51b7\u537b",
+                    "drying": "\u70d8\u4e7e",
+                    "finish": "\u5b8c\u6210",
+                    "pre_drain": "\u9810\u6392",
+                    "pre_wash": "\u9810\u6d17",
+                    "rinse": "\u6c96\u6d17",
+                    "spin": "\u812b\u6c34",
+                    "wash": "\u6d17\u6ecc",
+                    "wrinkle_prevent": "\u9632\u76ba"
+                }
+            },
+            "dishwasher_machine_state": {
+                "name": "\u6a5f\u5668\u72c0\u614b",
+                "state": {
+                    "pause": "\u5df2\u66ab\u505c",
+                    "run": "\u57f7\u884c\u4e2d",
+                    "stop": "\u5df2\u505c\u6b62"
+                }
+            },
+            "diverter_valve_position": {
+                "name": "\u95a5\u9580\u4f4d\u7f6e",
+                "state": {
+                    "room": "\u7a7a\u9593",
+                    "tank": "\u6c34\u69fd"
+                }
+            },
+            "dryer_job_state": {
+                "name": "\u5de5\u4f5c\u72c0\u614b",
+                "state": {
+                    "ai_drying": "AI \u70d8\u4e7e",
+                    "continuous_dehumidifying": "\u6301\u7e8c\u9664\u6fd5",
+                    "cooling": "\u51b7\u537b",
+                    "dehumidifying": "\u9664\u6fd5",
+                    "delay_wash": "\u5ef6\u9072\u6e05\u6d17",
+                    "drying": "\u70d8\u4e7e",
+                    "finished": "\u5b8c\u6210",
+                    "freeze_protection": "\u9632\u51cd\u4fdd\u8b77",
+                    "internal_care": "\u5167\u90e8\u8b77\u7406",
+                    "none": "\u7121",
+                    "refreshing": "\u91cd\u65b0\u6574\u7406",
+                    "sanitizing": "\u6d88\u6bd2",
+                    "thawing_frozen_inside": "\u5728\u5167\u90e8\u89e3\u51cd",
+                    "weight_sensing": "\u91cd\u91cf\u611f\u6e2c",
+                    "wrinkle_prevent": "\u9632\u76ba"
+                }
+            },
+            "dryer_machine_state": {
+                "name": "\u6a5f\u5668\u72c0\u614b",
+                "state": {
+                    "pause": "\u5df2\u66ab\u505c",
+                    "run": "\u57f7\u884c\u4e2d",
+                    "stop": "\u5df2\u505c\u6b62"
+                }
+            },
+            "dryer_mode": {
+                "name": "\u70d8\u4e7e\u6a5f\u6a21\u5f0f"
+            },
+            "energy_difference": {
+                "name": "\u80fd\u6e90\u5dee"
+            },
+            "energy_saved": {
+                "name": "\u7bc0\u7701\u80fd\u6e90"
+            },
+            "equivalent_carbon_dioxide": {
+                "name": "\u4e8c\u6c27\u5316\u78b3\u7576\u91cf"
+            },
+            "formaldehyde": {
+                "name": "\u7532\u919b"
+            },
+            "freezer_temperature": {
+                "name": "\u51b7\u51cd\u5ba4\u6eab\u5ea6"
+            },
+            "gas_meter": {
+                "name": "\u74e6\u65af\u8868"
+            },
+            "gas_meter_calorific": {
+                "name": "\u74e6\u65af\u8868\u71b1\u503c"
+            },
+            "gas_meter_time": {
+                "name": "\u74e6\u65af\u8868\u6642\u9593"
+            },
+            "heating_mode": {
+                "name": "\u71c3\u71d2\u5668 {burner_id} \u52a0\u71b1\u6a21\u5f0f",
+                "state": {
+                    "boost": "\u5168\u901f",
+                    "defrost": "\u9664\u971c",
+                    "keep_warm": "\u4fdd\u6eab",
+                    "manual": "\u624b\u52d5",
+                    "melt": "\u878d\u5316",
+                    "off": "\u95dc\u9589",
+                    "quick_preheat": "\u5feb\u901f\u9810\u71b1",
+                    "simmer": "\u7528\u5c0f\u706b\u6162\u716e"
+                }
+            },
+            "hood_filter_usage": {
+                "name": "\u904e\u6ffe\u5668\u7528\u91cf"
+            },
+            "infrared_level": {
+                "name": "\u7d05\u5916\u7dda\u7b49\u7d1a"
+            },
+            "lighting_mode": {
+                "name": "\u6d3b\u52d5\u7167\u660e\u6a21\u5f0f"
+            },
+            "link_quality": {
+                "name": "\u9023\u7dda\u54c1\u8cea"
+            },
+            "manual_level": {
+                "name": "\u71c3\u71d2\u5668{burner_id}\u7b49\u7d1a"
+            },
+            "media_input_source": {
+                "name": "\u5a92\u9ad4\u8f38\u5165\u4f86\u6e90",
+                "state": {
+                    "am": "AM",
+                    "analog1": "\u985e\u6bd4 1",
+                    "analog2": "\u985e\u6bd4 2",
+                    "analog3": "\u985e\u6bd4 3",
+                    "aux": "AUX",
+                    "bluetooth": "\u85cd\u7259",
+                    "cd": "CD",
+                    "coaxial": "\u540c\u8ef8",
+                    "digital": "\u6578\u4f4d",
+                    "digitaltv": "\u6578\u4f4d\u96fb\u8996",
+                    "fm": "FM",
+                    "hdmi": "HDMI",
+                    "hdmi1": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "hdmi4": "HDMI 4",
+                    "hdmi5": "HDMI 5",
+                    "hdmi6": "HDMI 6",
+                    "melon": "Melon",
+                    "network": "\u7db2\u8def",
+                    "optical": "\u5149\u7e96",
+                    "phono": "\u64f4\u5927\u6a5f",
+                    "usb": "USB",
+                    "wifi": "Wi-Fi",
+                    "youtube": "YouTube"
+                }
+            },
+            "media_playback_repeat": {
+                "name": "\u5a92\u9ad4\u64ad\u653e\u91cd\u8907"
+            },
+            "media_playback_shuffle": {
+                "name": "\u5a92\u9ad4\u64ad\u653e\u96a8\u6a5f"
+            },
+            "media_playback_status": {
+                "name": "\u5a92\u9ad4\u64ad\u653e\u72c0\u614b"
+            },
+            "microfiber_filter_job_state": {
+                "name": "\u5de5\u4f5c\u72c0\u614b",
+                "state": {
+                    "bypassing": "\u7e5e\u904e",
+                    "filtering": "\u7be9\u9078\u5668",
+                    "none": "\u7121",
+                    "sensing": "\u91cd\u91cf\u611f\u6e2c",
+                    "stopping": "\u505c\u6b62\u4e2d",
+                    "waiting": "\u7b49\u5f85\u4e2d"
+                }
+            },
+            "microfiber_filter_operating_state": {
+                "name": "\u64cd\u4f5c\u72c0\u614b",
+                "state": {
+                    "paused": "\u5df2\u66ab\u505c",
+                    "ready": "\u5c31\u7dd2",
+                    "running": "\u57f7\u884c\u4e2d"
+                }
+            },
+            "odor_sensor": {
+                "name": "\u6c23\u5473\u611f\u6e2c\u5668"
+            },
+            "oven_completion_time_cavity_01": {
+                "name": "\u7b2c\u4e8c\u8154\u9ad4\u5b8c\u6210\u6642\u9593"
+            },
+            "oven_job_state": {
+                "name": "\u5de5\u4f5c\u72c0\u614b",
+                "state": {
+                    "cleaning": "\u6e05\u6d17\u4e2d",
+                    "cooking": "\u70f9\u996a",
+                    "cooling": "\u51b7\u537b",
+                    "defrosting": "\u9664\u971c",
+                    "draining": "\u6392\u6c34",
+                    "fast_preheat": "\u5feb\u901f\u9810\u71b1",
+                    "finished": "\u5b8c\u6210",
+                    "preheat": "\u9810\u71b1",
+                    "ready": "\u5c31\u7dd2",
+                    "rinsing": "\u6c96\u6d17",
+                    "scheduled_end": "\u6392\u7a0b\u7d50\u675f",
+                    "scheduled_start": "\u6392\u7a0b\u958b\u59cb",
+                    "searing": "\u707c\u71b1",
+                    "sensing": "\u611f\u77e5",
+                    "stone_heating": "\u77f3\u6750\u52a0\u71b1",
+                    "time_hold_preheat": "\u6642\u9593\u4fdd\u6301\u9810\u71b1",
+                    "warming": "\u52a0\u6eab\u4e2d"
+                }
+            },
+            "oven_job_state_cavity_01": {
+                "name": "\u7b2c\u4e8c\u8154\u9ad4\u4f5c\u696d\u72c0\u614b",
+                "state": {
+                    "cleaning": "\u6e05\u6d17\u4e2d",
+                    "cooking": "\u70f9\u996a",
+                    "cooling": "\u51b7\u537b",
+                    "defrosting": "\u9664\u971c",
+                    "draining": "\u6392\u6c34",
+                    "fast_preheat": "\u5feb\u901f\u9810\u71b1",
+                    "finished": "\u5b8c\u6210",
+                    "preheat": "\u9810\u71b1",
+                    "ready": "\u5c31\u7dd2",
+                    "rinsing": "\u6c96\u6d17",
+                    "scheduled_end": "\u6392\u7a0b\u7d50\u675f",
+                    "scheduled_start": "\u6392\u7a0b\u958b\u59cb",
+                    "searing": "\u707c\u71b1",
+                    "sensing": "\u611f\u77e5",
+                    "stone_heating": "\u77f3\u6750\u52a0\u71b1",
+                    "time_hold_preheat": "\u6642\u9593\u4fdd\u6301\u9810\u71b1",
+                    "warming": "\u52a0\u6eab\u4e2d"
+                }
+            },
+            "oven_machine_state": {
+                "name": "\u6a5f\u5668\u72c0\u614b",
+                "state": {
+                    "paused": "\u5df2\u66ab\u505c",
+                    "ready": "\u5c31\u7dd2",
+                    "running": "\u57f7\u884c\u4e2d"
+                }
+            },
+            "oven_machine_state_cavity_01": {
+                "name": "\u7b2c\u4e8c\u8154\u9ad4\u6a5f\u5668\u72c0\u614b",
+                "state": {
+                    "paused": "\u5df2\u66ab\u505c",
+                    "ready": "\u5c31\u7dd2",
+                    "running": "\u57f7\u884c\u4e2d"
+                }
+            },
+            "oven_mode": {
+                "name": "\u70e4\u7bb1\u6a21\u5f0f",
+                "state": {
+                    "bake": "\u70d8\u7119",
+                    "bottom_heat": "\u5e95\u90e8\u52a0\u71b1",
+                    "broil": "\u4e0a\u70e4",
+                    "convection_bake": "\u5c0d\u6d41\u70d8\u7119",
+                    "convection_broil": "\u5c0d\u6d41\u71d2\u70e4",
+                    "convection_roast": "\u5c0d\u6d41\u70d8\u70e4",
+                    "conventional": "\u50b3\u7d71",
+                    "defrosting": "\u9664\u971c",
+                    "dehydrate": "\u812b\u6c34",
+                    "descale": "\u9664\u57a2",
+                    "grill": "\u7099\u70e4",
+                    "heating": "\u52a0\u71b1",
+                    "microwave": "\u5fae\u6ce2",
+                    "microwave_plus_convection": "\u5fae\u6ce2\u52a0\u5c0d\u6d41",
+                    "microwave_plus_grill": "\u5fae\u6ce2\u52a0\u70e4",
+                    "microwave_plus_hot_blast": "\u5fae\u6ce2\u52a0\u71b1\u98a8",
+                    "microwave_plus_hot_blast_2": "\u5fae\u6ce2\u52a0\u71b1\u98a8 2",
+                    "others": "\u5176\u4ed6",
+                    "proof": "Proof \u52a0\u71b1",
+                    "rinse": "\u6c96\u6d17",
+                    "slim_middle": "\u5fae\u4e2d",
+                    "slim_strong": "\u5fae\u5f37",
+                    "slow_cook": "\u6162\u716e",
+                    "steam_bake": "\u84b8\u7119",
+                    "steam_bottom_heat_plus_convection": "\u84b8\u6c23\u5e95\u90e8\u52a0\u71b1\u52a0\u5c0d\u6d41",
+                    "steam_cook": "\u84b8\u716e",
+                    "steam_roast": "\u84b8\u70e4",
+                    "strong_steam": "\u5f37\u84b8\u6c7d",
+                    "warming": "\u52a0\u6eab\u4e2d"
+                }
+            },
+            "oven_mode_cavity_01": {
+                "name": "\u7b2c\u4e8c\u8154\u9ad4\u70e4\u7bb1\u6a21\u5f0f",
+                "state": {
+                    "bake": "\u70d8\u7119",
+                    "bottom_heat": "\u5e95\u90e8\u52a0\u71b1",
+                    "broil": "\u4e0a\u70e4",
+                    "convection_bake": "\u5c0d\u6d41\u70d8\u7119",
+                    "convection_broil": "\u5c0d\u6d41\u71d2\u70e4",
+                    "convection_roast": "\u5c0d\u6d41\u70d8\u70e4",
+                    "conventional": "\u50b3\u7d71",
+                    "defrosting": "\u9664\u971c",
+                    "dehydrate": "\u812b\u6c34",
+                    "descale": "\u9664\u57a2",
+                    "grill": "\u7099\u70e4",
+                    "heating": "\u52a0\u71b1",
+                    "microwave": "\u5fae\u6ce2",
+                    "microwave_plus_convection": "\u5fae\u6ce2\u52a0\u5c0d\u6d41",
+                    "microwave_plus_grill": "\u5fae\u6ce2\u52a0\u70e4",
+                    "microwave_plus_hot_blast": "\u5fae\u6ce2\u52a0\u71b1\u98a8",
+                    "microwave_plus_hot_blast_2": "\u5fae\u6ce2\u52a0\u71b1\u98a8 2",
+                    "others": "\u5176\u4ed6",
+                    "proof": "Proof \u52a0\u71b1",
+                    "rinse": "\u6c96\u6d17",
+                    "slim_middle": "\u5fae\u4e2d",
+                    "slim_strong": "\u5fae\u5f37",
+                    "slow_cook": "\u6162\u716e",
+                    "steam_bake": "\u84b8\u7119",
+                    "steam_bottom_heat_plus_convection": "\u84b8\u6c23\u5e95\u90e8\u52a0\u71b1\u52a0\u5c0d\u6d41",
+                    "steam_cook": "\u84b8\u716e",
+                    "steam_roast": "\u84b8\u70e4",
+                    "strong_steam": "\u5f37\u84b8\u6c7d",
+                    "warming": "\u52a0\u6eab\u4e2d"
+                }
+            },
+            "oven_setpoint": {
+                "name": "\u76ee\u6a19\u503c"
+            },
+            "oven_setpoint_cavity_01": {
+                "name": "\u7b2c\u4e8c\u8154\u9ad4\u8a2d\u5b9a\u503c"
+            },
+            "oven_temperature_cavity_01": {
+                "name": "\u7b2c\u4e8c\u8154\u9ad4\u6eab\u5ea6"
+            },
+            "pm10_health_concern": {
+                "name": "PM10 \u5065\u5eb7\u95dc\u6ce8",
+                "state": {
+                    "good": "\u826f\u597d",
+                    "hazardous": "\u5371\u96aa",
+                    "moderate": "\u4e2d\u7b49",
+                    "slightly_unhealthy": "\u7565\u5fae\u4e0d\u5065\u5eb7",
+                    "unhealthy": "\u4e0d\u5065\u5eb7",
+                    "very_unhealthy": "\u975e\u5e38\u4e0d\u5065\u5eb7"
+                }
+            },
+            "pm1_health_concern": {
+                "name": "PM1 \u5065\u5eb7\u95dc\u6ce8",
+                "state": {
+                    "good": "\u826f\u597d",
+                    "hazardous": "\u5371\u96aa",
+                    "moderate": "\u4e2d\u7b49",
+                    "slightly_unhealthy": "\u7565\u5fae\u4e0d\u5065\u5eb7",
+                    "unhealthy": "\u4e0d\u5065\u5eb7",
+                    "very_unhealthy": "\u975e\u5e38\u4e0d\u5065\u5eb7"
+                }
+            },
+            "pm25_health_concern": {
+                "name": "PM2.5 \u5065\u5eb7\u95dc\u6ce8",
+                "state": {
+                    "good": "\u826f\u597d",
+                    "hazardous": "\u5371\u96aa",
+                    "moderate": "\u4e2d\u7b49",
+                    "slightly_unhealthy": "\u7565\u5fae\u4e0d\u5065\u5eb7",
+                    "unhealthy": "\u4e0d\u5065\u5eb7",
+                    "very_unhealthy": "\u975e\u5e38\u4e0d\u5065\u5eb7"
+                }
+            },
+            "power_energy": {
+                "name": "\u96fb\u529b\u80fd\u6e90"
+            },
+            "power_source": {
+                "name": "\u96fb\u529b\u4f86\u6e90"
+            },
+            "refrigeration_setpoint": {
+                "name": "\u76ee\u6a19\u503c"
+            },
+            "robot_cleaner_cleaning_mode": {
+                "name": "\u6e05\u6383\u6a21\u5f0f",
+                "state": {
+                    "auto": "\u81ea\u52d5",
+                    "manual": "\u624b\u52d5",
+                    "map": "\u5730\u5716",
+                    "part": "\u90e8\u5206",
+                    "repeat": "\u91cd\u8907",
+                    "stop": "\u505c\u6b62"
+                }
+            },
+            "robot_cleaner_movement": {
+                "name": "\u52d5\u4f5c",
+                "state": {
+                    "after": "\u7d50\u675f\u65bc",
+                    "alarm": "\u8b66\u5831",
+                    "charging": "\u5145\u96fb\u4e2d",
+                    "cleaning": "\u6e05\u6383\u4e2d",
+                    "homing": "\u8fd4\u56de\u5145\u96fb\u7ad9",
+                    "idle": "\u5f85\u547d",
+                    "off": "\u95dc\u9589",
+                    "pause": "\u5df2\u66ab\u505c",
+                    "point": "\u5b9a\u9ede",
+                    "reserve": "\u9810\u7559",
+                    "washing_mop": "\u6e05\u6d17\u62d6\u628a"
+                }
+            },
+            "robot_cleaner_turbo_mode": {
+                "name": "\u5168\u901f\u6a21\u5f0f",
+                "state": {
+                    "extra_silence": "\u6975\u975c\u97f3",
+                    "off": "\u95dc\u9589",
+                    "on": "\u958b\u555f",
+                    "silence": "\u975c\u97f3"
+                }
+            },
+            "smoke_detector": {
+                "name": "\u7159\u9727\u5075\u6e2c\u5668",
+                "state": {
+                    "clear": "\u6e05\u6de8",
+                    "detected": "\u5df2\u5075\u6e2c",
+                    "tested": "\u5df2\u6e2c\u8a66"
+                }
+            },
+            "stick_cleaner_dust_bag_usage": {
+                "name": "\u96c6\u5875\u888b\u5faa\u74b0",
+                "unit_of_measurement": "\u5faa\u74b0\u6578"
+            },
+            "stick_cleaner_dustbin_last_emptied": {
+                "name": "\u4e0a\u6b21\u6e05\u7a7a"
+            },
+            "stick_cleaner_operating_state": {
+                "state": {
+                    "emptying_dustbin": "\u6e05\u7a7a\u96c6\u5875\u76d2",
+                    "ready": "\u5c31\u7dd2",
+                    "using_vacuum": "\u4f7f\u7528\u6383\u5730\u6a5f\u5668\u4eba",
+                    "uv_cleaning": "\u7d2b\u5916\u7dda\u6e05\u6f54",
+                    "uv_paused": "\u7d2b\u5916\u7dda\u66ab\u505c"
+                }
+            },
+            "thermostat_cooling_setpoint": {
+                "name": "\u51b7\u537b\u76ee\u6a19\u503c"
+            },
+            "thermostat_fan_mode": {
+                "name": "\u98a8\u901f\u6a21\u5f0f"
+            },
+            "thermostat_heating_setpoint": {
+                "name": "\u52a0\u71b1\u76ee\u6a19\u503c"
+            },
+            "thermostat_mode": {
+                "name": "\u6a21\u5f0f"
+            },
+            "thermostat_operating_state": {
+                "name": "\u64cd\u4f5c\u72c0\u614b"
+            },
+            "thermostat_setpoint": {
+                "name": "\u76ee\u6a19\u503c"
+            },
+            "tv_channel": {
+                "name": "\u96fb\u8996\u983b\u9053"
+            },
+            "tv_channel_name": {
+                "name": "\u96fb\u8996\u983b\u9053\u540d\u7a31"
+            },
+            "uv_index": {
+                "name": "\u7d2b\u5916\u7dda\u6307\u6578"
+            },
+            "washer_job_state": {
+                "name": "\u5de5\u4f5c\u72c0\u614b",
+                "state": {
+                    "ai_rinse": "AI \u6c96\u6d17",
+                    "ai_spin": "AI \u812b\u6c34",
+                    "ai_wash": "AI \u6e05\u6d17",
+                    "air_wash": "\u71b1\u98a8\u6e05\u65b0",
+                    "cooling": "\u51b7\u537b",
+                    "delay_wash": "\u5ef6\u9072\u6e05\u6d17",
+                    "drying": "\u70d8\u4e7e",
+                    "finish": "\u5b8c\u6210",
+                    "freeze_protection": "\u9632\u51cd\u4fdd\u8b77",
+                    "none": "\u7121",
+                    "pre_wash": "\u9810\u6d17",
+                    "rinse": "\u6c96\u6d17",
+                    "spin": "\u812b\u6c34",
+                    "wash": "\u6d17\u6ecc",
+                    "weight_sensing": "\u91cd\u91cf\u611f\u6e2c",
+                    "wrinkle_prevent": "\u9632\u76ba"
+                }
+            },
+            "washer_machine_state": {
+                "name": "\u6a5f\u5668\u72c0\u614b",
+                "state": {
+                    "pause": "\u5df2\u66ab\u505c",
+                    "run": "\u57f7\u884c\u4e2d",
+                    "stop": "\u5df2\u505c\u6b62"
+                }
+            },
+            "washer_mode": {
+                "name": "\u6e05\u6d17\u6a21\u5f0f"
+            },
+            "washer_sub_completion_time": {
+                "name": "\u4e0a\u5c64\u6d17\u8863\u6a5f\u5b8c\u6210\u6642\u9593"
+            },
+            "washer_sub_job_state": {
+                "name": "\u4e0a\u5c64\u6d17\u8863\u6a5f\u5de5\u4f5c\u72c0\u614b",
+                "state": {
+                    "ai_rinse": "AI \u6c96\u6d17",
+                    "ai_spin": "AI \u812b\u6c34",
+                    "ai_wash": "AI \u6e05\u6d17",
+                    "air_wash": "\u71b1\u98a8\u6e05\u65b0",
+                    "cooling": "\u51b7\u537b",
+                    "delay_wash": "\u5ef6\u9072\u6e05\u6d17",
+                    "drying": "\u70d8\u4e7e",
+                    "finish": "\u5b8c\u6210",
+                    "freeze_protection": "\u9632\u51cd\u4fdd\u8b77",
+                    "none": "\u7121",
+                    "pre_wash": "\u9810\u6d17",
+                    "rinse": "\u6c96\u6d17",
+                    "spin": "\u812b\u6c34",
+                    "wash": "\u6d17\u6ecc",
+                    "weight_sensing": "\u91cd\u91cf\u611f\u6e2c",
+                    "wrinkle_prevent": "\u9632\u76ba"
+                }
+            },
+            "washer_sub_machine_state": {
+                "name": "\u4e0a\u5c64\u6d17\u8863\u6a5f\u72c0\u614b",
+                "state": {
+                    "pause": "\u5df2\u66ab\u505c",
+                    "run": "\u57f7\u884c\u4e2d",
+                    "stop": "\u5df2\u505c\u6b62"
+                }
+            },
+            "water_consumption": {
+                "name": "\u81ea\u4f86\u6c34\u7528\u91cf"
+            },
+            "water_filter_usage": {
+                "name": "\u6ffe\u82af\u4f7f\u7528\u91cf"
+            },
+            "water_usage_current": {
+                "name": "\u76ee\u524d\u7528\u6c34\u91cf"
+            },
+            "water_usage_day": {
+                "name": "\u672c\u65e5\u7528\u6c34\u91cf"
+            },
+            "water_usage_month": {
+                "name": "\u672c\u6708\u7528\u6c34\u91cf"
+            },
+            "x_coordinate": {
+                "name": "X \u5ea7\u6a19"
+            },
+            "y_coordinate": {
+                "name": "Y \u5ea7\u6a19"
+            },
+            "z_coordinate": {
+                "name": "Z \u5ea7\u6a19"
+            }
+        },
+        "switch": {
+            "add_rinse": {
+                "name": "\u6dfb\u52a0\u6c96\u6d17\u6db2"
+            },
+            "auto_cycle_link": {
+                "name": "\u81ea\u52d5\u5faa\u74b0\u9023\u7d50"
+            },
+            "bubble_soak": {
+                "name": "\u6ce1\u6ce1\u6d78\u6ce1"
+            },
+            "bypass_mode": {
+                "name": "\u65c1\u8def\u6a21\u5f0f"
+            },
+            "display_lighting": {
+                "name": "\u986f\u793a\u7167\u660e"
+            },
+            "do_not_disturb": {
+                "name": "\u52ff\u64fe"
+            },
+            "dry_plus": {
+                "name": "\u70d8\u4e7e Plus"
+            },
+            "empty_dustbin": {
+                "name": "\u6e05\u7a7a\u96c6\u5875\u76d2"
+            },
+            "heated_dry": {
+                "name": "\u52a0\u71b1\u4e7e\u71e5"
+            },
+            "high_temp_wash": {
+                "name": "\u9ad8\u6eab\u6d17\u6ecc"
+            },
+            "hot_air_dry": {
+                "name": "\u71b1\u98a8\u4e7e\u71e5"
+            },
+            "ice_maker": {
+                "name": "\u51b0\u584a"
+            },
+            "ice_maker_2": {
+                "name": "\u51b7\u51cd\u51b0\u888b"
+            },
+            "keep_fresh_mode": {
+                "name": "\u4fdd\u9bae\u6a21\u5f0f"
+            },
+            "multi_tab": {
+                "name": "\u591a\u5c64"
+            },
+            "power_cool": {
+                "name": "\u5f37\u529b\u51b7\u537b"
+            },
+            "power_freeze": {
+                "name": "\u6025\u901f\u51b7\u51cd"
+            },
+            "purify": {
+                "name": "\u6de8\u5316"
+            },
+            "rinse_plus": {
+                "name": "\u6e05\u6d17\uff0b"
+            },
+            "sabbath_mode": {
+                "name": "\u5b89\u606f\u65e5\u6a21\u5f0f"
+            },
+            "sanitize": {
+                "name": "\u6d88\u6bd2"
+            },
+            "sanitizing_wash": {
+                "name": "\u6d88\u6bd2\u6d17\u6ecc"
+            },
+            "sound_detection": {
+                "name": "\u8072\u97f3\u611f\u6e2c"
+            },
+            "sound_effect": {
+                "name": "\u97f3\u6548"
+            },
+            "speed_booster": {
+                "name": "\u901f\u5ea6\u5168\u901f"
+            },
+            "steam_soak": {
+                "name": "\u84b8\u6c7d\u6d78\u6ce1"
+            },
+            "storm_wash": {
+                "name": "\u66b4\u98a8\u6c96\u5237"
+            },
+            "wrinkle_prevent": {
+                "name": "\u9632\u76ba"
+            }
+        },
+        "time": {
+            "do_not_disturb_end_time": {
+                "name": "\u52ff\u64fe\u7d50\u675f\u6642\u9593"
+            },
+            "do_not_disturb_start_time": {
+                "name": "\u52ff\u64fe\u958b\u59cb\u6642\u9593"
+            }
+        },
+        "vacuum": {
+            "vacuum": {
+                "state_attributes": {
+                    "fan_speed": {
+                        "state": {
+                            "maximum": "\u6700\u5f37",
+                            "normal": "\u6b63\u5e38",
+                            "quiet": "\u975c\u97f3",
+                            "smart": "\u667a\u80fd"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "exceptions": {
+        "oauth2_implementation_unavailable": {
+            "message": "OAuth2 \u5be6\u4f5c\u7121\u6cd5\u4f7f\u7528\uff0c\u5c07\u91cd\u8a66"
+        },
+        "remote_control_status": {
+            "message": "\u53ea\u80fd\u5728\u958b\u555f\u9060\u7aef\u63a7\u5236\u6642\u8b8a\u66f4"
+        }
+    },
+    "issues": {
+        "deprecated_dhw": {
+            "description": "\u7531\u65bc\u4ee5\u71b1\u6c34\u5668\u5be6\u9ad4\u53d6\u4ee3\u3001\u611f\u6e2c\u5668 {entity_name} (`{entity_id}`) \u5df2\u4e0d\u518d\u4f7f\u7528\u3002\n\n\u8acb\u66f4\u65b0\u5100\u8868\u677f\u8207\u6a21\u677f\u4ee5\u4f7f\u7528\u65b0\u71b1\u6c34\u5668\u5be6\u9ad4\u3001\u4e26\u95dc\u9589\u8a72\u611f\u6e2c\u5668\u4ee5\u4fee\u6b63\u6b64\u554f\u984c\u3002",
+            "title": "\u71b1\u6c34\u5668\u611f\u6e2c\u5668\u5df2\u4e0d\u518d\u4f7f\u7528"
+        },
+        "deprecated_dhw_scripts": {
+            "description": "\u7531\u65bc\u4ee5\u71b1\u6c34\u5668\u5be6\u9ad4\u53d6\u4ee3\u3001\u611f\u6e2c\u5668 {entity_name} (`{entity_id}`) \u5df2\u4e0d\u518d\u4f7f\u7528\u3002\n\n\u4ee5\u4e0b\u81ea\u52d5\u5316\u6216\u8173\u672c\u4e2d\u4f7f\u7528\u4e86\u8a72\u611f\u6e2c\u5668\uff1a\n{items}\n\n\u8acb\u5728\u4e0a\u8ff0\u81ea\u52d5\u5316\u6216\u8173\u672c\u4e2d\u4f7f\u7528\u65b0\u71b1\u6c34\u5668\u5be6\u9ad4\u3001\u4e26\u95dc\u9589\u8a72\u611f\u6e2c\u5668\u4ee5\u4fee\u6b63\u6b64\u554f\u984c\u3002",
+            "title": "\u71b1\u6c34\u5668\u611f\u6e2c\u5668\u5df2\u4e0d\u518d\u4f7f\u7528"
+        },
+        "deprecated_media_player": {
+            "description": "\u7531\u65bc\u4ee5\u5a92\u9ad4\u64ad\u653e\u5668\u5be6\u9ad4\u53d6\u4ee3\u3001\u611f\u6e2c\u5668 {entity_name} (`{entity_id}`) \u5df2\u4e0d\u518d\u4f7f\u7528\u3002\n\n\u8acb\u66f4\u65b0\u5100\u8868\u677f\u8207\u6a21\u677f\u4ee5\u4f7f\u7528\u65b0\u5a92\u9ad4\u64ad\u653e\u5668\u5be6\u9ad4\u3001\u4e26\u95dc\u9589\u8a72\u611f\u6e2c\u5668\u4ee5\u4fee\u6b63\u6b64\u554f\u984c\u3002",
+            "title": "\u5a92\u9ad4\u64ad\u653e\u5668\u611f\u6e2c\u5668\u5df2\u4e0d\u518d\u4f7f\u7528"
+        },
+        "deprecated_media_player_scripts": {
+            "description": "\u7531\u65bc\u4ee5\u5a92\u9ad4\u64ad\u653e\u5668\u5be6\u9ad4\u53d6\u4ee3\u3001\u611f\u6e2c\u5668 {entity_name} (`{entity_id}`) \u5df2\u4e0d\u518d\u4f7f\u7528\u3002\n\n\u4ee5\u4e0b\u81ea\u52d5\u5316\u6216\u8173\u672c\u4e2d\u4f7f\u7528\u4e86\u8a72\u611f\u6e2c\u5668\uff1a\n{items}\n\n\u8acb\u5728\u4e0a\u8ff0\u81ea\u52d5\u5316\u6216\u8173\u672c\u4e2d\u4f7f\u7528\u65b0\u5a92\u9ad4\u64ad\u653e\u5668\u5be6\u9ad4\u3001\u4e26\u95dc\u9589\u8a72\u611f\u6e2c\u5668\u4ee5\u4fee\u6b63\u6b64\u554f\u984c\u3002",
+            "title": "\u5728\u90e8\u5206\u81ea\u52d5\u5316\u6216\u8173\u672c\u5167\u5075\u6e2c\u5230\u4f7f\u7528\u5df2\u4e0d\u518d\u4f7f\u7528\u7684\u611f\u6e2c\u5668"
+        },
+        "deprecated_switch_appliance": {
+            "description": "\u7531\u65bc\u64cd\u4f5c\u7121\u6cd5\u57f7\u884c\u3001\u958b\u95dc `{entity_id}` \u5df2\u4e0d\u518d\u4f7f\u7528\u3002\u6539\u4ee5\u4e8c\u9032\u4f4d\u611f\u6e2c\u5668\u53d6\u4ee3\u3002\n\n\u8acb\u66f4\u65b0\u5c0d\u61c9\u5100\u8868\u677f\u8207\u6a21\u677f\u3001\u4e26\u95dc\u9589\u8a72\u5be6\u9ad4\u4ee5\u4fee\u6b63\u6b64\u554f\u984c\u3002",
+            "title": "\u8a2d\u5099\u958b\u95dc\u5df2\u4e0d\u518d\u4f7f\u7528"
+        },
+        "deprecated_switch_appliance_scripts": {
+            "description": "\u7531\u65bc\u64cd\u4f5c\u7121\u6cd5\u57f7\u884c\u3001\u958b\u95dc `{entity_id}` \u5df2\u4e0d\u518d\u4f7f\u7528\u3002\u6539\u4ee5\u4e8c\u9032\u4f4d\u611f\u6e2c\u5668\u53d6\u4ee3\u3002\n\n\u4ee5\u4e0b\u81ea\u52d5\u5316\u6216\u8173\u672c\u4e2d\u4f7f\u7528\u4e86\u8a72\u958b\u95dc\uff1a\n{items}\n\n\u8acb\u5728\u4e0a\u8ff0\u81ea\u52d5\u5316\u6216\u8173\u672c\u4e2d\u4f7f\u7528\u65b0\u4e8c\u9032\u4f4d\u5be6\u9ad4\u3001\u4e26\u95dc\u9589\u8a72\u958b\u95dc\u4ee5\u4fee\u6b63\u6b64\u554f\u984c\u3002",
+            "title": "\u8a2d\u5099\u958b\u95dc\u5df2\u4e0d\u518d\u4f7f\u7528"
+        },
+        "deprecated_switch_dhw": {
+            "description": "\u958b\u95dc `{entity_id}` \u5df2\u4e0d\u518d\u4f7f\u7528\uff0c\u4e26\u65b0\u589e\u71b1\u6c34\u5668\u5be6\u9ad4\u9032\u884c\u53d6\u4ee3\u3002\n\n\u8acb\u66f4\u65b0\u5c0d\u61c9\u5100\u8868\u677f\u8207\u6a21\u677f\u3001\u4e26\u95dc\u9589\u958b\u95dc\u4ee5\u4fee\u6b63\u6b64\u554f\u984c\u3002",
+            "title": "\u71b1\u6cf5\u958b\u95dc\u5df2\u4e0d\u518d\u4f7f\u7528"
+        },
+        "deprecated_switch_dhw_scripts": {
+            "description": "\u958b\u95dc `{entity_id}` \u5df2\u4e0d\u518d\u4f7f\u7528\uff0c\u4e26\u65b0\u589e\u71b1\u6c34\u5668\u5be6\u9ad4\u9032\u884c\u53d6\u4ee3\u3002\n\n\u4ee5\u4e0b\u81ea\u52d5\u5316\u6216\u8173\u672c\u4e2d\u4f7f\u7528\u4e86\u8a72\u958b\u95dc\uff1a\n{items}\n\n\u8acb\u5728\u4e0a\u8ff0\u81ea\u52d5\u5316\u6216\u8173\u672c\u4e2d\u4f7f\u7528\u65b0\u71b1\u6c34\u5668\u5be6\u9ad4\u3001\u4e26\u95dc\u9589\u8a72\u958b\u95dc\u4ee5\u4fee\u6b63\u6b64\u554f\u984c\u3002",
+            "title": "\u71b1\u6cf5\u958b\u95dc\u5df2\u4e0d\u518d\u4f7f\u7528"
+        },
+        "deprecated_switch_media_player": {
+            "description": "\u958b\u95dc `{entity_id}` \u5df2\u4e0d\u518d\u4f7f\u7528\uff0c\u4e26\u65b0\u589e\u5a92\u9ad4\u64ad\u653e\u5668\u5be6\u9ad4\u9032\u884c\u53d6\u4ee3\u3002\n\n\u8acb\u66f4\u65b0\u5c0d\u61c9\u5100\u8868\u677f\u8207\u6a21\u677f\u3001\u4e26\u95dc\u9589\u958b\u95dc\u4ee5\u4fee\u6b63\u6b64\u554f\u984c\u3002",
+            "title": "\u8a2d\u5099\u958b\u95dc\u5df2\u4e0d\u518d\u4f7f\u7528"
+        },
+        "deprecated_switch_media_player_scripts": {
+            "description": "\u958b\u95dc `{entity_id}` \u5df2\u4e0d\u518d\u4f7f\u7528\uff0c\u4e26\u65b0\u589e\u5a92\u9ad4\u64ad\u653e\u5668\u5be6\u9ad4\u9032\u884c\u53d6\u4ee3\u3002\n\n\u4ee5\u4e0b\u81ea\u52d5\u5316\u6216\u8173\u672c\u4e2d\u4f7f\u7528\u4e86\u8a72\u958b\u95dc\uff1a\n{items}\n\n\u8acb\u5728\u4e0a\u8ff0\u81ea\u52d5\u5316\u6216\u8173\u672c\u4e2d\u4f7f\u7528\u65b0\u5a92\u9ad4\u64ad\u653e\u5668\u5be6\u9ad4\u3001\u4e26\u95dc\u9589\u8a72\u958b\u95dc\u4ee5\u4fee\u6b63\u6b64\u554f\u984c\u3002",
+            "title": "\u8a2d\u5099\u958b\u95dc\u5df2\u4e0d\u518d\u4f7f\u7528"
+        }
+    }
+}

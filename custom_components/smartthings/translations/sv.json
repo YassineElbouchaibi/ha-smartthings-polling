@@ -1,0 +1,887 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Kontot \u00e4r redan konfigurerat",
+            "authorize_url_timeout": "Timeout vid generering av auktoriserings-URL.",
+            "cloud_not_enabled": "Se till att du k\u00f6r Home Assistant med `{default_config}` aktiverat i din configuration.yaml-fil.",
+            "missing_configuration": "Komponenten har inte konfigurerats. F\u00f6lj dokumentationen.",
+            "missing_scopes": "Autentiseringen misslyckades. Kontrollera att du har beviljat alla n\u00f6dv\u00e4ndiga beh\u00f6righeter.",
+            "no_url_available": "Ingen webbadress tillg\u00e4nglig. F\u00f6r information om detta fel, [kolla hj\u00e4lpavsnittet]({docs_url})",
+            "oauth_error": "Mottog ogiltiga tokendata.",
+            "oauth_failed": "Fel vid h\u00e4mtning av \u00e5tkomsttoken.",
+            "oauth_implementation_unavailable": "Inga OAuth2-implementeringar finns tillg\u00e4ngliga f\u00f6r n\u00e4rvarande.",
+            "oauth_timeout": "Timeout vid h\u00e4mtning av OAuth-token.",
+            "oauth_unauthorized": "OAuth-auktoriseringsfel vid h\u00e4mtning av \u00e5tkomsttoken.",
+            "reauth_account_mismatch": "Det autentiserade kontot st\u00e4mmer inte \u00f6verens med det konto som ska autentiseras p\u00e5 nytt. V\u00e4nligen logga in med r\u00e4tt konto och v\u00e4lj r\u00e4tt plats.",
+            "reauth_location_mismatch": "Den autentiserade platsen st\u00e4mmer inte \u00f6verens med den plats som ska autentiseras p\u00e5 nytt. V\u00e4nligen logga in med r\u00e4tt konto och v\u00e4lj r\u00e4tt plats.",
+            "reauth_successful": "\u00c5terautentisering lyckades"
+        },
+        "error": {
+            "already_configured": "Kontot \u00e4r redan konfigurerat"
+        },
+        "initiate_flow": {
+            "user": "L\u00e4gg till konto"
+        },
+        "step": {
+            "pick_implementation": {
+                "data": {
+                    "implementation": "Autentiseringsuppgifter f\u00f6r applikation"
+                },
+                "data_description": {
+                    "implementation": "Uppgifterna du vill anv\u00e4nda f\u00f6r autentisering."
+                },
+                "title": "V\u00e4lj autentiseringsmetod"
+            },
+            "reauth_confirm": {
+                "description": "SmartThings-integrationen m\u00e5ste autentisera ditt konto p\u00e5 nytt",
+                "title": "Autentiseringen har upph\u00f6rt att g\u00e4lla f\u00f6r {name}"
+            }
+        }
+    },
+    "entity": {
+        "binary_sensor": {
+            "acceleration": {
+                "name": "Acceleration"
+            },
+            "child_lock": {
+                "name": "Barnl\u00e5s"
+            },
+            "cool_select_plus_door": {
+                "name": "CoolSelect+ d\u00f6rr"
+            },
+            "cooler_door": {
+                "name": "Kylsk\u00e5psd\u00f6rr"
+            },
+            "door": {
+                "name": "D\u00f6rr"
+            },
+            "dryer_wrinkle_prevent_active": {
+                "name": "Skrynkelskydd aktivt"
+            },
+            "filter_status": {
+                "name": "Filterstatus"
+            },
+            "freezer_door": {
+                "name": "Frysd\u00f6rr"
+            },
+            "keep_fresh_mode_active": {
+                "name": "H\u00e5ll-f\u00e4rskt-l\u00e4ge aktivt"
+            },
+            "remote_control": {
+                "name": "Fj\u00e4rrkontroll"
+            },
+            "robot_cleaner_dust_bag": {
+                "name": "Dammsugarp\u00e5se full"
+            },
+            "valve": {
+                "name": "Ventil"
+            }
+        },
+        "button": {
+            "reset_hood_filter": {
+                "name": "\u00c5terst\u00e4ll filter"
+            },
+            "reset_water_filter": {
+                "name": "\u00c5terst\u00e4ll vattenfilter"
+            },
+            "stop": {
+                "name": "Stoppa"
+            }
+        },
+        "climate": {
+            "air_conditioner": {
+                "state_attributes": {
+                    "fan_mode": {
+                        "state": {
+                            "turbo": "Turbo"
+                        }
+                    },
+                    "preset_mode": {
+                        "state": {
+                            "long_wind": "L\u00e5ng vind",
+                            "motion_direct": "R\u00f6relse direkt",
+                            "motion_indirect": "R\u00f6relse indirekt",
+                            "quiet": "Tyst",
+                            "smart": "Smart sparare",
+                            "wind_free": "Vindfritt",
+                            "wind_free_sleep": "Vindfri s\u00f6mn"
+                        }
+                    }
+                }
+            }
+        },
+        "event": {
+            "button": {
+                "state": {
+                    "double": "Dubbel",
+                    "down": "Ner",
+                    "down_2x": "Ner 2x",
+                    "down_3x": "Ner 3x",
+                    "down_4x": "Ner 4x",
+                    "down_5x": "Ner 5x",
+                    "down_6x": "Ner 6x",
+                    "down_hold": "H\u00e5ll nere",
+                    "held": "H\u00e5lls",
+                    "pushed": "Tryckt",
+                    "pushed_2x": "Tryckt 2x",
+                    "pushed_3x": "Tryckt 3x",
+                    "pushed_4x": "Tryckt 4x",
+                    "pushed_5x": "Tryckt 5x",
+                    "pushed_6x": "Tryckt 6x",
+                    "swipe_down": "Svep ner\u00e5t",
+                    "swipe_left": "Svep v\u00e4nster",
+                    "swipe_right": "Svep h\u00f6ger",
+                    "swipe_up": "Svep upp\u00e5t",
+                    "up": "Upp",
+                    "up_2x": "Upp 2x",
+                    "up_3x": "Upp 3x",
+                    "up_4x": "Upp 4x",
+                    "up_5x": "Upp 5x",
+                    "up_6x": "Upp 6x",
+                    "up_hold": "H\u00e5ll uppe"
+                }
+            }
+        },
+        "fan": {
+            "hood": {
+                "state_attributes": {
+                    "preset_mode": {
+                        "state": {
+                            "smart": "Smart"
+                        }
+                    }
+                }
+            }
+        },
+        "media_player": {
+            "media_player": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "am": "AM",
+                            "analog1": "Analog 1",
+                            "analog2": "Analog 2",
+                            "analog3": "Analog 3",
+                            "aux": "AUX",
+                            "bluetooth": "Bluetooth",
+                            "cd": "CD",
+                            "coaxial": "Koaxial",
+                            "digital": "Digital",
+                            "digital_input": "Digital ing\u00e5ng",
+                            "digital_tv": "Digital-TV",
+                            "fm": "FM",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "hdmi4": "HDMI 4",
+                            "hdmi5": "HDMI 5",
+                            "hdmi6": "HDMI 6",
+                            "network": "N\u00e4tverk",
+                            "usb": "USB",
+                            "wifi": "Wi-Fi",
+                            "youtube": "YouTube"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "cool_select_plus_temperature": {
+                "name": "CoolSelect+ temperatur"
+            },
+            "cooler_temperature": {
+                "name": "Kylsk\u00e5pstemperatur"
+            },
+            "freezer_temperature": {
+                "name": "Frysens temperatur"
+            },
+            "hood_fan_speed": {
+                "name": "Fl\u00e4kthastighet"
+            },
+            "target_temperature": {
+                "name": "M\u00e5ltemperatur"
+            },
+            "washer_rinse_cycles": {
+                "name": "Sk\u00f6ljcykler",
+                "unit_of_measurement": "cykler"
+            }
+        },
+        "select": {
+            "detergent_amount": {
+                "name": "Tv\u00e4ttmedelsdosering",
+                "state": {
+                    "custom": "Anpassad",
+                    "extra": "Extra",
+                    "less": "Mindre",
+                    "none": "Av",
+                    "standard": "Standard"
+                }
+            },
+            "dust_filter_alarm": {
+                "unit_of_measurement": "timmar"
+            },
+            "flexible_detergent_amount": {
+                "name": "Flexibel doseringsm\u00e4ngd i facket",
+                "state": {
+                    "custom": "Anpassad",
+                    "extra": "Extra",
+                    "less": "Mindre",
+                    "none": "Av",
+                    "standard": "Standard"
+                }
+            },
+            "lamp": {
+                "name": "Lampa",
+                "state": {
+                    "extra_high": "Extra h\u00f6g",
+                    "high": "H\u00f6g",
+                    "low": "L\u00e5g",
+                    "mid": "Medel",
+                    "off": "Av",
+                    "on": "P\u00e5"
+                }
+            },
+            "operating_state": {
+                "state": {
+                    "pause": "Pausad",
+                    "run": "K\u00f6rs",
+                    "stop": "Stoppad"
+                }
+            },
+            "robot_cleaner_cleaning_type": {
+                "name": "Typ av st\u00e4dning",
+                "state": {
+                    "mop": "Moppa",
+                    "mop_after_vacuum": "Moppa efter dammsugning",
+                    "vacuum": "Dammsug",
+                    "vacuum_and_mop_together": "Dammsug och moppa samtidigt"
+                }
+            },
+            "soil_level": {
+                "name": "Jordniv\u00e5",
+                "state": {
+                    "down": "Ner",
+                    "extra_heavy": "Extra tung",
+                    "extra_light": "Extra l\u00e4tt",
+                    "heavy": "Tung",
+                    "light": "L\u00e4tt",
+                    "none": "Ingen",
+                    "normal": "Normal",
+                    "up": "Upp"
+                }
+            },
+            "sound_detection_sensitivity": {
+                "state": {
+                    "high": "H\u00f6g",
+                    "low": "L\u00e5g",
+                    "medium": "Medel"
+                }
+            },
+            "spin_level": {
+                "name": "Centrifugeringsniv\u00e5",
+                "state": {
+                    "1000": "1 000",
+                    "1200": "1 200",
+                    "1400": "1 400",
+                    "1600": "1 600",
+                    "200": "200",
+                    "400": "400",
+                    "600": "600",
+                    "800": "800",
+                    "delicate": "Skonsamt",
+                    "extra_high": "Extra h\u00f6g",
+                    "extra_low": "Extra l\u00e5g",
+                    "high": "H\u00f6g",
+                    "low": "L\u00e5g",
+                    "medium": "Medel",
+                    "no_spin": "Ingen centrifugering",
+                    "none": "Ingen",
+                    "rinse_hold": "Sk\u00f6lj v\u00e4ntande"
+                }
+            },
+            "water_temperature": {
+                "name": "Vattentemperatur",
+                "state": {
+                    "20": "20",
+                    "30": "30",
+                    "40": "40",
+                    "50": "50",
+                    "60": "60",
+                    "65": "65",
+                    "70": "70",
+                    "75": "75",
+                    "80": "80",
+                    "90": "90",
+                    "95": "95",
+                    "cold": "Kall",
+                    "extra_hot": "Extra varm",
+                    "extra_low": "Extra l\u00e5g",
+                    "high": "H\u00f6g",
+                    "hot": "Varm",
+                    "low": "L\u00e5g",
+                    "medium": "Medel",
+                    "warm": "Varm"
+                }
+            }
+        },
+        "sensor": {
+            "air_conditioner_mode": {
+                "name": "Luftkonditioneringsl\u00e4ge"
+            },
+            "air_quality": {
+                "name": "Luftkvalitet"
+            },
+            "alarm": {
+                "name": "Larm",
+                "state": {
+                    "both": "Blinkande och siren",
+                    "off": "Av",
+                    "siren": "Siren",
+                    "strobe": "Strobe"
+                }
+            },
+            "audio_volume": {
+                "name": "Volym"
+            },
+            "body_mass_index": {
+                "name": "Body mass index"
+            },
+            "body_weight": {
+                "name": "Kroppsvikt"
+            },
+            "brightness_intensity": {
+                "name": "Intensitet ljusstyrka"
+            },
+            "carbon_monoxide_detector": {
+                "name": "Kolmonoxiddetektor",
+                "state": {
+                    "clear": "Tom",
+                    "detected": "Detekterad",
+                    "tested": "Testad"
+                }
+            },
+            "completion_time": {
+                "name": "Tid f\u00f6r f\u00e4rdigst\u00e4llande"
+            },
+            "cooktop_operating_state": {
+                "name": "Driftstillst\u00e5nd",
+                "state": {
+                    "finished": "F\u00e4rdig",
+                    "paused": "Pausad",
+                    "ready": "Redo",
+                    "run": "K\u00f6rs"
+                }
+            },
+            "cooler_temperature": {
+                "name": "Kylsk\u00e5pstemperatur"
+            },
+            "dishwasher_job_state": {
+                "name": "Jobbstatus",
+                "state": {
+                    "air_wash": "Lufttv\u00e4tt",
+                    "cooling": "Kyler",
+                    "drying": "Torkar",
+                    "finish": "Slutf\u00f6r",
+                    "pre_drain": "F\u00f6re dr\u00e4nering",
+                    "pre_wash": "F\u00f6rtv\u00e4tt",
+                    "rinse": "Sk\u00f6lj",
+                    "spin": "Snurra",
+                    "wash": "Tv\u00e4tta",
+                    "wrinkle_prevent": "Skrynkelreducering"
+                }
+            },
+            "dishwasher_machine_state": {
+                "name": "Maskinens tillst\u00e5nd",
+                "state": {
+                    "pause": "Pausad",
+                    "run": "K\u00f6rs",
+                    "stop": "Stoppad"
+                }
+            },
+            "diverter_valve_position": {
+                "name": "Ventilens l\u00e4ge",
+                "state": {
+                    "room": "Rum",
+                    "tank": "Tank"
+                }
+            },
+            "dryer_job_state": {
+                "name": "Jobbstatus",
+                "state": {
+                    "ai_drying": "AI-torkning",
+                    "continuous_dehumidifying": "Kontinuerlig avfuktning",
+                    "cooling": "Kyler",
+                    "dehumidifying": "Avfuktning",
+                    "delay_wash": "F\u00f6rdr\u00f6jd tv\u00e4tt",
+                    "drying": "Torkar",
+                    "finished": "F\u00e4rdig",
+                    "freeze_protection": "Frysskydd",
+                    "internal_care": "Inre v\u00e5rd",
+                    "none": "Ingen",
+                    "refreshing": "Uppfr\u00e4schning",
+                    "sanitizing": "Sanering",
+                    "thawing_frozen_inside": "Upptining av frusen insida",
+                    "weight_sensing": "Viktavk\u00e4nning",
+                    "wrinkle_prevent": "Skrynkelreducering"
+                }
+            },
+            "dryer_machine_state": {
+                "name": "Maskinens tillst\u00e5nd",
+                "state": {
+                    "pause": "Pausad",
+                    "run": "K\u00f6rs",
+                    "stop": "Stoppad"
+                }
+            },
+            "dryer_mode": {
+                "name": "Torkarl\u00e4ge"
+            },
+            "energy_difference": {
+                "name": "Energiskillnad"
+            },
+            "energy_saved": {
+                "name": "Energi sparad"
+            },
+            "equivalent_carbon_dioxide": {
+                "name": "Motsvarande koldioxid"
+            },
+            "formaldehyde": {
+                "name": "Formaldehyd"
+            },
+            "freezer_temperature": {
+                "name": "Frystemperatur"
+            },
+            "gas_meter": {
+                "name": "Gasm\u00e4tare"
+            },
+            "gas_meter_calorific": {
+                "name": "V\u00e4rmev\u00e4rde f\u00f6r gasm\u00e4tare"
+            },
+            "gas_meter_time": {
+                "name": "Tid f\u00f6r gasm\u00e4tare"
+            },
+            "heating_mode": {
+                "name": "Br\u00e4nnare {burner_id} uppv\u00e4rmningsl\u00e4ge",
+                "state": {
+                    "boost": "Boost",
+                    "defrost": "Avfrostning",
+                    "keep_warm": "Varmh\u00e5llning",
+                    "manual": "Manuell",
+                    "melt": "Sm\u00e4lta",
+                    "off": "Av",
+                    "quick_preheat": "Snabb f\u00f6rv\u00e4rmning",
+                    "simmer": "Sjuda"
+                }
+            },
+            "infrared_level": {
+                "name": "Infrar\u00f6d niv\u00e5"
+            },
+            "lighting_mode": {
+                "name": "Belysningsl\u00e4ge f\u00f6r aktivitet"
+            },
+            "link_quality": {
+                "name": "L\u00e4nkkvalitet"
+            },
+            "manual_level": {
+                "name": "Br\u00e4nnare {burner_id} niv\u00e5"
+            },
+            "media_input_source": {
+                "name": "K\u00e4lla f\u00f6r medieinmatning",
+                "state": {
+                    "am": "AM",
+                    "analog1": "Analog 1",
+                    "analog2": "Analog 2",
+                    "analog3": "Analog 3",
+                    "aux": "AUX",
+                    "bluetooth": "Bluetooth",
+                    "cd": "CD",
+                    "coaxial": "Koaxial",
+                    "digital": "Digitalt",
+                    "digitaltv": "Digital-TV",
+                    "fm": "FM",
+                    "hdmi": "HDMI",
+                    "hdmi1": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "hdmi4": "HDMI 4",
+                    "hdmi5": "HDMI 5",
+                    "hdmi6": "HDMI 6",
+                    "melon": "Melon",
+                    "network": "N\u00e4tverk",
+                    "optical": "Optisk",
+                    "phono": "Phono",
+                    "usb": "USB",
+                    "wifi": "Wi-Fi",
+                    "youtube": "YouTube"
+                }
+            },
+            "media_playback_repeat": {
+                "name": "Mediauppspelning upprepas"
+            },
+            "media_playback_shuffle": {
+                "name": "Mediauppspelning blandas"
+            },
+            "media_playback_status": {
+                "name": "Status f\u00f6r uppspelning av media"
+            },
+            "odor_sensor": {
+                "name": "Luktsensor"
+            },
+            "oven_job_state": {
+                "name": "Jobbstatus",
+                "state": {
+                    "cleaning": "St\u00e4dar",
+                    "cooking": "Kokar",
+                    "cooling": "Kyler",
+                    "defrosting": "Avfrostar",
+                    "draining": "Dr\u00e4nerar",
+                    "fast_preheat": "Snabb f\u00f6rv\u00e4rmning",
+                    "finished": "F\u00e4rdig",
+                    "preheat": "F\u00f6rv\u00e4rmning",
+                    "ready": "Redo",
+                    "rinsing": "Sk\u00f6ljning",
+                    "scheduled_end": "Schemalagt slut",
+                    "scheduled_start": "Schemalagd start",
+                    "searing": "Br\u00e4nnande",
+                    "sensing": "Avk\u00e4nning",
+                    "stone_heating": "Stenuppv\u00e4rmning",
+                    "time_hold_preheat": "H\u00e5lltid f\u00f6rv\u00e4rmning",
+                    "warming": "Uppv\u00e4rmning"
+                }
+            },
+            "oven_machine_state": {
+                "name": "Maskinens tillst\u00e5nd",
+                "state": {
+                    "paused": "Pausad",
+                    "ready": "Redo",
+                    "running": "K\u00f6rs"
+                }
+            },
+            "oven_mode": {
+                "name": "Ugnsl\u00e4ge",
+                "state": {
+                    "bake": "Baka",
+                    "bottom_heat": "Underv\u00e4rme",
+                    "broil": "Grilla",
+                    "convection_bake": "Konvektion baka",
+                    "convection_broil": "Konvektion grilla",
+                    "convection_roast": "Konvektion rosta",
+                    "conventional": "Konventionell",
+                    "defrosting": "Avfrostar",
+                    "dehydrate": "Dehydrera",
+                    "descale": "Avkalka",
+                    "grill": "Grill",
+                    "heating": "V\u00e4rmer",
+                    "microwave": "Mikrov\u00e5gor",
+                    "microwave_plus_convection": "Mikrov\u00e5gor plus konvektion",
+                    "microwave_plus_grill": "Mikrov\u00e5gor plus grill",
+                    "microwave_plus_hot_blast": "Mikrov\u00e5gor plus varmluft",
+                    "microwave_plus_hot_blast_2": "Mikrov\u00e5gor plus varmluft 2",
+                    "others": "\u00d6vriga",
+                    "proof": "Bevis",
+                    "rinse": "Sk\u00f6lj",
+                    "slim_middle": "Smal mitten",
+                    "slim_strong": "Smal stark",
+                    "slow_cook": "L\u00e5ngkok",
+                    "steam_bake": "\u00c5ngbaka",
+                    "steam_bottom_heat_plus_convection": "\u00c5ngbottenv\u00e4rme plus konvektion",
+                    "steam_cook": "\u00c5ngkoka",
+                    "steam_roast": "\u00c5ngstekt",
+                    "strong_steam": "Stark \u00e5nga",
+                    "warming": "Uppv\u00e4rmning"
+                }
+            },
+            "oven_setpoint": {
+                "name": "B\u00f6rv\u00e4rde"
+            },
+            "pm10_health_concern": {
+                "state": {
+                    "good": "Bra",
+                    "hazardous": "Farligt",
+                    "moderate": "M\u00e5ttligt",
+                    "slightly_unhealthy": "N\u00e5got oh\u00e4lsosamt",
+                    "unhealthy": "Oh\u00e4lsosamt",
+                    "very_unhealthy": "V\u00e4ldigt oh\u00e4lsosamt"
+                }
+            },
+            "pm1_health_concern": {
+                "state": {
+                    "good": "Bra",
+                    "hazardous": "Farligt",
+                    "moderate": "M\u00e5ttligt",
+                    "slightly_unhealthy": "N\u00e5got oh\u00e4lsosamt",
+                    "unhealthy": "Oh\u00e4lsosamt",
+                    "very_unhealthy": "V\u00e4ldigt oh\u00e4lsosamt"
+                }
+            },
+            "pm25_health_concern": {
+                "name": "PM2.5-h\u00e4lsorisk",
+                "state": {
+                    "good": "Bra",
+                    "hazardous": "Farligt",
+                    "moderate": "M\u00e5ttligt",
+                    "slightly_unhealthy": "N\u00e5got oh\u00e4lsosamt",
+                    "unhealthy": "Oh\u00e4lsosamt",
+                    "very_unhealthy": "V\u00e4ldigt oh\u00e4lsosamt"
+                }
+            },
+            "power_energy": {
+                "name": "Energi"
+            },
+            "power_source": {
+                "name": "Str\u00f6mk\u00e4lla"
+            },
+            "refrigeration_setpoint": {
+                "name": "B\u00f6rv\u00e4rde"
+            },
+            "robot_cleaner_cleaning_mode": {
+                "name": "Reng\u00f6ringsl\u00e4ge",
+                "state": {
+                    "auto": "Auto",
+                    "manual": "Manuell",
+                    "map": "Karta",
+                    "part": "Delvis",
+                    "repeat": "Upprepa",
+                    "stop": "Stoppa"
+                }
+            },
+            "robot_cleaner_movement": {
+                "name": "R\u00f6relse",
+                "state": {
+                    "after": "Efter",
+                    "alarm": "Larm",
+                    "charging": "Laddar",
+                    "cleaning": "St\u00e4dar",
+                    "homing": "M\u00e5ls\u00f6kning",
+                    "idle": "Inaktiv",
+                    "off": "Av",
+                    "pause": "Pausad",
+                    "point": "Punkt",
+                    "reserve": "Reserv"
+                }
+            },
+            "robot_cleaner_turbo_mode": {
+                "name": "Turbol\u00e4ge",
+                "state": {
+                    "extra_silence": "Extra tyst",
+                    "off": "Av",
+                    "on": "P\u00e5",
+                    "silence": "Tyst"
+                }
+            },
+            "smoke_detector": {
+                "name": "R\u00f6kdetektor",
+                "state": {
+                    "clear": "Tom",
+                    "detected": "Detekterad",
+                    "tested": "Testad"
+                }
+            },
+            "thermostat_cooling_setpoint": {
+                "name": "B\u00f6rv\u00e4rde f\u00f6r kylning"
+            },
+            "thermostat_fan_mode": {
+                "name": "Fl\u00e4ktl\u00e4ge"
+            },
+            "thermostat_heating_setpoint": {
+                "name": "B\u00f6rv\u00e4rde f\u00f6r uppv\u00e4rmning"
+            },
+            "thermostat_mode": {
+                "name": "L\u00e4ge"
+            },
+            "thermostat_operating_state": {
+                "name": "Driftstillst\u00e5nd"
+            },
+            "thermostat_setpoint": {
+                "name": "B\u00f6rv\u00e4rde"
+            },
+            "tv_channel": {
+                "name": "TV-kanal"
+            },
+            "tv_channel_name": {
+                "name": "TV-kanalens namn"
+            },
+            "uv_index": {
+                "name": "UV-index"
+            },
+            "washer_job_state": {
+                "name": "Jobbstatus",
+                "state": {
+                    "ai_rinse": "AI-sk\u00f6ljning",
+                    "ai_spin": "AI-snurr",
+                    "ai_wash": "AI-tv\u00e4tt",
+                    "air_wash": "Lufttv\u00e4tt",
+                    "cooling": "Kyler",
+                    "delay_wash": "F\u00f6rdr\u00f6jd tv\u00e4tt",
+                    "drying": "Torkar",
+                    "finish": "Slutf\u00f6r",
+                    "freeze_protection": "Frysskydd",
+                    "none": "Ingen",
+                    "pre_wash": "F\u00f6rtv\u00e4tt",
+                    "rinse": "Sk\u00f6lj",
+                    "spin": "Snurra",
+                    "wash": "Tv\u00e4tta",
+                    "weight_sensing": "Viktavk\u00e4nning",
+                    "wrinkle_prevent": "Skrynkelreducering"
+                }
+            },
+            "washer_machine_state": {
+                "name": "Maskinens tillst\u00e5nd",
+                "state": {
+                    "pause": "Pausad",
+                    "run": "K\u00f6rs",
+                    "stop": "Stoppad"
+                }
+            },
+            "washer_mode": {
+                "name": "Tv\u00e4ttl\u00e4ge"
+            },
+            "washer_sub_job_state": {
+                "state": {
+                    "ai_rinse": "AI-sk\u00f6ljning",
+                    "ai_spin": "AI-snurr",
+                    "ai_wash": "AI-tv\u00e4tt",
+                    "air_wash": "Lufttv\u00e4tt",
+                    "cooling": "Kyler",
+                    "delay_wash": "F\u00f6rdr\u00f6jd tv\u00e4tt",
+                    "drying": "Torkar",
+                    "finish": "Slutf\u00f6r",
+                    "freeze_protection": "Frysskydd",
+                    "none": "Ingen",
+                    "pre_wash": "F\u00f6rtv\u00e4tt",
+                    "rinse": "Sk\u00f6lj",
+                    "spin": "Snurra",
+                    "wash": "Tv\u00e4tta",
+                    "weight_sensing": "Viktavk\u00e4nning",
+                    "wrinkle_prevent": "Skrynkelreducering"
+                }
+            },
+            "washer_sub_machine_state": {
+                "state": {
+                    "pause": "Pausad",
+                    "run": "K\u00f6rs",
+                    "stop": "Stoppad"
+                }
+            },
+            "water_consumption": {
+                "name": "Vattenf\u00f6rbrukning"
+            },
+            "water_filter_usage": {
+                "name": "Anv\u00e4ndning av vattenfilter"
+            },
+            "water_usage_current": {
+                "name": "Nuvarande vattenf\u00f6rbrukning"
+            },
+            "water_usage_day": {
+                "name": "Vattenf\u00f6rbrukningen idag"
+            },
+            "water_usage_month": {
+                "name": "Vattenf\u00f6rbrukningen denna m\u00e5nad"
+            },
+            "x_coordinate": {
+                "name": "X-koordinat"
+            },
+            "y_coordinate": {
+                "name": "Y-koordinat"
+            },
+            "z_coordinate": {
+                "name": "Z-koordinat"
+            }
+        },
+        "switch": {
+            "auto_cycle_link": {
+                "name": "Auto Cycle Link"
+            },
+            "bubble_soak": {
+                "name": "Bubble Soak"
+            },
+            "ice_maker": {
+                "name": "Iskuber"
+            },
+            "ice_maker_2": {
+                "name": "Ice Bites"
+            },
+            "keep_fresh_mode": {
+                "name": "H\u00e5ll-f\u00e4rskt-l\u00e4ge"
+            },
+            "power_cool": {
+                "name": "Snabbkylning"
+            },
+            "power_freeze": {
+                "name": "Snabbfrysning"
+            },
+            "sabbath_mode": {
+                "name": "Sabbatsl\u00e4ge"
+            },
+            "sanitize": {
+                "name": "Sanera"
+            },
+            "sound_effect": {
+                "name": "Ljudeffekt"
+            },
+            "wrinkle_prevent": {
+                "name": "Skrynkelskydd"
+            }
+        },
+        "vacuum": {
+            "vacuum": {
+                "state_attributes": {
+                    "fan_speed": {
+                        "state": {
+                            "normal": "Normal",
+                            "quiet": "Tyst"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "exceptions": {
+        "oauth2_implementation_unavailable": {
+            "message": "OAuth2-implementation kan ej n\u00e5s, f\u00f6rs\u00f6ker igen"
+        }
+    },
+    "issues": {
+        "deprecated_dhw": {
+            "description": "Sensorn {entity_name} (`{entity_id}') \u00e4r utfasad eftersom den har ersatts med en varmvattenberedarentitet.\n\nUppdatera dina kontrollpaneler och mallar s\u00e5 de anv\u00e4nder den nya varmvattenberedarentiteten och inaktivera sensorn f\u00f6r att \u00e5tg\u00e4rda problemet.",
+            "title": "Sensorer f\u00f6r varmvattenberedare utfasade"
+        },
+        "deprecated_dhw_scripts": {
+            "description": "Sensorn {entity_name} (`{entity_id}') \u00e4r utfasad eftersom den har ersatts med en varmvattenberedarentitet.\n\nSensorn anv\u00e4ndes i f\u00f6ljande automatiseringar eller skript:\n{items}\n\nUppdatera ovanst\u00e5ende automatiseringar eller skript s\u00e5 de anv\u00e4nder den nya varmvattenberedarentiteten och inaktivera sensorn f\u00f6r att \u00e5tg\u00e4rda problemet.",
+            "title": "Sensorer f\u00f6r varmvattenberedare utfasade"
+        },
+        "deprecated_media_player": {
+            "description": "Sensorn {entity_name} (`{entity_id}`) \u00e4r utfasad eftersom den har ersatts med en mediaspelarentitet.\n\nUppdatera dina kontrollpaneler och mallar med den nya mediaspelarentiteten och inaktivera sedan sensorn f\u00f6r att \u00e5tg\u00e4rda problemet.",
+            "title": "Sensorer f\u00f6r mediaspelare \u00e4r utfasade"
+        },
+        "deprecated_media_player_scripts": {
+            "description": "Sensorn {entity_name} (`{entity_id}`) \u00e4r utfasad eftersom den har ersatts med en mediaspelarentitet.\n\nSensorn anv\u00e4ndes i f\u00f6ljande automatiseringar eller skript: \n{items} \n\nUppdatera ovanst\u00e5ende automatiseringar eller skript med den nya mediaspelarentiteten och inaktivera sedan sensorn f\u00f6r att \u00e5tg\u00e4rda problemet.",
+            "title": "Utfasad sensor uppt\u00e4cktes i vissa automatiseringar eller skript"
+        },
+        "deprecated_switch_appliance": {
+            "description": "Brytaren `{entity_id}` \u00e4r utfasad eftersom \u00e5tg\u00e4rderna inte fungerade, s\u00e5 den har ersatts med en bin\u00e4r sensor ist\u00e4llet. \n\nUppdatera dina kontrollpaneler och mallar i enlighet med detta och inaktivera sedan denna entitet f\u00f6r att \u00e5tg\u00e4rda problemet.",
+            "title": "Brytare f\u00f6r apparater utfasad"
+        },
+        "deprecated_switch_appliance_scripts": {
+            "description": "Brytaren `{entity_id}` \u00e4r utfasad eftersom \u00e5tg\u00e4rderna inte fungerade, s\u00e5 den har ersatts med en bin\u00e4r sensor ist\u00e4llet. \n \nBrytaren anv\u00e4ndes i f\u00f6ljande automatiseringar eller skript: \n{items} \n\nAnv\u00e4nd den nya bin\u00e4ra sensorn i ovanst\u00e5ende automatiseringar eller skript och inaktivera sedan brytaren f\u00f6r att \u00e5tg\u00e4rda problemet.",
+            "title": "Brytare f\u00f6r apparater utfasad"
+        },
+        "deprecated_switch_dhw": {
+            "description": "Brytaren `{entity_id}' \u00e4r utfasad och en v\u00e4rmepumpsentitet har lagts till f\u00f6r att ers\u00e4tta den.\n\nUppdatera dina kontrollpaneler och mallar s\u00e5 de anv\u00e4nder den nya v\u00e4rmepumpsentiteten och inaktivera brytaren f\u00f6r att \u00e5tg\u00e4rda problemet.",
+            "title": "V\u00e4rmepumpsbrytare utfasad"
+        },
+        "deprecated_switch_dhw_scripts": {
+            "description": "Brytaren `{entity_id}' \u00e4r utfasad och en varmvattenberedarentitet har lagts till f\u00f6r att ers\u00e4tta den.\n\nBrytaren anv\u00e4ndes i f\u00f6ljande automatiseringar eller skript:\n{items}\n\nUppdatera ovanst\u00e5ende automatiseringar eller skript s\u00e5 de anv\u00e4nder den nya varmvattenberedarentiteten och inaktivera brytaren f\u00f6r att \u00e5tg\u00e4rda problemet.",
+            "title": "V\u00e4rmepumpsbrytare utfasad"
+        },
+        "deprecated_switch_media_player": {
+            "description": "Brytaren `{entity_id}` \u00e4r utfasad och en mediaspelarentitet har lagts till f\u00f6r att ers\u00e4tta den.\n \nUppdatera dina kontrollpaneler och mallar i enlighet med detta och inaktivera brytaren f\u00f6r att \u00e5tg\u00e4rda problemet.",
+            "title": "Brytare f\u00f6r apparater utfasad"
+        },
+        "deprecated_switch_media_player_scripts": {
+            "description": "Brytaren `{entity_id}` \u00e4r utfasad och en mediaspelarentitet har lagts till f\u00f6r att ers\u00e4tta den. \n \nBrytaren anv\u00e4ndes i f\u00f6ljande automatiseringar eller skript: \n{items} \n\nAnv\u00e4nd den nya mediaspelarentiteten i ovanst\u00e5ende automatiseringar eller skript och inaktivera sedan brytaren f\u00f6r att \u00e5tg\u00e4rda problemet.",
+            "title": "Brytare f\u00f6r apparater utfasad"
+        }
+    }
+}

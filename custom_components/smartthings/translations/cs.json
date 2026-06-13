@@ -1,0 +1,1169 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "\u00da\u010det je ji\u017e nastaven",
+            "authorize_url_timeout": "\u010casov\u00fd limit p\u0159i generov\u00e1n\u00ed autoriza\u010dn\u00ed adresy URL vypr\u0161el.",
+            "cloud_not_enabled": "Ujist\u011bte se, \u017ee spou\u0161t\u00edte Home Assistanta s povolen\u00fdm \"{default_config}\" v configuration.yaml.",
+            "missing_configuration": "Komponenta nen\u00ed nastavena. Postupujte podle dokumentace.",
+            "missing_scopes": "Ov\u011b\u0159en\u00ed se nezda\u0159ilo. Ujist\u011bte se, \u017ee jste ud\u011blili v\u0161echna po\u017eadovan\u00e1 opr\u00e1vn\u011bn\u00ed.",
+            "no_url_available": "Nen\u00ed dostupn\u00e1 \u017e\u00e1dn\u00e1 URL. Informace o t\u00e9to chyb\u011b naleznete [v sekci n\u00e1pov\u011bdy]({docs_url})",
+            "oauth_error": "P\u0159ijata neplatn\u00e1 data tokenu.",
+            "oauth_failed": "Chyba p\u0159i z\u00edsk\u00e1v\u00e1n\u00ed p\u0159\u00edstupov\u00e9ho tokenu.",
+            "oauth_implementation_unavailable": "Aktu\u00e1ln\u011b nejsou dostupn\u00e9 \u017e\u00e1dn\u00e9 implementace OAuth2.",
+            "oauth_timeout": "\u010casov\u00fd limit p\u0159i \u0159e\u0161en\u00ed tokenu OAuth vypr\u0161el.",
+            "oauth_unauthorized": "Chyba autorizace OAuth p\u0159i z\u00edsk\u00e1v\u00e1n\u00ed p\u0159\u00edstupov\u00e9ho tokenu.",
+            "reauth_account_mismatch": "Ov\u011b\u0159en\u00fd \u00fa\u010det neodpov\u00edd\u00e1 \u00fa\u010dtu, kter\u00fd m\u00e1 b\u00fdt znovu ov\u011b\u0159en. P\u0159ihlaste se pomoc\u00ed spr\u00e1vn\u00e9ho \u00fa\u010dtu a vyberte spr\u00e1vn\u00e9 um\u00edst\u011bn\u00ed.",
+            "reauth_location_mismatch": "Ov\u011b\u0159en\u00e9 um\u00edst\u011bn\u00ed neodpov\u00edd\u00e1 um\u00edst\u011bn\u00ed, kter\u00e9 m\u00e1 b\u00fdt znovu ov\u011b\u0159eno. P\u0159ihlaste se pomoc\u00ed spr\u00e1vn\u00e9ho \u00fa\u010dtu a vyberte spr\u00e1vn\u00e9 um\u00edst\u011bn\u00ed.",
+            "reauth_successful": "Op\u011btovn\u00e9 ov\u011b\u0159en\u00ed bylo \u00fasp\u011b\u0161n\u00e9"
+        },
+        "error": {
+            "already_configured": "\u00da\u010det je ji\u017e nastaven"
+        },
+        "initiate_flow": {
+            "user": "P\u0159idat \u00fa\u010det"
+        },
+        "step": {
+            "oauth_discovery": {
+                "description": "Home Assistant nalezl ve va\u0161\u00ed s\u00edti za\u0159\u00edzen\u00ed SmartThings. Stiskn\u011bte **Odeslat** a pokra\u010dujte v nastavov\u00e1n\u00ed SmartThings."
+            },
+            "pick_implementation": {
+                "data": {
+                    "implementation": "P\u0159ihla\u0161ovac\u00ed \u00fadaje aplikace"
+                },
+                "data_description": {
+                    "implementation": "P\u0159ihla\u0161ovac\u00ed \u00fadaje, kter\u00e9 chcete pou\u017e\u00edt k ov\u011b\u0159en\u00ed."
+                },
+                "title": "Vybrat metodu ov\u011b\u0159en\u00ed"
+            },
+            "reauth_confirm": {
+                "description": "Integrace SmartThings pot\u0159ebuje znovu ov\u011b\u0159it v\u00e1\u0161 \u00fa\u010det",
+                "title": "Platnost ov\u011b\u0159en\u00ed pro {name} vypr\u0161ela"
+            }
+        }
+    },
+    "entity": {
+        "binary_sensor": {
+            "acceleration": {
+                "name": "Zrychlen\u00ed"
+            },
+            "child_lock": {
+                "name": "D\u011btsk\u00e1 pojistka"
+            },
+            "cooktop_operating_state": {
+                "name": "Provozn\u00ed stav"
+            },
+            "cool_select_plus_door": {
+                "name": "Dve\u0159e CoolSelect+"
+            },
+            "cooler_door": {
+                "name": "Dve\u0159e chladni\u010dky"
+            },
+            "door": {
+                "name": "Dve\u0159e"
+            },
+            "dryer_wrinkle_prevent_active": {
+                "name": "Prevence poma\u010dk\u00e1n\u00ed je aktivn\u00ed"
+            },
+            "filter_status": {
+                "name": "Stav filtru"
+            },
+            "freezer_door": {
+                "name": "Dve\u0159e mrazni\u010dky"
+            },
+            "keep_fresh_mode_active": {
+                "name": "Re\u017eim Udr\u017eov\u00e1n\u00ed \u010derstv\u00e9ho stavu aktivn\u00ed"
+            },
+            "microfiber_filter_blockage": {
+                "name": "Zablokov\u00e1n\u00ed filtru"
+            },
+            "oven_cavity_status": {
+                "name": "Stav druh\u00e9 dutiny"
+            },
+            "remote_control": {
+                "name": "D\u00e1lkov\u00e9 ovl\u00e1d\u00e1n\u00ed"
+            },
+            "robot_cleaner_dust_bag": {
+                "name": "Pln\u00fd s\u00e1\u010dek na prach"
+            },
+            "stick_cleaner_dust_bag": {
+                "name": "Pln\u00fd s\u00e1\u010dek na prach"
+            },
+            "stick_cleaner_status": {
+                "name": "Ty\u010dov\u00fd \u010disti\u010d ve stanici"
+            },
+            "sub_remote_control": {
+                "name": "D\u00e1lkov\u00e9 ovl\u00e1d\u00e1n\u00ed horn\u00ed pra\u010dky"
+            },
+            "valve": {
+                "name": "Ventil"
+            }
+        },
+        "button": {
+            "cancel": {
+                "name": "Zru\u0161it"
+            },
+            "cancel_and_drain": {
+                "name": "Zru\u0161it a vypustit"
+            },
+            "pause": {
+                "name": "Pozastavit"
+            },
+            "reset_hepa_filter": {
+                "name": "Resetovat HEPA filtr"
+            },
+            "reset_hood_filter": {
+                "name": "Resetovat filtr"
+            },
+            "reset_water_filter": {
+                "name": "Resetovat vodn\u00ed filtr"
+            },
+            "resume": {
+                "name": "Pokra\u010dovat"
+            },
+            "start": {
+                "name": "Spustit"
+            },
+            "stop": {
+                "name": "Zastavit"
+            }
+        },
+        "climate": {
+            "air_conditioner": {
+                "state_attributes": {
+                    "fan_mode": {
+                        "state": {
+                            "turbo": "Turbo"
+                        }
+                    },
+                    "preset_mode": {
+                        "state": {
+                            "long_wind": "Dlouh\u00fd v\u00edtr",
+                            "motion_direct": "P\u0159\u00edm\u00fd pohyb",
+                            "motion_indirect": "Nep\u0159\u00edm\u00fd pohyb",
+                            "quiet": "Tich\u00fd",
+                            "smart": "Smart Saver",
+                            "wind_free": "Bez v\u011btru",
+                            "wind_free_sleep": "Sp\u00e1nek bez v\u011btru"
+                        }
+                    }
+                }
+            }
+        },
+        "event": {
+            "button": {
+                "state": {
+                    "double": "Dvojit\u00e9",
+                    "down": "Dol\u016f",
+                    "down_2x": "Dol\u016f 2x",
+                    "down_3x": "Dol\u016f 3x",
+                    "down_4x": "Dol\u016f 4x",
+                    "down_5x": "Dol\u016f 5x",
+                    "down_6x": "Dol\u016f 6x",
+                    "down_hold": "Dr\u017een\u00ed dol\u016f",
+                    "held": "Dr\u017eeno",
+                    "pushed": "Stisknuto",
+                    "pushed_2x": "Stisknuto 2x",
+                    "pushed_3x": "Stisknuto 3x",
+                    "pushed_4x": "Stisknuto 4x",
+                    "pushed_5x": "Stisknuto 5x",
+                    "pushed_6x": "Stisknuto 6x",
+                    "swipe_down": "P\u0159ejet\u00ed dol\u016f",
+                    "swipe_left": "P\u0159ejet\u00ed vlevo",
+                    "swipe_right": "P\u0159ejet\u00ed vpravo",
+                    "swipe_up": "P\u0159ejet\u00ed nahoru",
+                    "up": "Nahoru",
+                    "up_2x": "Nahoru 2x",
+                    "up_3x": "Nahoru 3x",
+                    "up_4x": "Nahoru 4x",
+                    "up_5x": "Nahoru 5x",
+                    "up_6x": "Nahoru 6x",
+                    "up_hold": "Dr\u017een\u00ed nahoru"
+                }
+            }
+        },
+        "fan": {
+            "hood": {
+                "state_attributes": {
+                    "preset_mode": {
+                        "state": {
+                            "smart": "Chytr\u00fd"
+                        }
+                    }
+                }
+            }
+        },
+        "light": {
+            "light": {
+                "name": "Sv\u011btlo"
+            }
+        },
+        "media_player": {
+            "media_player": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "am": "DOP.",
+                            "analog1": "Analogov\u00fd 1",
+                            "analog2": "Analogov\u00fd 2",
+                            "analog3": "Analogov\u00fd 3",
+                            "aux": "AUX",
+                            "bluetooth": "Bluetooth",
+                            "cd": "CD",
+                            "coaxial": "Koaxi\u00e1ln\u00ed",
+                            "digital": "Digit\u00e1ln\u00ed",
+                            "digital_input": "Digit\u00e1ln\u00ed vstup",
+                            "digital_tv": "Digit\u00e1ln\u00ed TV",
+                            "fm": "FM",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "hdmi4": "HDMI 4",
+                            "hdmi5": "HDMI 5",
+                            "hdmi6": "HDMI 6",
+                            "melon": "Meloun",
+                            "network": "S\u00ed\u0165",
+                            "optical": "Optika",
+                            "phono": "Gramofon",
+                            "usb": "USB",
+                            "wifi": "Wi-Fi",
+                            "youtube": "YouTube"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "cool_select_plus_temperature": {
+                "name": "Teplota CoolSelect+"
+            },
+            "cooler_temperature": {
+                "name": "Teplota chladni\u010dky"
+            },
+            "freezer_temperature": {
+                "name": "Teplota mraz\u00e1ku"
+            },
+            "hood_fan_speed": {
+                "name": "Rychlost ventil\u00e1toru"
+            },
+            "target_temperature": {
+                "name": "C\u00edlov\u00e1 teplota"
+            },
+            "washer_rinse_cycles": {
+                "name": "Cykly oplachov\u00e1n\u00ed",
+                "unit_of_measurement": "cykl\u016f"
+            }
+        },
+        "select": {
+            "detergent_amount": {
+                "name": "D\u00e1vkovan\u00e9 mno\u017estv\u00ed prost\u0159edku",
+                "state": {
+                    "custom": "Vlastn\u00ed",
+                    "extra": "Extra",
+                    "less": "M\u00e9n\u011b",
+                    "none": "Vypnuto",
+                    "standard": "Standardn\u00ed"
+                }
+            },
+            "dust_filter_alarm": {
+                "name": "Prahov\u00e1 hodnota alarmu prachov\u00e9ho filtru",
+                "unit_of_measurement": "hodin"
+            },
+            "flexible_detergent_amount": {
+                "name": "Flexibiln\u00ed d\u00e1vkov\u00e1n\u00ed do p\u0159ihr\u00e1dek",
+                "state": {
+                    "custom": "Vlastn\u00ed",
+                    "extra": "Extra",
+                    "less": "M\u00e9n\u011b",
+                    "none": "Vypnuto",
+                    "standard": "Standardn\u00ed"
+                }
+            },
+            "lamp": {
+                "name": "Lampa",
+                "state": {
+                    "extra_high": "Extra vysok\u00fd",
+                    "high": "Vysok\u00fd",
+                    "low": "N\u00edzk\u00fd",
+                    "mid": "St\u0159edn\u00ed",
+                    "off": "Vypnuto",
+                    "on": "Zapnuto"
+                }
+            },
+            "operating_state": {
+                "state": {
+                    "pause": "Pozastaveno",
+                    "run": "B\u011b\u017e\u00ed",
+                    "stop": "Zastaveno"
+                }
+            },
+            "robot_cleaner_cleaning_type": {
+                "name": "Typ \u00faklidu",
+                "state": {
+                    "mop": "Mop",
+                    "mop_after_vacuum": "Mop po vys\u00e1v\u00e1n\u00ed",
+                    "vacuum": "Vys\u00e1v\u00e1n\u00ed",
+                    "vacuum_and_mop_together": "Vys\u00e1vat a mopovat najednou"
+                }
+            },
+            "robot_cleaner_driving_mode": {
+                "name": "Re\u017eim j\u00edzdy",
+                "state": {
+                    "area_then_walls": "Plocha a pak zdi",
+                    "quick_clean_zigzag_pattern": "Rychl\u00e9 vys\u00e1v\u00e1n\u00ed klikat\u00fdm vzorem",
+                    "walls_first": "Nejd\u0159\u00edve zdi"
+                }
+            },
+            "robot_cleaner_sound_mode": {
+                "name": "Re\u017eim zvuku",
+                "state": {
+                    "mute": "Ztlumit",
+                    "tone": "T\u00f3n",
+                    "voice": "Hlas"
+                }
+            },
+            "robot_cleaner_water_spray_level": {
+                "name": "Hladina vody",
+                "state": {
+                    "high": "Vysok\u00fd",
+                    "low": "N\u00edzk\u00fd",
+                    "medium": "St\u0159edn\u00ed",
+                    "moderate_high": "St\u0159edn\u011b vysok\u00fd",
+                    "moderate_low": "St\u0159edn\u011b n\u00edzk\u00fd"
+                }
+            },
+            "selected_zone": {
+                "name": "Vybran\u00e1 z\u00f3na",
+                "state": {
+                    "all": "V\u0161e",
+                    "lower": "Ni\u017e\u0161\u00ed",
+                    "none": "\u017d\u00e1dn\u00e1",
+                    "upper": "Vy\u0161\u0161\u00ed"
+                }
+            },
+            "soil_level": {
+                "name": "\u00darove\u0148 p\u016fdy",
+                "state": {
+                    "down": "Dole",
+                    "extra_heavy": "Extra t\u011b\u017ek\u00e1",
+                    "extra_light": "Extra lehk\u00e1",
+                    "heavy": "T\u011b\u017ek\u00e1",
+                    "light": "Lehk\u00e1",
+                    "none": "\u017d\u00e1dn\u00e1",
+                    "normal": "Norm\u00e1ln\u00ed",
+                    "up": "Naho\u0159e"
+                }
+            },
+            "sound_detection_sensitivity": {
+                "name": "Citlivost detekce zvuku",
+                "state": {
+                    "high": "Vysok\u00fd",
+                    "low": "N\u00edzk\u00fd",
+                    "medium": "St\u0159edn\u00ed"
+                }
+            },
+            "spin_level": {
+                "name": "\u00darove\u0148 odst\u0159ed\u011bn\u00ed",
+                "state": {
+                    "1000": "1000",
+                    "1200": "1200",
+                    "1400": "1400",
+                    "1600": "1600",
+                    "200": "200",
+                    "400": "400",
+                    "600": "600",
+                    "800": "800",
+                    "delicate": "Jemn\u00e9",
+                    "extra_high": "Extra vysok\u00e9",
+                    "extra_low": "Extra n\u00edzk\u00e9",
+                    "high": "Vysok\u00fd",
+                    "low": "N\u00edzk\u00fd",
+                    "medium": "St\u0159edn\u00ed",
+                    "no_spin": "\u017d\u00e1dn\u00e9 odst\u0159ed\u011bn\u00ed",
+                    "none": "\u017d\u00e1dn\u00e9",
+                    "rinse_hold": "P\u0159idr\u017een\u00ed oplachov\u00e1n\u00ed"
+                }
+            },
+            "water_temperature": {
+                "name": "Teplota vody",
+                "state": {
+                    "20": "20",
+                    "30": "30",
+                    "40": "40",
+                    "50": "50",
+                    "60": "60",
+                    "65": "65",
+                    "70": "70",
+                    "75": "75",
+                    "80": "80",
+                    "90": "90",
+                    "95": "95",
+                    "cold": "Studen\u00e1",
+                    "cool": "Chlazen\u00ed",
+                    "eco_warm": "ECO tepl\u00e1",
+                    "extra_hot": "Extra hork\u00e1",
+                    "extra_low": "Extra n\u00edzk\u00e1",
+                    "high": "Vysok\u00fd",
+                    "hot": "Hork\u00e1",
+                    "low": "N\u00edzk\u00fd",
+                    "medium": "St\u0159edn\u00ed",
+                    "medium_low": "St\u0159edn\u011b n\u00edzk\u00e1",
+                    "none": "\u017d\u00e1dn\u00e1",
+                    "semi_hot": "\u010c\u00e1ste\u010dn\u011b hork\u00e1",
+                    "tap_cold": "Kohoutkov\u00e1 studen\u00e1",
+                    "warm": "Tepl\u00e1"
+                }
+            },
+            "zone_booster": {
+                "name": "Zv\u00fd\u0161en\u00ed z\u00f3ny",
+                "state": {
+                    "all": "V\u0161e",
+                    "left": "Vlevo",
+                    "none": "\u017d\u00e1dn\u00e1",
+                    "right": "Vpravo"
+                }
+            }
+        },
+        "sensor": {
+            "air_conditioner_mode": {
+                "name": "Re\u017eim klimatizace"
+            },
+            "air_quality": {
+                "name": "Kvalita vzduchu"
+            },
+            "alarm": {
+                "name": "Alarm",
+                "state": {
+                    "both": "Stroboskop a sir\u00e9na",
+                    "off": "Vypnuto",
+                    "siren": "Sir\u00e9na",
+                    "strobe": "Stroboskop"
+                }
+            },
+            "audio_volume": {
+                "name": "Hlasitost"
+            },
+            "body_mass_index": {
+                "name": "Index t\u011blesn\u00e9 hmotnosti"
+            },
+            "body_weight": {
+                "name": "T\u011blesn\u00e1 hmotnost"
+            },
+            "brightness_intensity": {
+                "name": "Intenzita jasu"
+            },
+            "carbon_monoxide_detector": {
+                "name": "Detektor oxidu uhelnat\u00e9ho",
+                "state": {
+                    "clear": "V po\u0159\u00e1dku",
+                    "detected": "Detekov\u00e1no",
+                    "tested": "Testov\u00e1no"
+                }
+            },
+            "completion_time": {
+                "name": "\u010cas dokon\u010den\u00ed"
+            },
+            "cooktop_operating_state": {
+                "name": "Provozn\u00ed stav",
+                "state": {
+                    "finished": "Dokon\u010deno",
+                    "paused": "Pozastaveno",
+                    "ready": "P\u0159ipraveno",
+                    "run": "B\u011b\u017e\u00ed"
+                }
+            },
+            "cooler_temperature": {
+                "name": "Teplota chladni\u010dky"
+            },
+            "dishwasher_job_state": {
+                "name": "Stav pr\u00e1ce",
+                "state": {
+                    "air_wash": "Myt\u00ed vzduchem",
+                    "cooling": "Chlazen\u00ed",
+                    "drying": "Su\u0161en\u00ed",
+                    "finish": "Dokon\u010dit",
+                    "pre_drain": "P\u0159edem vypustit",
+                    "pre_wash": "P\u0159edmyt\u00ed",
+                    "rinse": "Oplach",
+                    "spin": "Odst\u0159ed\u011bn\u00ed",
+                    "wash": "Myt\u00ed",
+                    "wrinkle_prevent": "Prevence poma\u010dk\u00e1n\u00ed"
+                }
+            },
+            "dishwasher_machine_state": {
+                "name": "Stav stroje",
+                "state": {
+                    "pause": "Pozastaveno",
+                    "run": "B\u011b\u017e\u00ed",
+                    "stop": "Zastaveno"
+                }
+            },
+            "diverter_valve_position": {
+                "name": "Poloha ventilu",
+                "state": {
+                    "room": "M\u00edstnost",
+                    "tank": "N\u00e1dr\u017e"
+                }
+            },
+            "dryer_job_state": {
+                "name": "Stav pr\u00e1ce",
+                "state": {
+                    "ai_drying": "AI su\u0161en\u00ed",
+                    "continuous_dehumidifying": "Pr\u016fb\u011b\u017en\u00e9 odvlh\u010dov\u00e1n\u00ed",
+                    "cooling": "Chlazen\u00ed",
+                    "dehumidifying": "Odvlh\u010dov\u00e1n\u00ed",
+                    "delay_wash": "Zpo\u017ed\u011bn\u00e9 pran\u00ed",
+                    "drying": "Su\u0161en\u00ed",
+                    "finished": "Dokon\u010deno",
+                    "freeze_protection": "Ochrana proti zamrznut\u00ed",
+                    "internal_care": "Vnit\u0159n\u00ed p\u00e9\u010de",
+                    "none": "\u017d\u00e1dn\u00e9",
+                    "refreshing": "Osv\u011b\u017eov\u00e1n\u00ed",
+                    "sanitizing": "Dezinfekce",
+                    "thawing_frozen_inside": "Rozmrazov\u00e1n\u00ed zmrzl\u00e9ho vnit\u0159ku",
+                    "weight_sensing": "V\u00e1\u017een\u00ed",
+                    "wrinkle_prevent": "Prevence poma\u010dk\u00e1n\u00ed"
+                }
+            },
+            "dryer_machine_state": {
+                "name": "Stav stroje",
+                "state": {
+                    "pause": "Pozastaveno",
+                    "run": "B\u011b\u017e\u00ed",
+                    "stop": "Zastaveno"
+                }
+            },
+            "dryer_mode": {
+                "name": "Re\u017eim su\u0161i\u010dky"
+            },
+            "energy_difference": {
+                "name": "Energetick\u00fd rozd\u00edl"
+            },
+            "energy_saved": {
+                "name": "\u00daspora energie"
+            },
+            "equivalent_carbon_dioxide": {
+                "name": "Ekvivalentn\u00ed oxid uhli\u010dit\u00fd"
+            },
+            "formaldehyde": {
+                "name": "Formaldehyd"
+            },
+            "freezer_temperature": {
+                "name": "Teplota mrazni\u010dky"
+            },
+            "gas_meter": {
+                "name": "Plynom\u011br"
+            },
+            "gas_meter_calorific": {
+                "name": "V\u00fdh\u0159evnost plynom\u011bru"
+            },
+            "gas_meter_time": {
+                "name": "\u010cas plynom\u011bru"
+            },
+            "heating_mode": {
+                "name": "Re\u017eim vyt\u00e1p\u011bn\u00ed ho\u0159\u00e1ku {burner_id}",
+                "state": {
+                    "boost": "Zv\u00fd\u0161it v\u00fdkon",
+                    "defrost": "Rozmrazit",
+                    "keep_warm": "Udr\u017eovat tepl\u00e9",
+                    "manual": "Ru\u010dn\u011b",
+                    "melt": "T\u00e1n\u00ed",
+                    "off": "Vypnuto",
+                    "quick_preheat": "Rychl\u00fd p\u0159edeh\u0159ev",
+                    "simmer": "Va\u0159en\u00ed"
+                }
+            },
+            "hood_filter_usage": {
+                "name": "Vyu\u017eit\u00ed filtru"
+            },
+            "infrared_level": {
+                "name": "\u00darove\u0148 infra\u010derven\u00e9ho z\u00e1\u0159en\u00ed"
+            },
+            "lighting_mode": {
+                "name": "Re\u017eim sv\u011btla aktivity"
+            },
+            "link_quality": {
+                "name": "Kvalita p\u0159ipojen\u00ed"
+            },
+            "manual_level": {
+                "name": "\u00darove\u0148 ho\u0159\u00e1ku {burner_id}"
+            },
+            "media_input_source": {
+                "name": "Vstupn\u00ed zdroj m\u00e9di\u00ed",
+                "state": {
+                    "am": "DOP.",
+                    "analog1": "Analogov\u00fd 1",
+                    "analog2": "Analogov\u00fd 2",
+                    "analog3": "Analogov\u00fd 3",
+                    "aux": "AUX",
+                    "bluetooth": "Bluetooth",
+                    "cd": "CD",
+                    "coaxial": "Koaxi\u00e1ln\u00ed",
+                    "digital": "Digit\u00e1ln\u00ed",
+                    "digitaltv": "Digit\u00e1ln\u00ed TV",
+                    "fm": "FM",
+                    "hdmi": "HDMI",
+                    "hdmi1": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "hdmi4": "HDMI 4",
+                    "hdmi5": "HDMI 5",
+                    "hdmi6": "HDMI 6",
+                    "melon": "Meloun",
+                    "network": "S\u00ed\u0165",
+                    "optical": "Optick\u00e1",
+                    "phono": "Gramofon",
+                    "usb": "USB",
+                    "wifi": "Wi-Fi",
+                    "youtube": "YouTube"
+                }
+            },
+            "media_playback_repeat": {
+                "name": "Opakov\u00e1n\u00ed p\u0159ehr\u00e1v\u00e1n\u00ed m\u00e9di\u00ed"
+            },
+            "media_playback_shuffle": {
+                "name": "N\u00e1hodn\u00e9 p\u0159ehr\u00e1v\u00e1n\u00ed m\u00e9di\u00ed"
+            },
+            "media_playback_status": {
+                "name": "Stav p\u0159ehr\u00e1v\u00e1n\u00ed m\u00e9di\u00ed"
+            },
+            "microfiber_filter_job_state": {
+                "name": "Stav pr\u00e1ce",
+                "state": {
+                    "bypassing": "Obch\u00e1zen\u00ed",
+                    "filtering": "Filtrov\u00e1n\u00ed",
+                    "none": "\u017d\u00e1dn\u00e9",
+                    "sensing": "V\u00e1\u017een\u00ed",
+                    "stopping": "Zastavov\u00e1n\u00ed",
+                    "waiting": "\u010cek\u00e1n\u00ed"
+                }
+            },
+            "microfiber_filter_operating_state": {
+                "name": "Provozn\u00ed stav",
+                "state": {
+                    "paused": "Pozastaveno",
+                    "ready": "P\u0159ipraveno",
+                    "running": "B\u011b\u017e\u00ed"
+                }
+            },
+            "odor_sensor": {
+                "name": "Senzor z\u00e1pachu"
+            },
+            "oven_completion_time_cavity_01": {
+                "name": "Doba dokon\u010den\u00ed druh\u00e9 dutiny"
+            },
+            "oven_job_state": {
+                "name": "Stav pr\u00e1ce",
+                "state": {
+                    "cleaning": "\u010ci\u0161t\u011bn\u00ed",
+                    "cooking": "Va\u0159en\u00ed",
+                    "cooling": "Chlazen\u00ed",
+                    "defrosting": "Rozmrazov\u00e1n\u00ed",
+                    "draining": "Vypou\u0161t\u011bn\u00ed",
+                    "fast_preheat": "Rychl\u00fd p\u0159edeh\u0159ev",
+                    "finished": "Dokon\u010deno",
+                    "preheat": "P\u0159edeh\u0159ev",
+                    "ready": "P\u0159ipraveno",
+                    "rinsing": "Oplachov\u00e1n\u00ed",
+                    "scheduled_end": "Pl\u00e1novan\u00fd konec",
+                    "scheduled_start": "Pl\u00e1novan\u00fd za\u010d\u00e1tek",
+                    "searing": "Op\u00e9k\u00e1n\u00ed",
+                    "sensing": "Sn\u00edm\u00e1n\u00ed",
+                    "stone_heating": "Vyt\u00e1p\u011bn\u00ed kamenem",
+                    "time_hold_preheat": "P\u0159edeh\u0159ev s \u010dasovou rezervou",
+                    "warming": "Zah\u0159\u00edv\u00e1n\u00ed"
+                }
+            },
+            "oven_job_state_cavity_01": {
+                "name": "Stav \u00fakolu druh\u00e9 dutiny",
+                "state": {
+                    "cleaning": "\u010ci\u0161t\u011bn\u00ed",
+                    "cooking": "Va\u0159en\u00ed",
+                    "cooling": "Chlazen\u00ed",
+                    "defrosting": "Rozmrazov\u00e1n\u00ed",
+                    "draining": "Vypou\u0161t\u011bn\u00ed",
+                    "fast_preheat": "Rychl\u00fd p\u0159edeh\u0159ev",
+                    "finished": "Dokon\u010deno",
+                    "preheat": "P\u0159edeh\u0159ev",
+                    "ready": "P\u0159ipraveno",
+                    "rinsing": "Oplachov\u00e1n\u00ed",
+                    "scheduled_end": "Pl\u00e1novan\u00fd konec",
+                    "scheduled_start": "Pl\u00e1novan\u00fd za\u010d\u00e1tek",
+                    "searing": "Op\u00e9k\u00e1n\u00ed",
+                    "sensing": "Sn\u00edm\u00e1n\u00ed",
+                    "stone_heating": "Vyt\u00e1p\u011bn\u00ed kamenem",
+                    "time_hold_preheat": "P\u0159edeh\u0159ev s \u010dasovou rezervou",
+                    "warming": "Zah\u0159\u00edv\u00e1n\u00ed"
+                }
+            },
+            "oven_machine_state": {
+                "name": "Stav stroje",
+                "state": {
+                    "paused": "Pozastaveno",
+                    "ready": "P\u0159ipraveno",
+                    "running": "B\u011b\u017e\u00ed"
+                }
+            },
+            "oven_machine_state_cavity_01": {
+                "name": "Stav stroje s druhou dutinou",
+                "state": {
+                    "paused": "Pozastaveno",
+                    "ready": "P\u0159ipraveno",
+                    "running": "B\u011b\u017e\u00ed"
+                }
+            },
+            "oven_mode": {
+                "name": "Re\u017eim trouby",
+                "state": {
+                    "bake": "Pe\u010den\u00ed",
+                    "bottom_heat": "Spodn\u00ed oh\u0159ev",
+                    "broil": "Grilov\u00e1n\u00ed",
+                    "convection_bake": "Konvek\u010dn\u00ed pe\u010den\u00ed",
+                    "convection_broil": "Konvek\u010dn\u00ed grilov\u00e1n\u00ed",
+                    "convection_roast": "Konvek\u010dn\u00ed pra\u017een\u00ed",
+                    "conventional": "Konven\u010dn\u00ed",
+                    "defrosting": "Rozmrazov\u00e1n\u00ed",
+                    "dehydrate": "Odvodn\u011bn\u00ed",
+                    "descale": "Odv\u00e1pn\u011bn\u00ed",
+                    "grill": "Gril",
+                    "heating": "Zah\u0159\u00edv\u00e1n\u00ed",
+                    "microwave": "Mikrovlnn\u00e1 trouba",
+                    "microwave_plus_convection": "Mikrovlnn\u00e1 trouba plus konvekce",
+                    "microwave_plus_grill": "Mikrovlnn\u00e1 trouba plus gril",
+                    "microwave_plus_hot_blast": "Mikrovlnn\u00e1 trouba plus hork\u00fd proud",
+                    "microwave_plus_hot_blast_2": "Mikrovlnn\u00e1 trouba plus hork\u00fd proud 2",
+                    "others": "Ostatn\u00ed",
+                    "proof": "D\u016fkaz",
+                    "rinse": "Oplach",
+                    "slim_middle": "St\u0159edn\u00ed",
+                    "slim_strong": "Siln\u00fd",
+                    "slow_cook": "Pomal\u00e9 va\u0159en\u00ed",
+                    "steam_bake": "Pe\u010den\u00ed v p\u00e1\u0159e",
+                    "steam_bottom_heat_plus_convection": "Spodn\u00ed oh\u0159ev p\u00e1ry plus konvekce",
+                    "steam_cook": "Va\u0159en\u00ed v p\u00e1\u0159e",
+                    "steam_roast": "Pe\u010den\u00ed v p\u00e1\u0159e",
+                    "strong_steam": "Siln\u00e1 p\u00e1ra",
+                    "warming": "Zah\u0159\u00edv\u00e1n\u00ed"
+                }
+            },
+            "oven_mode_cavity_01": {
+                "name": "Re\u017eim trouby s druhou dutinou",
+                "state": {
+                    "bake": "Pe\u010den\u00ed",
+                    "bottom_heat": "Spodn\u00ed oh\u0159ev",
+                    "broil": "Grilov\u00e1n\u00ed",
+                    "convection_bake": "Konvek\u010dn\u00ed pe\u010den\u00ed",
+                    "convection_broil": "Konvek\u010dn\u00ed grilov\u00e1n\u00ed",
+                    "convection_roast": "Konvek\u010dn\u00ed pra\u017een\u00ed",
+                    "conventional": "Konven\u010dn\u00ed",
+                    "defrosting": "Rozmrazov\u00e1n\u00ed",
+                    "dehydrate": "Odvodn\u011bn\u00ed",
+                    "descale": "Odv\u00e1pn\u011bn\u00ed",
+                    "grill": "Gril",
+                    "heating": "Zah\u0159\u00edv\u00e1n\u00ed",
+                    "microwave": "Mikrovlnn\u00e1 trouba",
+                    "microwave_plus_convection": "Mikrovlnn\u00e1 trouba plus konvekce",
+                    "microwave_plus_grill": "Mikrovlnn\u00e1 trouba plus gril",
+                    "microwave_plus_hot_blast": "Mikrovlnn\u00e1 trouba plus hork\u00fd proud",
+                    "microwave_plus_hot_blast_2": "Mikrovlnn\u00e1 trouba plus hork\u00fd proud 2",
+                    "others": "Ostatn\u00ed",
+                    "proof": "D\u016fkaz",
+                    "rinse": "Oplach",
+                    "slim_middle": "St\u0159edn\u00ed",
+                    "slim_strong": "Siln\u00fd",
+                    "slow_cook": "Pomal\u00e9 va\u0159en\u00ed",
+                    "steam_bake": "Pe\u010den\u00ed v p\u00e1\u0159e",
+                    "steam_bottom_heat_plus_convection": "Spodn\u00ed oh\u0159ev p\u00e1ry plus konvekce",
+                    "steam_cook": "Va\u0159en\u00ed v p\u00e1\u0159e",
+                    "steam_roast": "Pe\u010den\u00ed v p\u00e1\u0159e",
+                    "strong_steam": "Siln\u00e1 p\u00e1ra",
+                    "warming": "Zah\u0159\u00edv\u00e1n\u00ed"
+                }
+            },
+            "oven_setpoint": {
+                "name": "Nastaven\u00e1 hodnota"
+            },
+            "oven_setpoint_cavity_01": {
+                "name": "Nastaven\u00e1 hodnota druh\u00e9 dutiny"
+            },
+            "oven_temperature_cavity_01": {
+                "name": "Teplota druh\u00e9 dutiny"
+            },
+            "pm10_health_concern": {
+                "name": "Zdravotn\u00ed riziko PM10",
+                "state": {
+                    "good": "Dobr\u00e9",
+                    "hazardous": "Nebezpe\u010dn\u00e9",
+                    "moderate": "St\u0159edn\u00ed",
+                    "slightly_unhealthy": "M\u00edrn\u011b nezdrav\u00e9",
+                    "unhealthy": "Nezdrav\u00e9",
+                    "very_unhealthy": "Velmi nezdrav\u00e9"
+                }
+            },
+            "pm1_health_concern": {
+                "name": "Zdravotn\u00ed riziko PM1",
+                "state": {
+                    "good": "Dobr\u00e9",
+                    "hazardous": "Nebezpe\u010dn\u00e9",
+                    "moderate": "St\u0159edn\u00ed",
+                    "slightly_unhealthy": "M\u00edrn\u011b nezdrav\u00e9",
+                    "unhealthy": "Nezdrav\u00e9",
+                    "very_unhealthy": "Velmi nezdrav\u00e9"
+                }
+            },
+            "pm25_health_concern": {
+                "name": "Zdravotn\u00ed riziko PM2.5",
+                "state": {
+                    "good": "Dobr\u00e9",
+                    "hazardous": "Nebezpe\u010dn\u00e9",
+                    "moderate": "St\u0159edn\u00ed",
+                    "slightly_unhealthy": "M\u00edrn\u011b nezdrav\u00e9",
+                    "unhealthy": "Nezdrav\u00e9",
+                    "very_unhealthy": "Velmi nezdrav\u00e9"
+                }
+            },
+            "power_energy": {
+                "name": "Energie"
+            },
+            "power_source": {
+                "name": "Zdroj nap\u00e1jen\u00ed"
+            },
+            "refrigeration_setpoint": {
+                "name": "Nastaven\u00e1 hodnota"
+            },
+            "robot_cleaner_cleaning_mode": {
+                "name": "Re\u017eim \u00faklidu",
+                "state": {
+                    "auto": "Automaticky",
+                    "manual": "Ru\u010dn\u011b",
+                    "map": "Mapa",
+                    "part": "\u010c\u00e1ste\u010dn\u011b",
+                    "repeat": "Opakov\u00e1n\u00ed",
+                    "stop": "Zastavit"
+                }
+            },
+            "robot_cleaner_movement": {
+                "name": "Pohyb",
+                "state": {
+                    "after": "Po",
+                    "alarm": "Alarm",
+                    "charging": "Nab\u00edjen\u00ed",
+                    "cleaning": "\u00daklid",
+                    "homing": "J\u00edzda dom\u016f",
+                    "idle": "Ne\u010dinn\u00fd",
+                    "off": "Vypnuto",
+                    "pause": "Pozastaveno",
+                    "point": "Bod",
+                    "reserve": "Rezerva",
+                    "washing_mop": "Myc\u00ed mop"
+                }
+            },
+            "robot_cleaner_turbo_mode": {
+                "name": "Re\u017eim Turbo",
+                "state": {
+                    "extra_silence": "Extra tich\u00fd",
+                    "off": "Vypnuto",
+                    "on": "Zapnuto",
+                    "silence": "Tich\u00e9"
+                }
+            },
+            "smoke_detector": {
+                "name": "Detektor kou\u0159e",
+                "state": {
+                    "clear": "V po\u0159\u00e1dku",
+                    "detected": "Detekov\u00e1no",
+                    "tested": "Testov\u00e1no"
+                }
+            },
+            "stick_cleaner_dust_bag_usage": {
+                "name": "Cykly s\u00e1\u010dk\u016f na prach",
+                "unit_of_measurement": "cykl\u016f"
+            },
+            "stick_cleaner_dustbin_last_emptied": {
+                "name": "Naposledy vypr\u00e1zdn\u011bno"
+            },
+            "stick_cleaner_operating_state": {
+                "state": {
+                    "emptying_dustbin": "Vyprazd\u0148ov\u00e1n\u00ed z\u00e1sobn\u00edku na prach",
+                    "ready": "P\u0159ipraveno",
+                    "using_vacuum": "Pou\u017eit\u00ed vysava\u010de",
+                    "uv_cleaning": "UV \u010di\u0161t\u011bn\u00ed",
+                    "uv_paused": "UV pozastaveno"
+                }
+            },
+            "thermostat_cooling_setpoint": {
+                "name": "Nastaven\u00e1 hodnota chlazen\u00ed"
+            },
+            "thermostat_fan_mode": {
+                "name": "Re\u017eim ventil\u00e1toru"
+            },
+            "thermostat_heating_setpoint": {
+                "name": "Nastaven\u00e1 hodnota vyt\u00e1p\u011bn\u00ed"
+            },
+            "thermostat_mode": {
+                "name": "Re\u017eim"
+            },
+            "thermostat_operating_state": {
+                "name": "Provozn\u00ed stav"
+            },
+            "thermostat_setpoint": {
+                "name": "Nastaven\u00e1 hodnota"
+            },
+            "tv_channel": {
+                "name": "TV kan\u00e1l"
+            },
+            "tv_channel_name": {
+                "name": "N\u00e1zev TV kan\u00e1lu"
+            },
+            "uv_index": {
+                "name": "UV index"
+            },
+            "washer_job_state": {
+                "name": "Stav pr\u00e1ce",
+                "state": {
+                    "ai_rinse": "AI oplach",
+                    "ai_spin": "AI odst\u0159ed\u011bn\u00ed",
+                    "ai_wash": "AI myt\u00ed",
+                    "air_wash": "Myt\u00ed vzduchem",
+                    "cooling": "Chlazen\u00ed",
+                    "delay_wash": "Zpo\u017ed\u011bn\u00e9 pran\u00ed",
+                    "drying": "Su\u0161en\u00ed",
+                    "finish": "Dokon\u010dit",
+                    "freeze_protection": "Ochrana proti zamrznut\u00ed",
+                    "none": "\u017d\u00e1dn\u00e9",
+                    "pre_wash": "P\u0159edmyt\u00ed",
+                    "rinse": "Oplach",
+                    "spin": "Odst\u0159ed\u011bn\u00ed",
+                    "wash": "Myt\u00ed",
+                    "weight_sensing": "V\u00e1\u017een\u00ed",
+                    "wrinkle_prevent": "Prevence poma\u010dk\u00e1n\u00ed"
+                }
+            },
+            "washer_machine_state": {
+                "name": "Stav stroje",
+                "state": {
+                    "pause": "Pozastaveno",
+                    "run": "B\u011b\u017e\u00ed",
+                    "stop": "Zastaveno"
+                }
+            },
+            "washer_mode": {
+                "name": "Re\u017eim pra\u010dky"
+            },
+            "washer_sub_completion_time": {
+                "name": "Doba dokon\u010den\u00ed horn\u00ed pra\u010dky"
+            },
+            "washer_sub_job_state": {
+                "name": "Stav horn\u00ed pra\u010dky",
+                "state": {
+                    "ai_rinse": "AI oplach",
+                    "ai_spin": "AI odst\u0159ed\u011bn\u00ed",
+                    "ai_wash": "AI myt\u00ed",
+                    "air_wash": "Myt\u00ed vzduchem",
+                    "cooling": "Chlazen\u00ed",
+                    "delay_wash": "Zpo\u017ed\u011bn\u00e9 pran\u00ed",
+                    "drying": "Su\u0161en\u00ed",
+                    "finish": "Dokon\u010dit",
+                    "freeze_protection": "Ochrana proti zamrznut\u00ed",
+                    "none": "\u017d\u00e1dn\u00e9",
+                    "pre_wash": "P\u0159edmyt\u00ed",
+                    "rinse": "Oplach",
+                    "spin": "Odst\u0159ed\u011bn\u00ed",
+                    "wash": "Myt\u00ed",
+                    "weight_sensing": "V\u00e1\u017een\u00ed",
+                    "wrinkle_prevent": "Prevence poma\u010dk\u00e1n\u00ed"
+                }
+            },
+            "washer_sub_machine_state": {
+                "name": "Stav horn\u00ed pra\u010dky",
+                "state": {
+                    "pause": "Pozastaveno",
+                    "run": "B\u011b\u017e\u00ed",
+                    "stop": "Zastaveno"
+                }
+            },
+            "water_consumption": {
+                "name": "Spot\u0159eba vody"
+            },
+            "water_filter_usage": {
+                "name": "Pou\u017eit\u00ed vodn\u00edho filtru"
+            },
+            "water_usage_current": {
+                "name": "Aktu\u00e1ln\u00ed spot\u0159eba vody"
+            },
+            "water_usage_day": {
+                "name": "Spot\u0159eba vody dnes"
+            },
+            "water_usage_month": {
+                "name": "Spot\u0159eba vody tento m\u011bs\u00edc"
+            },
+            "x_coordinate": {
+                "name": "Sou\u0159adnice X"
+            },
+            "y_coordinate": {
+                "name": "Sou\u0159adnice Y"
+            },
+            "z_coordinate": {
+                "name": "Sou\u0159adnice Z"
+            }
+        },
+        "switch": {
+            "add_rinse": {
+                "name": "P\u0159idat oplach"
+            },
+            "auto_cycle_link": {
+                "name": "Auto Cycle Link"
+            },
+            "bubble_soak": {
+                "name": "Bublinkov\u00e9 nam\u00e1\u010den\u00ed"
+            },
+            "bypass_mode": {
+                "name": "Re\u017eim obejit\u00ed"
+            },
+            "display_lighting": {
+                "name": "Osv\u011btlen\u00ed displeje"
+            },
+            "do_not_disturb": {
+                "name": "Neru\u0161it"
+            },
+            "dry_plus": {
+                "name": "Dry plus"
+            },
+            "empty_dustbin": {
+                "name": "Vypr\u00e1zdnit z\u00e1sobn\u00edk na prach"
+            },
+            "heated_dry": {
+                "name": "Zah\u0159\u00e1t\u00e9 do sucha"
+            },
+            "high_temp_wash": {
+                "name": "Pran\u00ed p\u0159i vysok\u00e9 teplot\u011b"
+            },
+            "hot_air_dry": {
+                "name": "Su\u0161en\u00ed hork\u00fdm vzduchem"
+            },
+            "ice_maker": {
+                "name": "Kostky ledu"
+            },
+            "ice_maker_2": {
+                "name": "Kousky ledu"
+            },
+            "keep_fresh_mode": {
+                "name": "Re\u017eim udr\u017eov\u00e1n\u00ed \u010derstv\u00e9ho stavu"
+            },
+            "multi_tab": {
+                "name": "Multi-tab"
+            },
+            "power_cool": {
+                "name": "V\u00fdkonn\u00e9 chlazen\u00ed"
+            },
+            "power_freeze": {
+                "name": "V\u00fdkonn\u00e9 mrazen\u00ed"
+            },
+            "purify": {
+                "name": "Vy\u010distit"
+            },
+            "rinse_plus": {
+                "name": "Rinse plus"
+            },
+            "sabbath_mode": {
+                "name": "Re\u017eim Sabbath"
+            },
+            "sanitize": {
+                "name": "Dezinfikovat"
+            },
+            "sanitizing_wash": {
+                "name": "Dezinfek\u010dn\u00ed myt\u00ed"
+            },
+            "sound_detection": {
+                "name": "Detekce zvuku"
+            },
+            "sound_effect": {
+                "name": "Zvukov\u00fd efekt"
+            },
+            "speed_booster": {
+                "name": "Speed booster"
+            },
+            "steam_soak": {
+                "name": "Nam\u00e1\u010den\u00ed p\u00e1rou"
+            },
+            "storm_wash": {
+                "name": "Storm wash"
+            },
+            "wrinkle_prevent": {
+                "name": "Prevence poma\u010dk\u00e1n\u00ed"
+            }
+        },
+        "time": {
+            "do_not_disturb_end_time": {
+                "name": "\u010cas ukon\u010den\u00ed re\u017eimu Neru\u0161it"
+            },
+            "do_not_disturb_start_time": {
+                "name": "\u010cas zah\u00e1jen\u00ed re\u017eimu Neru\u0161it"
+            }
+        },
+        "vacuum": {
+            "vacuum": {
+                "state_attributes": {
+                    "fan_speed": {
+                        "state": {
+                            "maximum": "Maximum",
+                            "normal": "Norm\u00e1ln\u00ed",
+                            "quiet": "Tich\u00fd",
+                            "smart": "Chytr\u00fd"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "exceptions": {
+        "oauth2_implementation_unavailable": {
+            "message": "Implementace OAuth2 nen\u00ed dostupn\u00e1, pokus se opakuje"
+        },
+        "remote_control_status": {
+            "message": "Lze zm\u011bnit jen tehdy, kdy\u017e je povoleno d\u00e1lkov\u00e9 ovl\u00e1d\u00e1n\u00ed"
+        }
+    },
+    "issues": {
+        "deprecated_dhw": {
+            "description": "Senzor {entity_name} (\"{entity_id}\") je zastaral\u00fd, proto\u017ee byl nahrazen entitou oh\u0159\u00edva\u010de vody. Aktualizujte sv\u00e9 ovl\u00e1dac\u00ed panely a \u0161ablony tak, aby pou\u017e\u00edvaly novou entitu oh\u0159\u00edva\u010de vody, a deaktivujte senzor, abyste tento probl\u00e9m vy\u0159e\u0161ili.",
+            "title": "Senzory oh\u0159\u00edva\u010de vody jsou zastaral\u00e9"
+        },
+        "deprecated_dhw_scripts": {
+            "description": "Senzor {entity_name} (\"{entity_id}\") je zastaral\u00fd, proto\u017ee byl nahrazen entitou oh\u0159\u00edva\u010de vody.\n \nSenzor byl pou\u017eit v n\u00e1sleduj\u00edc\u00edch automatizac\u00edch nebo skriptech:\n{items}\n \nAktualizujte v\u00fd\u0161e uveden\u00e9 automatizace nebo skripty tak, aby pou\u017e\u00edvaly novou entitu oh\u0159\u00edva\u010de vody, a deaktivujte senzor, abyste tento probl\u00e9m vy\u0159e\u0161ili.",
+            "title": "Senzory oh\u0159\u00edva\u010de vody jsou zastaral\u00e9"
+        },
+        "deprecated_media_player": {
+            "description": "Senzor {entity_name} (\"{entity_id}\") je zastaral\u00fd, proto\u017ee byl nahrazen entitou p\u0159ehr\u00e1va\u010de m\u00e9di\u00ed.\n\nAktualizujte sv\u00e9 ovl\u00e1dac\u00ed panely a \u0161ablony, aby pou\u017e\u00edvaly novou entitu p\u0159ehr\u00e1va\u010de m\u00e9di\u00ed, a deaktivujte entitu, abyste tento probl\u00e9m vy\u0159e\u0161ili.",
+            "title": "Podpora senzor\u016f p\u0159ehr\u00e1va\u010de m\u00e9di\u00ed byla ukon\u010dena"
+        },
+        "deprecated_media_player_scripts": {
+            "description": "Senzor {entity_name} (\"{entity_id}\") je zastaral\u00fd, proto\u017ee byl nahrazen entitou media player.\n\nSenzor byl pou\u017eit v n\u00e1sleduj\u00edc\u00edch automatizac\u00edch nebo skriptech:\n{items}\n\nAktualizujte v\u00fd\u0161e uveden\u00e9 automatizace nebo skripty tak, aby pou\u017e\u00edvaly novou entitu media player, a deaktivujte tuto entitu, aby byl tento probl\u00e9m vy\u0159e\u0161en.",
+            "title": "V n\u011bkter\u00fdch automatizac\u00edch nebo skriptech byl zji\u0161t\u011bn zastaral\u00fd senzor"
+        },
+        "deprecated_switch_appliance": {
+            "description": "Sp\u00edna\u010d \"{entity_id}\" je zastaral\u00fd, proto\u017ee akce nefungovaly, tak\u017ee byl m\u00edsto n\u011bj nahrazen bin\u00e1rn\u00edm senzorem.\n\nPro opravu tohoto probl\u00e9mu odpov\u00eddaj\u00edc\u00edm zp\u016fsobem aktualizujte sv\u00e9 ovl\u00e1dac\u00ed panely, \u0161ablony a deaktivujte entitu.",
+            "title": "Sp\u00edna\u010d spot\u0159ebi\u010de je zastaral\u00fd"
+        },
+        "deprecated_switch_appliance_scripts": {
+            "description": "Sp\u00edna\u010d \"{entity_id}\" je zastaral\u00fd, proto\u017ee akce nefungovaly, a proto byl m\u00edsto n\u011bj pou\u017eit bin\u00e1rn\u00ed senzor.\n\nSp\u00edna\u010d byl pou\u017eit v n\u00e1sleduj\u00edc\u00edch automatizac\u00edch nebo skriptech:\n{items}\n\nPou\u017eijte nov\u00fd bin\u00e1rn\u00ed senzor ve v\u00fd\u0161e uveden\u00fdch automatizac\u00edch nebo skriptech a deaktivujte entitu, abyste tento probl\u00e9m vy\u0159e\u0161ili.",
+            "title": "Sp\u00edna\u010d spot\u0159ebi\u010de je zastaral\u00fd"
+        },
+        "deprecated_switch_dhw": {
+            "description": "Sp\u00edna\u010d \"{entity_id}\" je zastaral\u00fd a byla p\u0159id\u00e1na entita oh\u0159\u00edva\u010de vody, kter\u00e1 jej nahrazuje.\n\nAktualizujte odpov\u00eddaj\u00edc\u00edm zp\u016fsobem ovl\u00e1dac\u00ed panely a \u0161ablony a deaktivujte sp\u00edna\u010d, abyste tento probl\u00e9m vy\u0159e\u0161ili.",
+            "title": "Sp\u00edna\u010d tepeln\u00e9ho \u010derpadla je zastaral\u00fd"
+        },
+        "deprecated_switch_dhw_scripts": {
+            "description": "Sp\u00edna\u010d \"{entity_id}\" je zastaral\u00fd a byla p\u0159id\u00e1na entita oh\u0159\u00edva\u010de vody, kter\u00e1 jej nahrazuje.\n\nSp\u00edna\u010d byl pou\u017eit v n\u00e1sleduj\u00edc\u00edch automatizac\u00edch nebo skriptech:\n{items}\n\nPro vy\u0159e\u0161en\u00ed tohoto probl\u00e9mu pou\u017eijte novou entitu oh\u0159\u00edva\u010de vody ve v\u00fd\u0161e uveden\u00fdch automatizac\u00edch nebo skriptech a deaktivujte sp\u00edna\u010d.",
+            "title": "Sp\u00edna\u010d tepeln\u00e9ho \u010derpadla je zastaral\u00fd"
+        },
+        "deprecated_switch_media_player": {
+            "description": "Sp\u00edna\u010d \"{entity_id}\" je zastaral\u00fd a byla p\u0159id\u00e1na entita p\u0159ehr\u00e1va\u010de m\u00e9di\u00ed, kter\u00e1 jej nahrazuje.\n\nAktualizujte odpov\u00eddaj\u00edc\u00edm zp\u016fsobem sv\u00e9 ovl\u00e1dac\u00ed panely a \u0161ablony a deaktivujte sp\u00edna\u010d, abyste tento probl\u00e9m vy\u0159e\u0161ili.",
+            "title": "Sp\u00edna\u010d spot\u0159ebi\u010de je zastaral\u00fd"
+        },
+        "deprecated_switch_media_player_scripts": {
+            "description": "Sp\u00edna\u010d \"{entity_id}\" je zastaral\u00fd a byla p\u0159id\u00e1na entita p\u0159ehr\u00e1va\u010de m\u00e9di\u00ed, kter\u00e1 jej nahrad\u00ed.\n\nSp\u00edna\u010d byl pou\u017eit v n\u00e1sleduj\u00edc\u00edch automatizac\u00edch nebo skriptech:\n{items}\n\nPou\u017eijte novou entitu p\u0159ehr\u00e1va\u010de m\u00e9di\u00ed ve v\u00fd\u0161e uveden\u00fdch automatizac\u00edch nebo skriptech a deaktivujte sp\u00edna\u010d, abyste tento probl\u00e9m vy\u0159e\u0161ili.",
+            "title": "Sp\u00edna\u010d spot\u0159ebi\u010de je zastaral\u00fd"
+        }
+    }
+}

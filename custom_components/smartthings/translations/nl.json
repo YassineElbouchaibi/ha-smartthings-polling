@@ -1,0 +1,755 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Account is al geconfigureerd",
+            "cloud_not_enabled": "Zorg ervoor dat je Home Assistant uitvoert met `{default_config}` ingeschakeld in je configuration.yaml.",
+            "missing_configuration": "Integratie niet geconfigureerd. Raadpleeg de documentatie.",
+            "missing_scopes": "Authenticatie mislukt. Controleer of je alle vereiste machtigingen hebt toegekend.",
+            "no_url_available": "Geen URL beschikbaar. Voor informatie over deze fout, [raadpleeg de documentatie]({docs_url})",
+            "oauth_error": "Ongeldige tokengegevens ontvangen.",
+            "oauth_failed": "Fout bij het verkrijgen van toegangstoken.",
+            "oauth_implementation_unavailable": "Er zijn momenteel geen OAuth2-implementaties beschikbaar.",
+            "oauth_unauthorized": "OAuth autorisatiefout tijdens het verkrijgen van een toegangstoken.",
+            "reauth_account_mismatch": "Het geauthenticeerde account komt niet overeen met het account die opnieuw geauthenticeerd moet worden. Log in met het juiste account en kies de juiste locatie.",
+            "reauth_location_mismatch": "De geauthenticeerde locatie komt niet overeen met de locatie die opnieuw geauthenticeerd moet worden. Log in met het juiste account en kies de juiste locatie.",
+            "reauth_successful": "Herauthenticatie geslaagd"
+        },
+        "error": {
+            "already_configured": "Account is al geconfigureerd"
+        },
+        "initiate_flow": {
+            "user": "Account toevoegen"
+        },
+        "step": {
+            "pick_implementation": {
+                "data": {
+                    "implementation": "Inloggegevens van applicatie"
+                },
+                "data_description": {
+                    "implementation": "De inloggegevens waarmee u wilt authenticeren."
+                },
+                "title": "Kies een authenticatiemethode"
+            },
+            "reauth_confirm": {
+                "description": "De SmartThings integratie moet je account opnieuw verifi\u00ebren",
+                "title": "Authenticatie is verlopen voor {name}"
+            }
+        }
+    },
+    "entity": {
+        "binary_sensor": {
+            "acceleration": {
+                "name": "Versnelling"
+            },
+            "door": {
+                "name": "Deur"
+            },
+            "filter_status": {
+                "name": "Filterstatus"
+            },
+            "remote_control": {
+                "name": "Afstandsbediening"
+            },
+            "robot_cleaner_dust_bag": {
+                "name": "Stofzak vol"
+            },
+            "stick_cleaner_dust_bag": {
+                "name": "Stofzak vol"
+            },
+            "valve": {
+                "name": "Klep"
+            }
+        },
+        "button": {
+            "cancel": {
+                "name": "Annuleren"
+            },
+            "cancel_and_drain": {
+                "name": "Annuleren en afvoeren"
+            },
+            "pause": {
+                "name": "Pauzeren"
+            },
+            "reset_hood_filter": {
+                "name": "Filter resetten"
+            },
+            "resume": {
+                "name": "Hervatten"
+            },
+            "start": {
+                "name": "Starten"
+            },
+            "stop": {
+                "name": "Stoppen"
+            }
+        },
+        "event": {
+            "button": {
+                "state": {
+                    "double": "Dubbel",
+                    "swipe_down": "Veeg omlaag",
+                    "swipe_left": "Veeg naar links",
+                    "swipe_right": "Veeg naar rechts",
+                    "swipe_up": "Veeg omhoog"
+                }
+            }
+        },
+        "light": {
+            "light": {
+                "name": "Licht"
+            }
+        },
+        "media_player": {
+            "media_player": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "am": "AM",
+                            "analog1": "Analoog 1",
+                            "analog2": "Analoog 2",
+                            "analog3": "Analoog 3",
+                            "aux": "AUX",
+                            "bluetooth": "Bluetooth",
+                            "cd": "CD",
+                            "fm": "FM",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "hdmi4": "HDMI 4",
+                            "hdmi5": "HDMI 5",
+                            "hdmi6": "HDMI 6",
+                            "usb": "USB",
+                            "youtube": "YouTube"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "cooler_temperature": {
+                "name": "Koelkasttemperatuur"
+            },
+            "washer_rinse_cycles": {
+                "name": "Spoelcycli",
+                "unit_of_measurement": "cycli"
+            }
+        },
+        "select": {
+            "detergent_amount": {
+                "state": {
+                    "none": "Uit"
+                }
+            },
+            "flexible_detergent_amount": {
+                "state": {
+                    "none": "Uit"
+                }
+            },
+            "lamp": {
+                "state": {
+                    "high": "Hoog",
+                    "low": "Laag",
+                    "off": "Uit",
+                    "on": "Aan"
+                }
+            },
+            "operating_state": {
+                "state": {
+                    "pause": "Gepauzeerd",
+                    "run": "Actief",
+                    "stop": "Gestopt"
+                }
+            },
+            "robot_cleaner_cleaning_type": {
+                "state": {
+                    "mop": "Dweilen",
+                    "mop_after_vacuum": "Dweilen na het stofzuigen",
+                    "vacuum": "Stofzuiger"
+                }
+            },
+            "robot_cleaner_sound_mode": {
+                "name": "Geluidsmodus",
+                "state": {
+                    "mute": "Stil",
+                    "tone": "Toon",
+                    "voice": "Stem"
+                }
+            },
+            "robot_cleaner_water_spray_level": {
+                "name": "Waterpeil",
+                "state": {
+                    "high": "Hoog",
+                    "low": "Laag"
+                }
+            },
+            "soil_level": {
+                "state": {
+                    "normal": "Normaal"
+                }
+            },
+            "sound_detection_sensitivity": {
+                "name": "Gevoeligheid geluidsdetectie",
+                "state": {
+                    "high": "Hoog",
+                    "low": "Laag",
+                    "medium": "Gemiddeld"
+                }
+            },
+            "spin_level": {
+                "name": "Centrifuge snelheid",
+                "state": {
+                    "1000": "1000",
+                    "1200": "1200",
+                    "1400": "1400",
+                    "1600": "1600",
+                    "200": "200",
+                    "400": "400",
+                    "600": "600",
+                    "800": "800",
+                    "high": "Hoog",
+                    "low": "Laag",
+                    "medium": "Gemiddeld"
+                }
+            },
+            "water_temperature": {
+                "state": {
+                    "20": "20",
+                    "30": "30",
+                    "40": "40",
+                    "50": "50",
+                    "60": "60",
+                    "65": "65",
+                    "70": "70",
+                    "75": "75",
+                    "80": "80",
+                    "90": "90",
+                    "95": "95",
+                    "high": "Hoog",
+                    "low": "Laag",
+                    "medium": "Gemiddeld"
+                }
+            }
+        },
+        "sensor": {
+            "air_conditioner_mode": {
+                "name": "Airconditioner-modus"
+            },
+            "air_quality": {
+                "name": "Luchtkwaliteit"
+            },
+            "alarm": {
+                "name": "Alarm",
+                "state": {
+                    "both": "Flitsen en sirene",
+                    "off": "Uit",
+                    "siren": "Sirene",
+                    "strobe": "Flitsen"
+                }
+            },
+            "audio_volume": {
+                "name": "Volume"
+            },
+            "body_mass_index": {
+                "name": "Lichaamsmassa-index"
+            },
+            "body_weight": {
+                "name": "Lichaamsgewicht"
+            },
+            "carbon_monoxide_detector": {
+                "name": "Koolmonoxidemelder",
+                "state": {
+                    "clear": "Wissen",
+                    "detected": "Gedetecteerd",
+                    "tested": "Getest"
+                }
+            },
+            "cooktop_operating_state": {
+                "state": {
+                    "finished": "Afgerond",
+                    "paused": "Gepauzeerd",
+                    "ready": "Klaar",
+                    "run": "Actief"
+                }
+            },
+            "cooler_temperature": {
+                "name": "Koelkasttemperatuur"
+            },
+            "dishwasher_job_state": {
+                "name": "Taakstatus",
+                "state": {
+                    "air_wash": "Air wash",
+                    "cooling": "Koelen",
+                    "drying": "Drogen",
+                    "finish": "Voltooien",
+                    "pre_drain": "Afvoeren",
+                    "pre_wash": "Voorwas",
+                    "rinse": "Afspoelen",
+                    "spin": "Centrifugeren",
+                    "wash": "Wassen",
+                    "wrinkle_prevent": "Anti kreuk"
+                }
+            },
+            "dishwasher_machine_state": {
+                "name": "Machinestatus",
+                "state": {
+                    "pause": "Gepauzeerd",
+                    "run": "Actief",
+                    "stop": "Gestopt"
+                }
+            },
+            "dryer_job_state": {
+                "name": "Taakstatus",
+                "state": {
+                    "ai_drying": "AI drogen",
+                    "continuous_dehumidifying": "Continu ontvochtigen",
+                    "cooling": "Koelen",
+                    "dehumidifying": "Ontvochtigen",
+                    "delay_wash": "Was-uitstel",
+                    "drying": "Drogen",
+                    "finished": "Afgerond",
+                    "freeze_protection": "Vorstbeveiliging",
+                    "internal_care": "Internal care",
+                    "none": "Geen",
+                    "refreshing": "Opfrissen",
+                    "sanitizing": "Reinigen",
+                    "thawing_frozen_inside": "Bevroren binnenkant ontdooien",
+                    "weight_sensing": "Wegen",
+                    "wrinkle_prevent": "Anti kreuk"
+                }
+            },
+            "dryer_machine_state": {
+                "name": "Machinestatus",
+                "state": {
+                    "pause": "Gepauzeerd",
+                    "run": "Actief",
+                    "stop": "Gestopt"
+                }
+            },
+            "dryer_mode": {
+                "name": "Drogermodus"
+            },
+            "energy_difference": {
+                "name": "Energieverschil"
+            },
+            "energy_saved": {
+                "name": "Energie bespaard"
+            },
+            "equivalent_carbon_dioxide": {
+                "name": "Equivalent kooldioxide"
+            },
+            "gas_meter": {
+                "name": "Gasmeter"
+            },
+            "gas_meter_time": {
+                "name": "Gasmeter tijd"
+            },
+            "heating_mode": {
+                "state": {
+                    "defrost": "Ontdooien",
+                    "keep_warm": "Warmhouden",
+                    "manual": "Handmatig",
+                    "melt": "Smelten",
+                    "off": "Uit"
+                }
+            },
+            "hood_filter_usage": {
+                "name": "Gebruik van filter"
+            },
+            "infrared_level": {
+                "name": "Infraroodniveau"
+            },
+            "link_quality": {
+                "name": "Linkkwaliteit"
+            },
+            "media_input_source": {
+                "name": "Media-ingangsbron",
+                "state": {
+                    "am": "AM",
+                    "analog1": "Analoog 1",
+                    "analog2": "Analoog 2",
+                    "analog3": "Analoog 3",
+                    "aux": "AUX",
+                    "bluetooth": "Bluetooth",
+                    "cd": "CD",
+                    "coaxial": "Coaxiaal",
+                    "digital": "Digitaal",
+                    "digitaltv": "Digitale TV",
+                    "fm": "FM",
+                    "hdmi": "HDMI",
+                    "hdmi1": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "hdmi4": "HDMI 4",
+                    "hdmi5": "HDMI 5",
+                    "hdmi6": "HDMI 6",
+                    "melon": "Melon",
+                    "network": "Netwerk",
+                    "optical": "Optisch",
+                    "phono": "Phono",
+                    "usb": "USB",
+                    "wifi": "Wi-Fi",
+                    "youtube": "YouTube"
+                }
+            },
+            "microfiber_filter_job_state": {
+                "name": "Taakstatus",
+                "state": {
+                    "bypassing": "Bypassen",
+                    "filtering": "Filteren",
+                    "none": "Geen",
+                    "sensing": "Gewicht bepalen",
+                    "stopping": "Bezig met stoppen",
+                    "waiting": "Wachten"
+                }
+            },
+            "microfiber_filter_operating_state": {
+                "state": {
+                    "paused": "Gepauzeerd",
+                    "ready": "Klaar",
+                    "running": "Actief"
+                }
+            },
+            "odor_sensor": {
+                "name": "Geursensor"
+            },
+            "oven_job_state": {
+                "name": "Taakstatus",
+                "state": {
+                    "cleaning": "Schoonmaken",
+                    "cooking": "Koken",
+                    "cooling": "Koelen",
+                    "defrosting": "Ontdooien",
+                    "draining": "Afvoeren",
+                    "fast_preheat": "Snel voorverwarmen",
+                    "finished": "Afgerond",
+                    "preheat": "Voorverwarmen",
+                    "ready": "Gereed",
+                    "rinsing": "Spoelen",
+                    "scheduled_end": "Gepland einde",
+                    "scheduled_start": "Geplande start",
+                    "searing": "Schroeien",
+                    "sensing": "Aanvoelen",
+                    "time_hold_preheat": "Wachttijd voorverwarming",
+                    "warming": "Verwarmen"
+                }
+            },
+            "oven_job_state_cavity_01": {
+                "state": {
+                    "cleaning": "Schoonmaken",
+                    "cooking": "Koken",
+                    "cooling": "Koelen",
+                    "defrosting": "Ontdooien",
+                    "draining": "Afvoeren",
+                    "fast_preheat": "Snel voorverwarmen",
+                    "finished": "Afgerond",
+                    "preheat": "Voorverwarmen",
+                    "ready": "Gereed",
+                    "rinsing": "Spoelen",
+                    "scheduled_end": "Gepland einde",
+                    "scheduled_start": "Geplande start",
+                    "searing": "Schroeien",
+                    "sensing": "Aanvoelen",
+                    "time_hold_preheat": "Wachttijd voorverwarming",
+                    "warming": "Verwarmen"
+                }
+            },
+            "oven_machine_state": {
+                "name": "Machinestatus",
+                "state": {
+                    "paused": "Gepauzeerd",
+                    "ready": "Klaar",
+                    "running": "Actief"
+                }
+            },
+            "oven_machine_state_cavity_01": {
+                "state": {
+                    "paused": "Gepauzeerd",
+                    "ready": "Klaar",
+                    "running": "Actief"
+                }
+            },
+            "oven_mode": {
+                "name": "Ovenmodus",
+                "state": {
+                    "bake": "Bakken",
+                    "bottom_heat": "Onderwarmte",
+                    "broil": "Braden",
+                    "convection_bake": "Convectie bakken",
+                    "convection_broil": "Convectie braden",
+                    "convection_roast": "Convectie roosteren",
+                    "conventional": "Conventie",
+                    "defrosting": "Ontdooien",
+                    "dehydrate": "Drogen",
+                    "descale": "Ontkalken",
+                    "grill": "Grill",
+                    "heating": "Verwarmen",
+                    "microwave": "Magnetron",
+                    "microwave_plus_convection": "Magnetron plus convectie",
+                    "microwave_plus_grill": "Magnetron plus grill",
+                    "microwave_plus_hot_blast": "Magnetron plus hetelucht",
+                    "microwave_plus_hot_blast_2": "Magnetron plus hetelucht 2",
+                    "others": "Andere",
+                    "rinse": "Spoelen",
+                    "slow_cook": "Slow cook",
+                    "steam_bake": "Stoom bakken",
+                    "steam_bottom_heat_plus_convection": "Stoom onderwarmte plus convectie",
+                    "steam_cook": "Stoomkoken",
+                    "steam_roast": "Stoom gebraden",
+                    "strong_steam": "Sterke stoom",
+                    "warming": "Verwarmen"
+                }
+            },
+            "oven_mode_cavity_01": {
+                "state": {
+                    "bake": "Bakken",
+                    "bottom_heat": "Onderwarmte",
+                    "broil": "Braden",
+                    "convection_bake": "Convectie bakken",
+                    "convection_broil": "Convectie braden",
+                    "convection_roast": "Convectie roosteren",
+                    "conventional": "Conventie",
+                    "defrosting": "Ontdooien",
+                    "dehydrate": "Drogen",
+                    "descale": "Ontkalken",
+                    "grill": "Grill",
+                    "heating": "Verwarmen",
+                    "microwave": "Magnetron",
+                    "microwave_plus_convection": "Magnetron plus convectie",
+                    "microwave_plus_grill": "Magnetron plus grill",
+                    "microwave_plus_hot_blast": "Magnetron plus hetelucht",
+                    "microwave_plus_hot_blast_2": "Magnetron plus hetelucht 2",
+                    "others": "Andere",
+                    "rinse": "Spoelen",
+                    "slow_cook": "Slow cook",
+                    "steam_bake": "Stoom bakken",
+                    "steam_bottom_heat_plus_convection": "Stoom onderwarmte plus convectie",
+                    "steam_cook": "Stoomkoken",
+                    "steam_roast": "Stoom gebraden",
+                    "strong_steam": "Sterke stoom",
+                    "warming": "Verwarmen"
+                }
+            },
+            "pm10_health_concern": {
+                "state": {
+                    "good": "Goed",
+                    "hazardous": "Gevaarlijk",
+                    "moderate": "Gematigd",
+                    "slightly_unhealthy": "Licht ongezond",
+                    "unhealthy": "Ongezond",
+                    "very_unhealthy": "Zeer ongezond"
+                }
+            },
+            "pm1_health_concern": {
+                "state": {
+                    "good": "Goed",
+                    "hazardous": "Gevaarlijk",
+                    "moderate": "Gematigd",
+                    "slightly_unhealthy": "Licht ongezond",
+                    "unhealthy": "Ongezond",
+                    "very_unhealthy": "Zeer ongezond"
+                }
+            },
+            "pm25_health_concern": {
+                "state": {
+                    "good": "Goed",
+                    "hazardous": "Gevaarlijk",
+                    "moderate": "Gematigd",
+                    "slightly_unhealthy": "Licht ongezond",
+                    "unhealthy": "Ongezond",
+                    "very_unhealthy": "Zeer ongezond"
+                }
+            },
+            "power_source": {
+                "name": "Voeding"
+            },
+            "robot_cleaner_cleaning_mode": {
+                "name": "Schoonmaakmodus",
+                "state": {
+                    "auto": "Automatisch",
+                    "manual": "Handmatig",
+                    "map": "Kaart",
+                    "part": "Gedeeltelijk",
+                    "repeat": "Herhalen",
+                    "stop": "Stoppen"
+                }
+            },
+            "robot_cleaner_movement": {
+                "name": "Beweging",
+                "state": {
+                    "after": "Na",
+                    "alarm": "Alarm",
+                    "charging": "Opladen",
+                    "cleaning": "Schoonmaken",
+                    "homing": "Positioneren",
+                    "idle": "Inactief",
+                    "off": "Uit",
+                    "pause": "Gepauzeerd",
+                    "point": "Punt",
+                    "reserve": "Reserveren"
+                }
+            },
+            "robot_cleaner_turbo_mode": {
+                "name": "Turbo-modus",
+                "state": {
+                    "extra_silence": "Super stil",
+                    "off": "Uit",
+                    "on": "Aan",
+                    "silence": "Stil"
+                }
+            },
+            "smoke_detector": {
+                "name": "Rookmelder",
+                "state": {
+                    "clear": "Wissen",
+                    "detected": "Gedetecteerd",
+                    "tested": "Getest"
+                }
+            },
+            "stick_cleaner_operating_state": {
+                "state": {
+                    "ready": "Klaar"
+                }
+            },
+            "thermostat_fan_mode": {
+                "name": "Ventilatormodus"
+            },
+            "thermostat_mode": {
+                "name": "Modus"
+            },
+            "thermostat_operating_state": {
+                "name": "Bedrijfstoestand"
+            },
+            "tv_channel": {
+                "name": "Tv-zender"
+            },
+            "tv_channel_name": {
+                "name": "Naam tv-zender"
+            },
+            "uv_index": {
+                "name": "UV index"
+            },
+            "washer_job_state": {
+                "name": "Taakstatus",
+                "state": {
+                    "ai_rinse": "AI-spoeling",
+                    "ai_spin": "AI centrifugeren",
+                    "ai_wash": "AI wassen",
+                    "air_wash": "Air wash",
+                    "cooling": "Koelen",
+                    "delay_wash": "Was-uitstel",
+                    "drying": "Drogen",
+                    "finish": "Voltooien",
+                    "freeze_protection": "Vorstbeveiliging",
+                    "none": "Geen",
+                    "pre_wash": "Voorwas",
+                    "rinse": "Afspoelen",
+                    "spin": "Centrifugeren",
+                    "wash": "Wassen",
+                    "weight_sensing": "Wegen",
+                    "wrinkle_prevent": "Anti kreuk"
+                }
+            },
+            "washer_machine_state": {
+                "name": "Machinestatus",
+                "state": {
+                    "pause": "Gepauzeerd",
+                    "run": "Actief",
+                    "stop": "Gestopt"
+                }
+            },
+            "washer_mode": {
+                "name": "Wasmachine-modus"
+            },
+            "washer_sub_job_state": {
+                "state": {
+                    "ai_rinse": "AI-spoeling",
+                    "ai_spin": "AI centrifugeren",
+                    "ai_wash": "AI wassen",
+                    "air_wash": "Air wash",
+                    "cooling": "Koelen",
+                    "delay_wash": "Was-uitstel",
+                    "drying": "Drogen",
+                    "finish": "Voltooien",
+                    "freeze_protection": "Vorstbeveiliging",
+                    "none": "Geen",
+                    "pre_wash": "Voorwas",
+                    "rinse": "Afspoelen",
+                    "spin": "Centrifugeren",
+                    "wash": "Wassen",
+                    "weight_sensing": "Wegen",
+                    "wrinkle_prevent": "Anti kreuk"
+                }
+            },
+            "washer_sub_machine_state": {
+                "state": {
+                    "pause": "Gepauzeerd",
+                    "run": "Actief",
+                    "stop": "Gestopt"
+                }
+            },
+            "water_consumption": {
+                "name": "Waterverbruik"
+            },
+            "water_usage_current": {
+                "name": "Huidig waterverbruik"
+            },
+            "water_usage_day": {
+                "name": "Waterverbruik van vandaag"
+            },
+            "water_usage_month": {
+                "name": "Waterverbruik van deze maand"
+            },
+            "x_coordinate": {
+                "name": "X co\u00f6rdinaat"
+            },
+            "y_coordinate": {
+                "name": "Y co\u00f6rdinaat"
+            },
+            "z_coordinate": {
+                "name": "Z co\u00f6rdinaat"
+            }
+        },
+        "switch": {
+            "bypass_mode": {
+                "name": "Bypass mode"
+            },
+            "sound_detection": {
+                "name": "Geluidsdetectie"
+            },
+            "wrinkle_prevent": {
+                "name": "Kreukels voorkomen"
+            }
+        },
+        "time": {
+            "do_not_disturb_end_time": {
+                "name": "Niet storen tot"
+            },
+            "do_not_disturb_start_time": {
+                "name": "Niet storen vanaf"
+            }
+        },
+        "vacuum": {
+            "vacuum": {
+                "state_attributes": {
+                    "fan_speed": {
+                        "state": {
+                            "maximum": "Maximaal",
+                            "normal": "Normaal",
+                            "quiet": "Stil",
+                            "smart": "Slim"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "exceptions": {
+        "oauth2_implementation_unavailable": {
+            "message": "OAuth2-implementatie niet beschikbaar, wordt opnieuw geprobeerd."
+        },
+        "remote_control_status": {
+            "message": "Kan alleen worden gewijzigd wanneer de afstandsbediening is ingeschakeld"
+        }
+    }
+}

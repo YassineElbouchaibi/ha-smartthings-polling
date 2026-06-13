@@ -1,0 +1,165 @@
+{
+    "config": {
+        "abort": {
+            "oauth_implementation_unavailable": "Aucune impl\u00e9mentation OAuth2 n'est actuellement disponible."
+        },
+        "step": {
+            "pick_implementation": {
+                "data": {
+                    "implementation": "Identifiants d\u2019application"
+                },
+                "data_description": {
+                    "implementation": "Les identifiants que vous souhaitez utiliser pour vous authentifier."
+                }
+            }
+        }
+    },
+    "entity": {
+        "climate": {
+            "air_conditioner": {
+                "state_attributes": {
+                    "preset_mode": {
+                        "state": {
+                            "quiet": "Silencieux"
+                        }
+                    }
+                }
+            }
+        },
+        "light": {
+            "light": {
+                "name": "Lumi\u00e8re"
+            }
+        },
+        "number": {
+            "cool_select_plus_temperature": {
+                "name": "Temp\u00e9rature CoolSelect+"
+            },
+            "cooler_temperature": {
+                "name": "Temp\u00e9rature du frigo"
+            },
+            "freezer_temperature": {
+                "name": "Temp\u00e9rature du cong\u00e9lateur"
+            },
+            "hood_fan_speed": {
+                "name": "Vitesse du ventilateur"
+            }
+        },
+        "select": {
+            "lamp": {
+                "name": "Lampe",
+                "state": {
+                    "extra_high": "Tr\u00e8s haut",
+                    "high": "\u00c9lev\u00e9",
+                    "low": "Faible",
+                    "mid": "Moy",
+                    "off": "D\u00e9sactiv\u00e9",
+                    "on": "Activ\u00e9"
+                }
+            },
+            "soil_level": {
+                "name": "Niveau du sol",
+                "state": {
+                    "down": "Bas",
+                    "extra_heavy": "Tr\u00e8s lourd",
+                    "extra_light": "Tr\u00e8s l\u00e9ger",
+                    "heavy": "Lourd",
+                    "light": "L\u00e9ger",
+                    "none": "Aucune",
+                    "normal": "Normal",
+                    "up": "Haut"
+                }
+            },
+            "spin_level": {
+                "state": {
+                    "1600": "1600",
+                    "200": "200",
+                    "400": "400",
+                    "600": "600",
+                    "800": "800",
+                    "delicate": "D\u00e9licat",
+                    "extra_high": "Tr\u00e8s haut",
+                    "extra_low": "Tr\u00e8s bas",
+                    "high": "\u00c9lev\u00e9",
+                    "low": "Faible",
+                    "medium": "Moyen",
+                    "no_spin": "Aucun essorage",
+                    "none": "Aucun",
+                    "rinse_hold": "Pas de rin\u00e7age"
+                }
+            },
+            "water_temperature": {
+                "state": {
+                    "cold": "Froid",
+                    "none": "Aucun",
+                    "warm": "Chaud"
+                }
+            }
+        },
+        "sensor": {
+            "alarm": {
+                "name": "Alarme",
+                "state": {
+                    "both": "Flash et sir\u00e8ne",
+                    "off": "D\u00e9sactiv\u00e9",
+                    "siren": "Sir\u00e8ne",
+                    "strobe": "Flash"
+                }
+            },
+            "cooler_temperature": {
+                "name": "Temp\u00e9rature du frigo"
+            },
+            "diverter_valve_position": {
+                "name": "Position de la vanne",
+                "state": {
+                    "room": "Pi\u00e8ce",
+                    "tank": "R\u00e9servoir"
+                }
+            },
+            "dryer_job_state": {
+                "state": {
+                    "delay_wash": "D\u00e9part diff\u00e9r\u00e9",
+                    "none": "Inactif",
+                    "weight_sensing": "D\u00e9tection du poids"
+                }
+            },
+            "freezer_temperature": {
+                "name": "Temp\u00e9rature du cong\u00e9lateur"
+            },
+            "robot_cleaner_movement": {
+                "state": {
+                    "alarm": "Alarme"
+                }
+            },
+            "washer_job_state": {
+                "state": {
+                    "ai_rinse": "Rin\u00e7age (IA)",
+                    "ai_spin": "Essorage (IA)",
+                    "ai_wash": "Lavage (IA)",
+                    "delay_wash": "D\u00e9part diff\u00e9r\u00e9",
+                    "freeze_protection": "Anti-gel",
+                    "none": "Inactif",
+                    "weight_sensing": "D\u00e9tection du poids"
+                }
+            }
+        },
+        "switch": {
+            "sanitize": {
+                "name": "D\u00e9sinfecter"
+            }
+        }
+    },
+    "exceptions": {
+        "oauth2_implementation_unavailable": {
+            "message": "L'impl\u00e9mentation OAuth2 est indisponible, nouvelle tentative en cours."
+        }
+    },
+    "issues": {
+        "deprecated_switch_dhw": {
+            "title": "Commutateur pompe \u00e0 chaleur obsol\u00e8te"
+        },
+        "deprecated_switch_dhw_scripts": {
+            "title": "Commutateur pompe \u00e0 chaleur obsol\u00e8te"
+        }
+    }
+}

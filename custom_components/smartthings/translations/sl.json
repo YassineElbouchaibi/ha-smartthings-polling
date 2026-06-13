@@ -1,0 +1,111 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Ra\u010dun \u017ee nastavljen",
+            "missing_configuration": "Komponenta ni konfigurirana. Prosimo, upo\u0161tevajte dokumentacijo.",
+            "no_url_available": "URL ni na voljo. Za informacije o tej napaki [preverite razdelek s pomo\u010djo]({docs_url})",
+            "oauth_error": "Prejeti neveljavni podatki \u017eetona.",
+            "oauth_failed": "Napaka pri pridobivanju dostopnega \u017eetona.",
+            "oauth_unauthorized": "Napaka avtorizacije OAuth pri pridobivanju \u017eetona za dostop.",
+            "reauth_successful": "Ponovna avtentikacija je bila uspe\u0161na"
+        },
+        "error": {
+            "already_configured": "Ra\u010dun \u017ee nastavljen"
+        },
+        "step": {
+            "pick_implementation": {
+                "title": "Izberite na\u010din preverjanja pristnosti"
+            },
+            "reauth_confirm": {
+                "title": "Preverjanje pristnosti za {name} je poteklo"
+            }
+        }
+    },
+    "entity": {
+        "climate": {
+            "air_conditioner": {
+                "state_attributes": {
+                    "preset_mode": {
+                        "state": {
+                            "quiet": "Tiho"
+                        }
+                    }
+                }
+            }
+        },
+        "select": {
+            "operating_state": {
+                "state": {
+                    "stop": "Zaustavljeno"
+                }
+            }
+        },
+        "sensor": {
+            "alarm": {
+                "state": {
+                    "off": "Izklopljeno"
+                }
+            },
+            "dishwasher_machine_state": {
+                "state": {
+                    "pause": "Premor",
+                    "run": "V teku",
+                    "stop": "Zaustavljeno"
+                }
+            },
+            "dryer_machine_state": {
+                "state": {
+                    "pause": "Premor",
+                    "stop": "Zaustavljeno"
+                }
+            },
+            "oven_machine_state": {
+                "state": {
+                    "paused": "Premor"
+                }
+            },
+            "robot_cleaner_cleaning_mode": {
+                "state": {
+                    "auto": "Samodejno",
+                    "stop": "Zaustavi"
+                }
+            },
+            "robot_cleaner_movement": {
+                "state": {
+                    "charging": "Polnjenje",
+                    "idle": "Mirovanje",
+                    "off": "Izklopljeno",
+                    "pause": "Premor"
+                }
+            },
+            "robot_cleaner_turbo_mode": {
+                "state": {
+                    "off": "Izklopljeno",
+                    "on": "Vklopljeno"
+                }
+            },
+            "washer_machine_state": {
+                "state": {
+                    "pause": "Premor",
+                    "stop": "Zaustavljeno"
+                }
+            },
+            "washer_sub_machine_state": {
+                "state": {
+                    "stop": "Zaustavljeno"
+                }
+            }
+        },
+        "vacuum": {
+            "vacuum": {
+                "state_attributes": {
+                    "fan_speed": {
+                        "state": {
+                            "quiet": "Tiho"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

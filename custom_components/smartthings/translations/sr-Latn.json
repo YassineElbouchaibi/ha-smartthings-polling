@@ -1,0 +1,1169 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Nalog je ve\u0107 pode\u0161en",
+            "authorize_url_timeout": "Isteklo je vreme za generisanje URL  adrese za prijavu.",
+            "cloud_not_enabled": "Molimo vas da se uverite da pokre\u0107ete Home Assistant sa uklju\u010denim `{default_config}` u va\u0161oj configuration.yaml datoteci.",
+            "missing_configuration": "Komponenta nije pode\u0161ena. Molimo pratite uputstva u dokumentaciji.",
+            "missing_scopes": "Prijava nije uspela. Molimo vas da proverite da li ste odobrili sve potrebne dozvole.",
+            "no_url_available": "Adresa nije dostupna. Za informacije o ovoj gre\u0161ci, [pogledajte odeljak za pomo\u0107]({docs_url})",
+            "oauth_error": "Primljeni su neispravni podaci o tokenu.",
+            "oauth_failed": "Gre\u0161ka tokom dobijanja pristupnog tokena.",
+            "oauth_implementation_unavailable": "Trenutno nisu dostupne nijedne OAuth2 implementacije.",
+            "oauth_timeout": "Isteklo vreme za preuzimanje OAuth tokena.",
+            "oauth_unauthorized": "Gre\u0161ka pri OAuth odobravanju tokom dobijanja pristupnog tokena.",
+            "reauth_account_mismatch": "Prijavljeni nalog se ne poklapa sa nalogom za ponovnu prijavu. Molimo vas da se prijavite sa ispravnim nalogom i odaberete ta\u010dnu lokaciju.",
+            "reauth_location_mismatch": "Prijavljena lokacija se ne poklapa sa lokacijom za ponovnu prijavu. Molimo vas da se prijavite sa ispravnim nalogom i odaberete ta\u010dnu lokaciju.",
+            "reauth_successful": "Ponovna prijava je uspe\u0161na"
+        },
+        "error": {
+            "already_configured": "Nalog je ve\u0107 pode\u0161en"
+        },
+        "initiate_flow": {
+            "user": "Dodajte nalog"
+        },
+        "step": {
+            "oauth_discovery": {
+                "description": "Home Assistant je prona\u0161ao SmartThings ure\u0111aj na va\u0161oj mre\u017ei. Pritisnite **Potvrdite** da nastavite sa pode\u0161avanjem SmartThings\u2011a."
+            },
+            "pick_implementation": {
+                "data": {
+                    "implementation": "Pristupni podaci aplikacije"
+                },
+                "data_description": {
+                    "implementation": "Pristupni podaci koje \u017eelite da koristite za prijavu."
+                },
+                "title": "Izaberite na\u010din prijave"
+            },
+            "reauth_confirm": {
+                "description": "SmartThings integracija mora ponovo da prijavi va\u0161 nalog",
+                "title": "Prijava je istekla za {name}"
+            }
+        }
+    },
+    "entity": {
+        "binary_sensor": {
+            "acceleration": {
+                "name": "Ubrzanje"
+            },
+            "child_lock": {
+                "name": "De\u010dija za\u0161tita"
+            },
+            "cooktop_operating_state": {
+                "name": "Radno stanje"
+            },
+            "cool_select_plus_door": {
+                "name": "Vrata CoolSelect+"
+            },
+            "cooler_door": {
+                "name": "Vrata fri\u017eidera"
+            },
+            "door": {
+                "name": "Vrata"
+            },
+            "dryer_wrinkle_prevent_active": {
+                "name": "Aktivna za\u0161tita od gu\u017evanja"
+            },
+            "filter_status": {
+                "name": "Status filtera"
+            },
+            "freezer_door": {
+                "name": "Vrata zamrziva\u010da"
+            },
+            "keep_fresh_mode_active": {
+                "name": "Re\u017eim o\u010duvanja sve\u017eine je aktivan"
+            },
+            "microfiber_filter_blockage": {
+                "name": "Za\u010depljenje filtra"
+            },
+            "oven_cavity_status": {
+                "name": "Status druge komore"
+            },
+            "remote_control": {
+                "name": "Daljinski upravlja\u010d"
+            },
+            "robot_cleaner_dust_bag": {
+                "name": "Vre\u0107a za pra\u0161inu je puna"
+            },
+            "stick_cleaner_dust_bag": {
+                "name": "Vre\u0107a za pra\u0161inu je puna"
+            },
+            "stick_cleaner_status": {
+                "name": "\u0160tapni usisiva\u010d u stanici"
+            },
+            "sub_remote_control": {
+                "name": "Daljinsko upravljanje gornjom ma\u0161inom za pranje"
+            },
+            "valve": {
+                "name": "Ventil"
+            }
+        },
+        "button": {
+            "cancel": {
+                "name": "Otka\u017eite"
+            },
+            "cancel_and_drain": {
+                "name": "Otka\u017eite i ispraznite"
+            },
+            "pause": {
+                "name": "Pauza"
+            },
+            "reset_hepa_filter": {
+                "name": "Resetuj HEPA filter"
+            },
+            "reset_hood_filter": {
+                "name": "Resetuj filter"
+            },
+            "reset_water_filter": {
+                "name": "Resetuj filter za vodu"
+            },
+            "resume": {
+                "name": "Nastavi"
+            },
+            "start": {
+                "name": "Pokreni"
+            },
+            "stop": {
+                "name": "Zaustavi"
+            }
+        },
+        "climate": {
+            "air_conditioner": {
+                "state_attributes": {
+                    "fan_mode": {
+                        "state": {
+                            "turbo": "Turbo"
+                        }
+                    },
+                    "preset_mode": {
+                        "state": {
+                            "long_wind": "Produ\u017eeno duvanje",
+                            "motion_direct": "Direktno kretanje",
+                            "motion_indirect": "Indirektno kretanje",
+                            "quiet": "Tiho",
+                            "smart": "Pametna u\u0161teda",
+                            "wind_free": "WindFree",
+                            "wind_free_sleep": "WindFree spavanje"
+                        }
+                    }
+                }
+            }
+        },
+        "event": {
+            "button": {
+                "state": {
+                    "double": "Duplo",
+                    "down": "Dole",
+                    "down_2x": "Nadole 2x",
+                    "down_3x": "Nadole 3x",
+                    "down_4x": "Nadole 4x",
+                    "down_5x": "Nadole 5x",
+                    "down_6x": "Nadole 6x",
+                    "down_hold": "Zadr\u017eano nadole",
+                    "held": "Zadr\u017eano",
+                    "pushed": "Pritisnuto",
+                    "pushed_2x": "Pritisnuto 2x",
+                    "pushed_3x": "Pritisnuto 3x",
+                    "pushed_4x": "Pritisnuto 4x",
+                    "pushed_5x": "Pritisnuto 5x",
+                    "pushed_6x": "Pritisnuto 6x",
+                    "swipe_down": "Prevucite nadole",
+                    "swipe_left": "Prevucite ulevo",
+                    "swipe_right": "Prevuci udesno",
+                    "swipe_up": "Prevucite nagore",
+                    "up": "Pove\u0107anje",
+                    "up_2x": "Pove\u0107anje 2x",
+                    "up_3x": "Pove\u0107anje 3x",
+                    "up_4x": "Pove\u0107anje 4x",
+                    "up_5x": "Pove\u0107anje 5x",
+                    "up_6x": "Pove\u0107anje 6x",
+                    "up_hold": "Podr\u017eano"
+                }
+            }
+        },
+        "fan": {
+            "hood": {
+                "state_attributes": {
+                    "preset_mode": {
+                        "state": {
+                            "smart": "Pametno"
+                        }
+                    }
+                }
+            }
+        },
+        "light": {
+            "light": {
+                "name": "Svetlo"
+            }
+        },
+        "media_player": {
+            "media_player": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "am": "AM",
+                            "analog1": "Analogni 1",
+                            "analog2": "Analogni 2",
+                            "analog3": "Analogni 3",
+                            "aux": "AUX",
+                            "bluetooth": "Bluetooth",
+                            "cd": "CD",
+                            "coaxial": "Koaksijalni",
+                            "digital": "Digitalni",
+                            "digital_input": "Digitalni ulaz",
+                            "digital_tv": "Digitalni TV",
+                            "fm": "FM",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "hdmi4": "HDMI 4",
+                            "hdmi5": "HDMI 5",
+                            "hdmi6": "HDMI 6",
+                            "melon": "Melon",
+                            "network": "Mre\u017ea",
+                            "optical": "Opti\u010dki",
+                            "phono": "Phono",
+                            "usb": "USB",
+                            "wifi": "Wi-Fi",
+                            "youtube": "YouTube"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "cool_select_plus_temperature": {
+                "name": "CoolSelect+ temperatura"
+            },
+            "cooler_temperature": {
+                "name": "Temperatura fri\u017eidera"
+            },
+            "freezer_temperature": {
+                "name": "Temperatura zamrziva\u010da"
+            },
+            "hood_fan_speed": {
+                "name": "Brzina ventilatora"
+            },
+            "target_temperature": {
+                "name": "Ciljna temperatura"
+            },
+            "washer_rinse_cycles": {
+                "name": "Ciklusi ispiranja",
+                "unit_of_measurement": "ciklusi"
+            }
+        },
+        "select": {
+            "detergent_amount": {
+                "name": "Koli\u010dina deterd\u017eenta za doziranje",
+                "state": {
+                    "custom": "Prilago\u0111eno",
+                    "extra": "Ekstra",
+                    "less": "Manje",
+                    "none": "Isklju\u010deno",
+                    "standard": "Standardno"
+                }
+            },
+            "dust_filter_alarm": {
+                "name": "Grani\u010dna vrednost alarma za filter pra\u0161ine",
+                "unit_of_measurement": "sati"
+            },
+            "flexible_detergent_amount": {
+                "name": "Koli\u010dina doziranja u fleksibilnom odeljku",
+                "state": {
+                    "custom": "Prilago\u0111eno",
+                    "extra": "Ekstra",
+                    "less": "Manje",
+                    "none": "Isklju\u010deno",
+                    "standard": "Standardno"
+                }
+            },
+            "lamp": {
+                "name": "Lampa",
+                "state": {
+                    "extra_high": "Veoma visoko",
+                    "high": "Visok",
+                    "low": "Nizak",
+                    "mid": "Srednje",
+                    "off": "Isklju\u010deno",
+                    "on": "Uklju\u010deno"
+                }
+            },
+            "operating_state": {
+                "state": {
+                    "pause": "Pauzirano",
+                    "run": "Pokrenuto",
+                    "stop": "Zaustavljeno"
+                }
+            },
+            "robot_cleaner_cleaning_type": {
+                "name": "Tip \u010di\u0161\u0107enja",
+                "state": {
+                    "mop": "Brisanje",
+                    "mop_after_vacuum": "Obri\u0161i nakon usisavanja",
+                    "vacuum": "Usisavanje",
+                    "vacuum_and_mop_together": "Usisavanje i brisanje zajedno"
+                }
+            },
+            "robot_cleaner_driving_mode": {
+                "name": "Re\u017eim kretanja",
+                "state": {
+                    "area_then_walls": "Prvo povr\u0161ina pa zidovi",
+                    "quick_clean_zigzag_pattern": "Brzo \u010di\u0161\u0107enje u cik-cak obrascu",
+                    "walls_first": "Prvo zidovi"
+                }
+            },
+            "robot_cleaner_sound_mode": {
+                "name": "Re\u017eim zvuka",
+                "state": {
+                    "mute": "Isklju\u010di zvuk",
+                    "tone": "Ton",
+                    "voice": "Glas"
+                }
+            },
+            "robot_cleaner_water_spray_level": {
+                "name": "Nivo vode",
+                "state": {
+                    "high": "Visok",
+                    "low": "Nizak",
+                    "medium": "Srednji",
+                    "moderate_high": "Umereno visoko",
+                    "moderate_low": "Umereno nisko"
+                }
+            },
+            "selected_zone": {
+                "name": "Izabrana zona",
+                "state": {
+                    "all": "Svi",
+                    "lower": "Ni\u017ea",
+                    "none": "Nema",
+                    "upper": "Vi\u0161a"
+                }
+            },
+            "soil_level": {
+                "name": "Nivo zaprljanosti",
+                "state": {
+                    "down": "Dole",
+                    "extra_heavy": "Veoma te\u0161ko",
+                    "extra_light": "Veoma lagano",
+                    "heavy": "Te\u0161ko",
+                    "light": "Svetlo",
+                    "none": "Nijedno",
+                    "normal": "Normalno",
+                    "up": "Gore"
+                }
+            },
+            "sound_detection_sensitivity": {
+                "name": "Osetljivost detekcije zvuka",
+                "state": {
+                    "high": "Visok",
+                    "low": "Nizak",
+                    "medium": "Srednji"
+                }
+            },
+            "spin_level": {
+                "name": "Nivo centrifuge",
+                "state": {
+                    "1000": "1000",
+                    "1200": "1200",
+                    "1400": "1400",
+                    "1600": "1600",
+                    "200": "200",
+                    "400": "400",
+                    "600": "600",
+                    "800": "800",
+                    "delicate": "Osetljivo",
+                    "extra_high": "Veoma visoko",
+                    "extra_low": "Veoma nisko",
+                    "high": "Visok",
+                    "low": "Nizak",
+                    "medium": "Srednji",
+                    "no_spin": "Bez centrifuge",
+                    "none": "Nijedno",
+                    "rinse_hold": "Zadr\u017eavanje ispiranja"
+                }
+            },
+            "water_temperature": {
+                "name": "Temperatura vode",
+                "state": {
+                    "20": "20",
+                    "30": "30",
+                    "40": "40",
+                    "50": "50",
+                    "60": "60",
+                    "65": "65",
+                    "70": "70",
+                    "75": "75",
+                    "80": "80",
+                    "90": "90",
+                    "95": "95",
+                    "cold": "Hladno",
+                    "cool": "Hladno",
+                    "eco_warm": "Eko toplo",
+                    "extra_hot": "Veoma toplo",
+                    "extra_low": "Veoma nisko",
+                    "high": "Visok",
+                    "hot": "Toplo",
+                    "low": "Nizak",
+                    "medium": "Srednji",
+                    "medium_low": "Srednje nisko",
+                    "none": "Nijedno",
+                    "semi_hot": "Polutopla voda",
+                    "tap_cold": "Hladna voda sa \u010desme",
+                    "warm": "Toplo"
+                }
+            },
+            "zone_booster": {
+                "name": "Poja\u010diva\u010d zone",
+                "state": {
+                    "all": "Svi",
+                    "left": "Leva",
+                    "none": "Nema",
+                    "right": "Desna"
+                }
+            }
+        },
+        "sensor": {
+            "air_conditioner_mode": {
+                "name": "Re\u017eim klima ure\u0111aja"
+            },
+            "air_quality": {
+                "name": "Kvalitet vazduha"
+            },
+            "alarm": {
+                "name": "Alarm",
+                "state": {
+                    "both": "Blic i sirena",
+                    "off": "Isklju\u010deno",
+                    "siren": "Sirena",
+                    "strobe": "Blic"
+                }
+            },
+            "audio_volume": {
+                "name": "Ja\u010dina zvuka"
+            },
+            "body_mass_index": {
+                "name": "Indeks telesne mase"
+            },
+            "body_weight": {
+                "name": "Telesna te\u017eina"
+            },
+            "brightness_intensity": {
+                "name": "Intenzitet osvetljenosti"
+            },
+            "carbon_monoxide_detector": {
+                "name": "Detektor ugljen\u2011monoksida",
+                "state": {
+                    "clear": "\u010cisto",
+                    "detected": "Detektovano",
+                    "tested": "Testirano"
+                }
+            },
+            "completion_time": {
+                "name": "Vreme zavr\u0161etka"
+            },
+            "cooktop_operating_state": {
+                "name": "Radno stanje",
+                "state": {
+                    "finished": "Zavr\u0161eno",
+                    "paused": "Pauzirano",
+                    "ready": "Spremno",
+                    "run": "Pokrenuto"
+                }
+            },
+            "cooler_temperature": {
+                "name": "Temperatura fri\u017eidera"
+            },
+            "dishwasher_job_state": {
+                "name": "Stanje zadatka",
+                "state": {
+                    "air_wash": "AI pranje",
+                    "cooling": "Hla\u0111enje",
+                    "drying": "Su\u0161enje",
+                    "finish": "Zavr\u0161eno",
+                    "pre_drain": "Pred-pra\u017enjenje",
+                    "pre_wash": "Predpranje",
+                    "rinse": "Ispiranje",
+                    "spin": "Centrifuga",
+                    "wash": "Pranje",
+                    "wrinkle_prevent": "Spre\u010davanje gu\u017evanja"
+                }
+            },
+            "dishwasher_machine_state": {
+                "name": "Stanje ma\u0161ine",
+                "state": {
+                    "pause": "Pauzirano",
+                    "run": "Pokrenuto",
+                    "stop": "Zaustavljeno"
+                }
+            },
+            "diverter_valve_position": {
+                "name": "Polo\u017eaj ventila",
+                "state": {
+                    "room": "Soba",
+                    "tank": "Rezervoar"
+                }
+            },
+            "dryer_job_state": {
+                "name": "Stanje zadatka",
+                "state": {
+                    "ai_drying": "AI su\u0161enje",
+                    "continuous_dehumidifying": "Kontinuo odvla\u017eivanje",
+                    "cooling": "Hla\u0111enje",
+                    "dehumidifying": "Odvla\u017eivanje",
+                    "delay_wash": "Odlo\u017eeno pranje",
+                    "drying": "Su\u0161enje",
+                    "finished": "Zavr\u0161eno",
+                    "freeze_protection": "Za\u0161tita od smrzavanja",
+                    "internal_care": "Unutra\u0161nja nega",
+                    "none": "Bez vrednosti",
+                    "refreshing": "Osve\u017eavanje",
+                    "sanitizing": "Dezinfekcija",
+                    "thawing_frozen_inside": "Odmrzavanje iznutra",
+                    "weight_sensing": "Detekcija te\u017eine",
+                    "wrinkle_prevent": "Spre\u010davanje gu\u017evanja"
+                }
+            },
+            "dryer_machine_state": {
+                "name": "Stanje ma\u0161ine",
+                "state": {
+                    "pause": "Pauzirano",
+                    "run": "Pokrenuto",
+                    "stop": "Zaustavljeno"
+                }
+            },
+            "dryer_mode": {
+                "name": "Re\u017eim su\u0161ilice"
+            },
+            "energy_difference": {
+                "name": "Razlika energije"
+            },
+            "energy_saved": {
+                "name": "U\u0161te\u0111ena energija"
+            },
+            "equivalent_carbon_dioxide": {
+                "name": "U\u0161te\u0111ena energija"
+            },
+            "formaldehyde": {
+                "name": "Formaldehida"
+            },
+            "freezer_temperature": {
+                "name": "Temperatura zamrziva\u010da"
+            },
+            "gas_meter": {
+                "name": "Mera\u010d gasa"
+            },
+            "gas_meter_calorific": {
+                "name": "Kalorijska vrednost gasa (mera\u010d)"
+            },
+            "gas_meter_time": {
+                "name": "Vreme mera\u010da gasa"
+            },
+            "heating_mode": {
+                "name": "Re\u017eim grejanja gorionika {burner_id}",
+                "state": {
+                    "boost": "Poja\u010dano",
+                    "defrost": "Odmrzavanje",
+                    "keep_warm": "Odr\u017eavanje toplote",
+                    "manual": "Ru\u010dno",
+                    "melt": "Topljenje",
+                    "off": "Isklju\u010deno",
+                    "quick_preheat": "Brzo prethodno zagrevanje",
+                    "simmer": "Kuvanje na tihoj vatri"
+                }
+            },
+            "hood_filter_usage": {
+                "name": "Upotreba filtera"
+            },
+            "infrared_level": {
+                "name": "Nivo infracrvenog zra\u010denja"
+            },
+            "lighting_mode": {
+                "name": "Re\u017eim osvetljenja za aktivnosti"
+            },
+            "link_quality": {
+                "name": "Kvalitet veze"
+            },
+            "manual_level": {
+                "name": "Nivo gorionika {burner_id}"
+            },
+            "media_input_source": {
+                "name": "Izvor medijskog ulaza",
+                "state": {
+                    "am": "AM",
+                    "analog1": "Analogni 1",
+                    "analog2": "Analogni 2",
+                    "analog3": "Analogni 3",
+                    "aux": "AUX",
+                    "bluetooth": "Bluetooth",
+                    "cd": "CD",
+                    "coaxial": "Koaksijalni",
+                    "digital": "Digitalno",
+                    "digitaltv": "Digitalni TV",
+                    "fm": "FM",
+                    "hdmi": "HDMI",
+                    "hdmi1": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "hdmi4": "HDMI 4",
+                    "hdmi5": "HDMI 5",
+                    "hdmi6": "HDMI 6",
+                    "melon": "Dinja",
+                    "network": "Mre\u017ea",
+                    "optical": "Opti\u010dki",
+                    "phono": "Phono ulaz",
+                    "usb": "USB",
+                    "wifi": "Wi-Fi",
+                    "youtube": "YouTube"
+                }
+            },
+            "media_playback_repeat": {
+                "name": "Ponavljanje reprodukcije"
+            },
+            "media_playback_shuffle": {
+                "name": "Nasumi\u010dna reprodukcija"
+            },
+            "media_playback_status": {
+                "name": "Status reprodukcije"
+            },
+            "microfiber_filter_job_state": {
+                "name": "Stanje zadatka",
+                "state": {
+                    "bypassing": "Premo\u0161\u0107avanje",
+                    "filtering": "Filtriranje",
+                    "none": "Bez vrednosti",
+                    "sensing": "Detekcija te\u017eine",
+                    "stopping": "Zaustavljanje",
+                    "waiting": "\u010cekanje"
+                }
+            },
+            "microfiber_filter_operating_state": {
+                "name": "Radno stanje",
+                "state": {
+                    "paused": "Pauzirano",
+                    "ready": "Spremno",
+                    "running": "Pokrenuto"
+                }
+            },
+            "odor_sensor": {
+                "name": "Senzor mirisa"
+            },
+            "oven_completion_time_cavity_01": {
+                "name": "Vreme zavr\u0161etka druge komore"
+            },
+            "oven_job_state": {
+                "name": "Stanje zadatka",
+                "state": {
+                    "cleaning": "\u010ci\u0161\u0107enje",
+                    "cooking": "Kuvanje",
+                    "cooling": "Hla\u0111enje",
+                    "defrosting": "Odmrzavanje",
+                    "draining": "Ispu\u0161tanje",
+                    "fast_preheat": "Brzo prethodno zagrevanje",
+                    "finished": "Zavr\u0161eno",
+                    "preheat": "Prethodno zagrevanje",
+                    "ready": "Spremno",
+                    "rinsing": "Ispravljanje",
+                    "scheduled_end": "Zakazani zavr\u0161etak",
+                    "scheduled_start": "Zakazani po\u010detak",
+                    "searing": "Zape\u010denje",
+                    "sensing": "Detekcija",
+                    "stone_heating": "Zagrevanje kamena",
+                    "time_hold_preheat": "Vreme zadr\u017eavanja prethodnog zagrevanja",
+                    "warming": "Odr\u017eavanje toplote"
+                }
+            },
+            "oven_job_state_cavity_01": {
+                "name": "Stanje posla druge komore",
+                "state": {
+                    "cleaning": "\u010ci\u0161\u0107enje",
+                    "cooking": "Kuvanje",
+                    "cooling": "Hla\u0111enje",
+                    "defrosting": "Odmrzavanje",
+                    "draining": "Ispu\u0161tanje",
+                    "fast_preheat": "Brzo prethodno zagrevanje",
+                    "finished": "Zavr\u0161eno",
+                    "preheat": "Prethodno zagrevanje",
+                    "ready": "Spremno",
+                    "rinsing": "Ispravljanje",
+                    "scheduled_end": "Zakazani zavr\u0161etak",
+                    "scheduled_start": "Zakazani po\u010detak",
+                    "searing": "Zape\u010denje",
+                    "sensing": "Detekcija",
+                    "stone_heating": "Zagrevanje kamena",
+                    "time_hold_preheat": "Vreme zadr\u017eavanja prethodnog zagrevanja",
+                    "warming": "Odr\u017eavanje toplote"
+                }
+            },
+            "oven_machine_state": {
+                "name": "Stanje ma\u0161ine",
+                "state": {
+                    "paused": "Pauzirano",
+                    "ready": "Spremno",
+                    "running": "Pokrenuto"
+                }
+            },
+            "oven_machine_state_cavity_01": {
+                "name": "Status ma\u0161ine druge komore",
+                "state": {
+                    "paused": "Pauzirano",
+                    "ready": "Spremno",
+                    "running": "Pokrenuto"
+                }
+            },
+            "oven_mode": {
+                "name": "Re\u017eim rerne",
+                "state": {
+                    "bake": "Pe\u010denje",
+                    "bottom_heat": "Donje grejanje",
+                    "broil": "Grilovanje",
+                    "convection_bake": "Ventilatorsko pe\u010denje",
+                    "convection_broil": "Ventilatorsko grilovanje",
+                    "convection_roast": "Ventilatorsko pe\u010denje mesa",
+                    "conventional": "Konvencionalno pe\u010denje",
+                    "defrosting": "Odmrzavanje",
+                    "dehydrate": "Dehidratacija",
+                    "descale": "Uklanjanje kamenca",
+                    "grill": "Gril",
+                    "heating": "Grejanje",
+                    "microwave": "Mikrotalasna",
+                    "microwave_plus_convection": "Mikrotalasna plus ventilator",
+                    "microwave_plus_grill": "Mikrotalasna plus gril",
+                    "microwave_plus_hot_blast": "Mikrotalasna plus vru\u0107i vazduh",
+                    "microwave_plus_hot_blast_2": "Mikrotalasna plus vru\u0107i vazduh 2",
+                    "others": "Ostalo",
+                    "proof": "Nadola\u017eenje testa",
+                    "rinse": "Ispiranje",
+                    "slim_middle": "Usko srednje grejanje",
+                    "slim_strong": "Usko jako grejanje",
+                    "slow_cook": "Sporo kuvanje",
+                    "steam_bake": "Pe\u010denje na pari",
+                    "steam_bottom_heat_plus_convection": "Parno donje grejanje sa ventilatorom",
+                    "steam_cook": "Kuvanje na pari",
+                    "steam_roast": "Pe\u010denje mesa na pari",
+                    "strong_steam": "Jaka para",
+                    "warming": "Odr\u017eavanje toplote"
+                }
+            },
+            "oven_mode_cavity_01": {
+                "name": "Re\u017eim rerne druge komore",
+                "state": {
+                    "bake": "Pe\u010denje",
+                    "bottom_heat": "Donje grejanje",
+                    "broil": "Grilovanje",
+                    "convection_bake": "Ventilatorsko pe\u010denje",
+                    "convection_broil": "Ventilatorsko grilovanje",
+                    "convection_roast": "Ventilatorsko pe\u010denje mesa",
+                    "conventional": "Konvencionalno pe\u010denje",
+                    "defrosting": "Odmrzavanje",
+                    "dehydrate": "Dehidratacija",
+                    "descale": "Uklanjanje kamenca",
+                    "grill": "Gril",
+                    "heating": "Grejanje",
+                    "microwave": "Mikrotalasna",
+                    "microwave_plus_convection": "Mikrotalasna plus ventilator",
+                    "microwave_plus_grill": "Mikrotalasna plus gril",
+                    "microwave_plus_hot_blast": "Mikrotalasna plus vru\u0107i vazduh",
+                    "microwave_plus_hot_blast_2": "Mikrotalasna plus vru\u0107i vazduh 2",
+                    "others": "Ostalo",
+                    "proof": "Nadola\u017eenje testa",
+                    "rinse": "Ispiranje",
+                    "slim_middle": "Usko srednje grejanje",
+                    "slim_strong": "Usko jako grejanje",
+                    "slow_cook": "Sporo kuvanje",
+                    "steam_bake": "Pe\u010denje na pari",
+                    "steam_bottom_heat_plus_convection": "Parno donje grejanje sa ventilatorom",
+                    "steam_cook": "Kuvanje na pari",
+                    "steam_roast": "Pe\u010denje mesa na pari",
+                    "strong_steam": "Jaka para",
+                    "warming": "Odr\u017eavanje toplote"
+                }
+            },
+            "oven_setpoint": {
+                "name": "Referentna vrednost"
+            },
+            "oven_setpoint_cavity_01": {
+                "name": "Pode\u0161ena vrednost druge komore"
+            },
+            "oven_temperature_cavity_01": {
+                "name": "Temperatura druge komore"
+            },
+            "pm10_health_concern": {
+                "name": "PM10 zdravstveni rizik",
+                "state": {
+                    "good": "Dobar",
+                    "hazardous": "Opasno",
+                    "moderate": "Umereno",
+                    "slightly_unhealthy": "Blago nezdravo",
+                    "unhealthy": "Nezdravo",
+                    "very_unhealthy": "Veoma nezdravo"
+                }
+            },
+            "pm1_health_concern": {
+                "name": "PM1 zdravstveni rizik",
+                "state": {
+                    "good": "Dobar",
+                    "hazardous": "Opasno",
+                    "moderate": "Umereno",
+                    "slightly_unhealthy": "Blago nezdravo",
+                    "unhealthy": "Nezdravo",
+                    "very_unhealthy": "Veoma nezdravo"
+                }
+            },
+            "pm25_health_concern": {
+                "name": "PM2.5 zdravstveni rizik",
+                "state": {
+                    "good": "Dobar",
+                    "hazardous": "Opasno",
+                    "moderate": "Umereno",
+                    "slightly_unhealthy": "Blago nezdravo",
+                    "unhealthy": "Nezdravo",
+                    "very_unhealthy": "Veoma nezdravo"
+                }
+            },
+            "power_energy": {
+                "name": "Snaga energije"
+            },
+            "power_source": {
+                "name": "Izvor napajanja"
+            },
+            "refrigeration_setpoint": {
+                "name": "Referentna vrednost"
+            },
+            "robot_cleaner_cleaning_mode": {
+                "name": "Re\u017eim \u010di\u0161\u0107enja",
+                "state": {
+                    "auto": "Automatski",
+                    "manual": "Ru\u010dno",
+                    "map": "Mapa",
+                    "part": "Delimi\u010dno",
+                    "repeat": "Ponovi",
+                    "stop": "Zaustavi"
+                }
+            },
+            "robot_cleaner_movement": {
+                "name": "Pokret",
+                "state": {
+                    "after": "Posle",
+                    "alarm": "Alarm",
+                    "charging": "Punjenje",
+                    "cleaning": "\u010ci\u0161\u0107enje",
+                    "homing": "Pozicioniranje",
+                    "idle": "Mirovanje",
+                    "off": "Isklju\u010deno",
+                    "pause": "Pauzirano",
+                    "point": "Ta\u010dka",
+                    "reserve": "Rezervi\u0161i",
+                    "washing_mop": "Mop za pranje"
+                }
+            },
+            "robot_cleaner_turbo_mode": {
+                "name": "Turbo re\u017eim",
+                "state": {
+                    "extra_silence": "Ekstra tiho",
+                    "off": "Isklju\u010deno",
+                    "on": "Uklju\u010deno",
+                    "silence": "Ne\u010dujno"
+                }
+            },
+            "smoke_detector": {
+                "name": "Detektor dima",
+                "state": {
+                    "clear": "\u010cisto",
+                    "detected": "Detektovano",
+                    "tested": "Testirano"
+                }
+            },
+            "stick_cleaner_dust_bag_usage": {
+                "name": "Ciklusi kese za pra\u0161inu",
+                "unit_of_measurement": "broj ciklusa"
+            },
+            "stick_cleaner_dustbin_last_emptied": {
+                "name": "Poslednje pra\u017enjenje"
+            },
+            "stick_cleaner_operating_state": {
+                "state": {
+                    "emptying_dustbin": "Pra\u017enjenje rezervoara",
+                    "ready": "Spremno",
+                    "using_vacuum": "Usisiva\u010d u upotrebi",
+                    "uv_cleaning": "UV \u010di\u0161\u0107enje",
+                    "uv_paused": "UV \u010di\u0161\u0107enje pauzirano"
+                }
+            },
+            "thermostat_cooling_setpoint": {
+                "name": "Referentna vrednost hla\u0111enja"
+            },
+            "thermostat_fan_mode": {
+                "name": "Re\u017eim ventilatora"
+            },
+            "thermostat_heating_setpoint": {
+                "name": "Referentna vrednost grejanja"
+            },
+            "thermostat_mode": {
+                "name": "Re\u017eim"
+            },
+            "thermostat_operating_state": {
+                "name": "Radno stanje"
+            },
+            "thermostat_setpoint": {
+                "name": "Referentna vrednost"
+            },
+            "tv_channel": {
+                "name": "TV kanal"
+            },
+            "tv_channel_name": {
+                "name": "Naziv TV kanala"
+            },
+            "uv_index": {
+                "name": "UV indeks"
+            },
+            "washer_job_state": {
+                "name": "Stanje zadatka",
+                "state": {
+                    "ai_rinse": "AI ispiranje",
+                    "ai_spin": "AI centrifuga",
+                    "ai_wash": "AI pranje",
+                    "air_wash": "AI pranje",
+                    "cooling": "Hla\u0111enje",
+                    "delay_wash": "Odlo\u017eeno pranje",
+                    "drying": "Su\u0161enje",
+                    "finish": "Zavr\u0161eno",
+                    "freeze_protection": "Za\u0161tita od smrzavanja",
+                    "none": "Bez vrednosti",
+                    "pre_wash": "Predpranje",
+                    "rinse": "Ispiranje",
+                    "spin": "Centrifuga",
+                    "wash": "Pranje",
+                    "weight_sensing": "Detekcija te\u017eine",
+                    "wrinkle_prevent": "Spre\u010davanje gu\u017evanja"
+                }
+            },
+            "washer_machine_state": {
+                "name": "Stanje ma\u0161ine",
+                "state": {
+                    "pause": "Pauzirano",
+                    "run": "Pokrenuto",
+                    "stop": "Zaustavljeno"
+                }
+            },
+            "washer_mode": {
+                "name": "Re\u017eim ve\u0161 ma\u0161ine"
+            },
+            "washer_sub_completion_time": {
+                "name": "Vreme zavr\u0161etka gornje ma\u0161ine za pranje"
+            },
+            "washer_sub_job_state": {
+                "name": "Stanje rada gornje ma\u0161ine za pranje",
+                "state": {
+                    "ai_rinse": "AI ispiranje",
+                    "ai_spin": "AI centrifuga",
+                    "ai_wash": "AI pranje",
+                    "air_wash": "AI pranje",
+                    "cooling": "Hla\u0111enje",
+                    "delay_wash": "Odlo\u017eeno pranje",
+                    "drying": "Su\u0161enje",
+                    "finish": "Zavr\u0161eno",
+                    "freeze_protection": "Za\u0161tita od smrzavanja",
+                    "none": "Bez vrednosti",
+                    "pre_wash": "Predpranje",
+                    "rinse": "Ispiranje",
+                    "spin": "Centrifuga",
+                    "wash": "Pranje",
+                    "weight_sensing": "Detekcija te\u017eine",
+                    "wrinkle_prevent": "Spre\u010davanje gu\u017evanja"
+                }
+            },
+            "washer_sub_machine_state": {
+                "name": "Stanje gornje ma\u0161ine za pranje",
+                "state": {
+                    "pause": "Pauzirano",
+                    "run": "Pokrenuto",
+                    "stop": "Zaustavljeno"
+                }
+            },
+            "water_consumption": {
+                "name": "Potro\u0161nja vode"
+            },
+            "water_filter_usage": {
+                "name": "Upotreba filtera za vodu"
+            },
+            "water_usage_current": {
+                "name": "Trenutna potro\u0161nja vode"
+            },
+            "water_usage_day": {
+                "name": "Potro\u0161nja vode danas"
+            },
+            "water_usage_month": {
+                "name": "Potro\u0161nja vode ovog meseca"
+            },
+            "x_coordinate": {
+                "name": "X koordinata"
+            },
+            "y_coordinate": {
+                "name": "Y koordinata"
+            },
+            "z_coordinate": {
+                "name": "Z koordinata"
+            }
+        },
+        "switch": {
+            "add_rinse": {
+                "name": "Dodatno ispiranje"
+            },
+            "auto_cycle_link": {
+                "name": "Automatsko povezivanje ciklusa"
+            },
+            "bubble_soak": {
+                "name": "Namakanje mehuri\u0107ima"
+            },
+            "bypass_mode": {
+                "name": "Re\u017eim premo\u0161\u0107avanja"
+            },
+            "display_lighting": {
+                "name": "Osvetljenje ekrana"
+            },
+            "do_not_disturb": {
+                "name": "Ne uznemiravaj"
+            },
+            "dry_plus": {
+                "name": "Su\u0161enje plus"
+            },
+            "empty_dustbin": {
+                "name": "Isprazni posudu za pra\u0161inu"
+            },
+            "heated_dry": {
+                "name": "Toplo su\u0161enje"
+            },
+            "high_temp_wash": {
+                "name": "Pranje na visokoj temperaturi"
+            },
+            "hot_air_dry": {
+                "name": "Su\u0161enje toplim vazduhom"
+            },
+            "ice_maker": {
+                "name": "Kockice leda"
+            },
+            "ice_maker_2": {
+                "name": "Drobljeni led"
+            },
+            "keep_fresh_mode": {
+                "name": "Re\u017eim o\u010duvanja sve\u017eine"
+            },
+            "multi_tab": {
+                "name": "Vi\u0161e kartica"
+            },
+            "power_cool": {
+                "name": "Brzo hla\u0111enje"
+            },
+            "power_freeze": {
+                "name": "Brzo zamrzavanje"
+            },
+            "purify": {
+                "name": "Pro\u010di\u0161\u0107avanje"
+            },
+            "rinse_plus": {
+                "name": "Ispiranje plus"
+            },
+            "sabbath_mode": {
+                "name": "Sabatni re\u017eim"
+            },
+            "sanitize": {
+                "name": "Dezinfekcija"
+            },
+            "sanitizing_wash": {
+                "name": "Dezinfekciono pranje"
+            },
+            "sound_detection": {
+                "name": "Detekcija zvuka"
+            },
+            "sound_effect": {
+                "name": "Zvu\u010dni efekt"
+            },
+            "speed_booster": {
+                "name": "Ubrziva\u010d"
+            },
+            "steam_soak": {
+                "name": "Parno natapanje"
+            },
+            "storm_wash": {
+                "name": "Intenzivno pranje"
+            },
+            "wrinkle_prevent": {
+                "name": "Spre\u010davanje gu\u017evanja"
+            }
+        },
+        "time": {
+            "do_not_disturb_end_time": {
+                "name": "Vreme zavr\u0161etka re\u017eima Ne uznemiravaj"
+            },
+            "do_not_disturb_start_time": {
+                "name": "Vreme po\u010detka re\u017eima Ne uznemiravaj"
+            }
+        },
+        "vacuum": {
+            "vacuum": {
+                "state_attributes": {
+                    "fan_speed": {
+                        "state": {
+                            "maximum": "Maksimum",
+                            "normal": "Normalno",
+                            "quiet": "Tiho",
+                            "smart": "Pametno"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "exceptions": {
+        "oauth2_implementation_unavailable": {
+            "message": "OAuth2 implementacija nije dostupna, sledi ponovni poku\u0161aj"
+        },
+        "remote_control_status": {
+            "message": "Mo\u017ee se promeniti samo kada je omogu\u0107eno daljinsko upravljanje."
+        }
+    },
+    "issues": {
+        "deprecated_dhw": {
+            "description": "The sensor {entity_name} (`{entity_id}`) is deprecated because it has been replaced with a water heater entity.\n\nPlease update your dashboards and templates to use the new water heater entity and disable the sensor to fix this issue.",
+            "title": "Senzori bojlera za vodu su zastareli"
+        },
+        "deprecated_dhw_scripts": {
+            "description": "Senzor {entity_name} (`{entity_id}`) je zastareo jer je zamenjen entitetom bojlera.\n\nSenzor je kori\u0161\u0107en u slede\u0107em automatizacijama i skriptama:\n{items}\n\nMolimo vas da a\u017eurirate gore navedene automatizacije ili skripte tako da koriste novi entitet bojlera i onemogu\u0107ite senzor da biste re\u0161ili ovaj problem.",
+            "title": "Senzori bojlera za vodu su zastareli"
+        },
+        "deprecated_media_player": {
+            "description": "Senzor {entity_name} (`{entity_id}`) je zastareo i zamenjen je entitetom medijskog plejera.\n\nMolimo vas da a\u017eurirate va\u0161e kontrolne table i \u0161ablone tako da koriste novi entitet medijskog plejera i onemogu\u0107ite senzor kako biste re\u0161ili ovaj problem.",
+            "title": "Zastareli senzori medijskog plejera."
+        },
+        "deprecated_media_player_scripts": {
+            "description": "Senzor {entity_name} (`{entity_id}`)  je zastareo i zamenjen je entitetom medijskog plejera.\n\nSenzor je kori\u0161\u0107en u slede\u0107im automatizacijama ili skriptama:\n{items}\n\nMolimo vas da a\u017eurirate navedene automatizacije ili skripte tako da koriste novi entitet medijskog plejera i onemogu\u0107ite senzor kako biste re\u0161ili ovaj problem.",
+            "title": "Otkriven je zastareli senzor u nekim automatizacijama ili skriptama."
+        },
+        "deprecated_switch_appliance": {
+            "description": "Prekida\u010d {entity_id} je zastareo jer radnje nisu radile, pa je zamenjen binarnim senzorom. \n\nA\u017eurirajte va\u0161e kontrolne table i \u0161ablone u skladu s tim i onemogu\u0107ite ovaj entitet da biste re\u0161ili problem.",
+            "title": "Prekida\u010d za ure\u0111aj zastareo"
+        },
+        "deprecated_switch_appliance_scripts": {
+            "description": "Prekida\u010d {entity_id} je zastareo jer radnje nisu funkcionisale, pa je umesto njega zamenjen binarnim senzorom.\n\nPrekida\u010d je kori\u0161\u0107en u slede\u0107im automatizacijama ili skriptama:\n{items}\n\nMolimo vas da u gorenavedenim automatizacijama ili skriptama koristite novi binarni senzor i onemogu\u0107ite prekida\u010d kako biste re\u0161ili ovaj problem.",
+            "title": "Prekida\u010d za ure\u0111aj zastareo"
+        },
+        "deprecated_switch_dhw": {
+            "description": "Prekida\u010d {entity_id} je zastareo i dodat je entitet bojlera kao zamena.\n\nMolimo vas da a\u017eurirate va\u0161e table i \u0161ablone u skladu s tim i onemogu\u0107ite prekida\u010d da biste re\u0161ili ovaj problem.",
+            "title": "Prekida\u010d toplotne pumpe je zastareo"
+        },
+        "deprecated_switch_dhw_scripts": {
+            "description": "Prekida\u010d {entity_id} je zastareo i dodat je entitet bojlera kao zamena.\n\nPrekida\u010d je kori\u0161\u0107en u slede\u0107im automatizacijama ili skriptama:\n{items}\n\nMolimo vas da koristite novi entitet bojlera u gore navedenim automatizacijama ili skriptama i onemogu\u0107ite prekida\u010d da biste re\u0161ili ovaj problem.",
+            "title": "Prekida\u010d toplotne pumpe je zastareo"
+        },
+        "deprecated_switch_media_player": {
+            "description": "Prekida\u010d {entity_id} je zastareo i dodat je entitet medija plejera da ga zameni.\n\nMolimo vas da u skladu s tim a\u017eurirate va\u0161e kontrolne table i \u0161ablone i onemogu\u0107ite prekida\u010d kako biste re\u0161ili ovaj problem.",
+            "title": "Prekida\u010d ure\u0111aja je zastareo"
+        },
+        "deprecated_switch_media_player_scripts": {
+            "description": "Prekida\u010d `{entity_id}` je zastareo i dodat je entitet medijskog plejera kao zamena.\n\nPrekida\u010d je kori\u0161\u0107en u slede\u0107im automatizacijama ili skriptama:\n{items}\n\nMolimo vas da u navedenim automatizacijama ili skriptama koristite novi entitet medijskog plejera i onemogu\u0107ite prekida\u010d kako biste re\u0161ili ovaj problem.",
+            "title": "Prekida\u010d za ure\u0111aj zastareo"
+        }
+    }
+}

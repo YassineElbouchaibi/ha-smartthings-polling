@@ -1,0 +1,11 @@
+{
+    "entity": {
+        "sensor": {
+            "robot_cleaner_movement": {
+                "state": {
+                    "washing_mop": "Vasker mopp"
+                }
+            }
+        }
+    }
+}
